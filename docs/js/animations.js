@@ -126,26 +126,22 @@ export function initCursorGlow() {
   document.addEventListener('mouseleave', () => glow.classList.remove('on'));
 }
 
-// ---------- انتقال بين الصفحات بهوية ضي: وهج شمعة يفتح ستارة عنبرية ----------
-// بصري فقط (pointer-events:none) فلا يعطل السلة أو الدفع، ويتخطى عند تقليل الحركة
-let transitionEl = null, transitionBusy = false, transitionStart = 0, transitionGen = 0;
+// ---------- انتقال هادئ بين الصفحات: تلاشي وانزلاق خفيف ولمحة عنبرية رقيقة ----------
+// بلا ستارة ولا وهج مفاجئ: الصفحة تتلاشى بهدوء، تتبدل، ثم تظهر منزلقة قليلاً
+let transitionGen = 0;
 export async function playPageTransition(swap) {
-  if (reduced) { await swap(); return; }
-  if (!transitionEl) {
-    transitionEl = document.createElement('div');
-    transitionEl.id = 'page-transition';
-    transitionEl.setAttribute('aria-hidden', 'true');
-    transitionEl.innerHTML = '<div class="curtain"></div><div class="smoke"></div><div class="flame-core"></div>';
-    document.body.appendChild(transitionEl);
-  }
-  if (transitionBusy) { const el = performance.now() - transitionStart; if (el <= 394) { await new Promise(r => setTimeout(r, Math.max(0, 320 - el))); await swap(); return; } }   // بعد الذروة: ستارة جديدة
-  transitionBusy = true; transitionStart = performance.now(); const gen = ++transitionGen;
-  transitionEl.classList.remove('run'); void transitionEl.offsetWidth;
-  transitionEl.classList.add('run');
-  const done = new Promise(r => setTimeout(r, 680));
-  await new Promise(r => setTimeout(r, 300));       // ذروة الستارة: بدّل الصفحة تحتها
+  const app = document.getElementById('app');
+  if (reduced || !app) { await swap(); return; }
+  const gen = ++transitionGen;
+  app.classList.remove('page-enter');
+  app.classList.add('page-leave');
+  await new Promise(r => setTimeout(r, 150));
+  if (gen !== transitionGen) { await swap(); return; }   // تنقل سريع: الأحدث يكسب
   try { await swap(); } finally {
-    await done;
-    if (gen === transitionGen) { transitionEl.classList.remove('run'); transitionBusy = false; }
+    if (gen === transitionGen) {
+      app.classList.remove('page-leave');
+      app.classList.add('page-enter');
+      setTimeout(() => { if (gen === transitionGen) app.classList.remove('page-enter'); }, 340);
+    }
   }
 }

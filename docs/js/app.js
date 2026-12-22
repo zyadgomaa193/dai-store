@@ -1,6 +1,6 @@
 // نقطة دخول الواجهة: توجيه بروابط نظيفة وربط المكونات
 import { renderHeader, renderFooter, refreshHeader, initCart } from './components.js?v=10';
-import { initCursorGlow, killScrollTriggers, playPageTransition } from './animations.js?v=11';
+import { initCursorGlow, killScrollTriggers, playPageTransition } from './animations.js?v=12';
 import {
   homePage, shopPage, productPage, collectionsPage, storyPage, contactPage, policyPage,
   checkoutPage, orderPage, notFoundPage, beginNav

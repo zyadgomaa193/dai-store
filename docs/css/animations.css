@@ -23,23 +23,13 @@ html.cursor-logo-on input,html.cursor-logo-on textarea,html.cursor-logo-on selec
   .reveal{opacity:1;transform:none}
 }
 
-/* انتقال الصفحات: ستارة عنبرية ووهج شمعة ودخان خفيف، بصري فقط لا يحجب الضغط */
-#page-transition{position:fixed;inset:0;z-index:150;pointer-events:none;overflow:hidden;visibility:hidden}
-#page-transition.run{visibility:visible}
-#page-transition .curtain{position:absolute;inset:-12% -6%;background:
- radial-gradient(55% 45% at 50% 52%,rgba(232,169,78,.55),rgba(201,138,45,.28) 45%,transparent 72%),
- linear-gradient(180deg,#2A1A12 0%,#4A2A14 55%,#2A1A12 100%);
- clip-path:circle(0% at 50% 54%);opacity:0}
-#page-transition .smoke{position:absolute;inset:0;opacity:0;filter:blur(18px);
- background:radial-gradient(38% 26% at 32% 68%,rgba(247,241,230,.20),transparent 70%),
- radial-gradient(42% 30% at 68% 36%,rgba(232,169,78,.18),transparent 72%)}
-#page-transition .flame-core{position:absolute;left:50%;top:54%;width:14px;height:22px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;
- transform:translate(-50%,-50%) scale(.4);opacity:0;background:radial-gradient(circle at 50% 72%,#FFF3C4,#E8A94E 55%,#C96A1B);
- box-shadow:0 0 34px 12px rgba(232,169,78,.65),0 0 90px 34px rgba(201,138,45,.35)}
-#page-transition.run .curtain{animation:dai-curtain .68s cubic-bezier(.65,0,.25,1) both}
-#page-transition.run .smoke{animation:dai-smoke .68s ease both}
-#page-transition.run .flame-core{animation:dai-flame .68s ease both}
-@keyframes dai-curtain{0%{clip-path:circle(0% at 50% 54%);opacity:0}18%{opacity:1}46%,58%{clip-path:circle(118% at 50% 54%);opacity:1}100%{clip-path:circle(118% at 50% 54%);opacity:0}}
-@keyframes dai-smoke{0%{opacity:0;transform:translateY(26px) scale(1.04)}45%{opacity:1}100%{opacity:0;transform:translateY(-34px) scale(1.12)}}
-@keyframes dai-flame{0%{opacity:0;transform:translate(-50%,-50%) scale(.35)}30%{opacity:1;transform:translate(-50%,-50%) scale(1.25)}55%{opacity:1;transform:translate(-50%,-56%) scale(1)}100%{opacity:0;transform:translate(-50%,-120%) scale(.6)}}
-@media(prefers-reduced-motion:reduce){#page-transition{display:none}}
+/* انتقال هادئ بين الصفحات: تلاشي وانزلاق خفيف ولمحة عنبرية رقيقة أعلى الصفحة */
+#app{transition:opacity .15s ease,transform .15s ease}
+#app.page-leave{opacity:0;transform:translateY(6px)}
+#app.page-enter{animation:dai-page-in .32s cubic-bezier(.22,1,.36,1) both}
+@keyframes dai-page-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+#app::before{content:"";position:fixed;top:0;inset-inline:0;height:2px;z-index:160;pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(201,138,45,.55),transparent);
+  opacity:0;transition:opacity .25s ease}
+#app.page-leave::before,#app.page-enter::before{opacity:1}
+@media(prefers-reduced-motion:reduce){#app{transition:none}#app.page-enter{animation:none}}
