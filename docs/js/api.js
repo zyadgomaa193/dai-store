@@ -34,8 +34,8 @@ let productsPending = null;
 
 export async function getProducts() {
   if (productsCache) return productsCache;
-  productsPending ??= request(`/api/v1/products?${q()}`)
-    .catch(() => staticProducts())
+  productsPending ??= (location.hostname.endsWith('github.io') ? staticProducts() : request(`/api/v1/products?${q()}`)
+    .catch(() => staticProducts()))
     .then(list => (productsCache = list))
     .finally(() => { productsPending = null; });
   return productsPending;
@@ -43,7 +43,7 @@ export async function getProducts() {
 export const resetProducts = () => { productsCache = null; };
 
 export const quoteCart = items =>
-  request(`/api/v1/cart/quote?${q()}`, jsonPost({ market: boot.market, items })).catch(() => staticQuote(items));
+  (location.hostname.endsWith('github.io') ? staticQuote(items) : request(`/api/v1/cart/quote?${q()}`, jsonPost({ market: boot.market, items })).catch(() => staticQuote(items)));
 
 export const createOrder = (payload, idempotencyKey) =>
   request(`/api/v1/orders?${q()}`, jsonPost({ ...payload, market: boot.market, locale: getLang() }, { 'Idempotency-Key': idempotencyKey })).catch(err => { if (err.status && err.status < 500 && err.status !== 404) throw err; return staticOrder(payload); });
