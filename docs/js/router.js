@@ -1,5 +1,5 @@
 // التوجيه بروابط نظيفة (History API) مع بادئة /en للإنجليزية، وتحويل روابط #/ القديمة
-import { getLang } from './i18n.js';
+import { getLang } from './i18n.js?v=2';
 
 const KNOWN_ROUTES = new Set(['shop','product','collections','story','contact','checkout','order','policy','policies','en']);
 /** قاعدة النشر: فارغة على خادم C#، واسم الريبو على GitHub Pages مثل /dai-store */

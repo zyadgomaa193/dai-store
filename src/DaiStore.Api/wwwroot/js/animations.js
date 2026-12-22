@@ -1,5 +1,5 @@
 // الأنيميشن: شرر الهيرو، ظهور متدرج، مؤشر متوهج. GSAP/ScrollTrigger تحسين اختياري يُحمَّل من /vendor محلياً.
-import { basePath } from './router.js';
+import { basePath } from './router.js?v=30';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // ---------- تحميل GSAP بدون حجب الصفحة ----------

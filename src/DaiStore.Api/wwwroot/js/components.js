@@ -1,11 +1,25 @@
 // المكونات المشتركة: الهيدر، الفوتر، بطاقة المنتج، ودرج السلة (مع إمكانية الوصول)
-import { cart, toast } from './cart.js';
-import { getProducts, quoteCart } from './api.js?v=9';
-import { t, te, isEn } from './i18n.js';
-import { boot, market, money, switchMarket } from './settings.js';
-import { esc, $, $$ } from './util.js';
-import { href, otherLangPath, parse, basePath } from './router.js';
-import { logoMark } from './logo.js';
+import { cart, toast } from './cart.js?v=30';
+import { getProducts, quoteCart } from './api.js?v=30';
+import { t, te, isEn } from './i18n.js?v=2';
+import { boot, market, money, switchMarket } from './settings.js?v=30';
+import { esc, $, $$ } from './util.js?v=30';
+import { href, otherLangPath, parse, basePath } from './router.js?v=30';
+import { logoMark } from './logo.js?v=30';
+
+
+// روابط التواصل: غيّر القيم المؤقتة هنا فقط عند اعتماد الحسابات والرقم الحقيقي
+export const STORE_LINKS = {
+  whatsappNumber: '9665XXXXXXXX', // placeholder: ضع رقم واتساب ضي بصيغة دولية من غير +
+  social: { tiktok: '#', instagram: '#', snapchat: '#' } // placeholder: ضع روابط حسابات ضي الرسمية
+};
+const WA_MESSAGE = 'السلام عليكم.. ابغي أحد يختار لي أنسب شمعة مميزه من ضي✨';
+const socialIcon = {
+  tiktok: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.2 1.8 3.6 4 3.9v3c-1.5 0-2.9-.5-4-1.3v6.6c0 3.4-2.4 5.8-5.7 5.8A5.6 5.6 0 0 1 5.2 15c0-3.2 2.6-5.7 6-5.5v3.1c-1.6-.3-3 .8-3 2.4 0 1.4 1.1 2.5 2.6 2.5 1.6 0 2.7-1.2 2.7-3V3h3.1Z"/></svg>',
+  instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>',
+  snapchat: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5c3 0 5 2.2 5 5.4 0 1 .1 2 .3 2.9.5.2 1.1.1 1.6-.2.4-.2 1 0 1 .5 0 .8-1.1 1.4-1.9 1.9.2.6.7 1 1.4 1.2.4.1.5.6.2.9-.7.6-1.9.7-2.8.6-.5.8-1.4 1.3-2.4 1.2-.7-.1-1.4-.4-2.4-.4s-1.7.3-2.4.4c-1 .1-1.9-.4-2.4-1.2-.9.1-2.1 0-2.8-.6-.3-.3-.2-.8.2-.9.7-.2 1.2-.6 1.4-1.2-.8-.5-1.9-1.1-1.9-1.9 0-.5.6-.7 1-.5.5.3 1.1.4 1.6.2.2-.9.3-1.9.3-2.9 0-3.2 2-5.4 5-5.4Z"/></svg>'
+};
+const waIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>';
 
 const navLinks = () => [['', 'nav.home'], ['shop', 'nav.shop'], ['collections', 'nav.collections'], ['story', 'nav.story'], ['contact', 'nav.contact']];
 export const imgSrc = src => (/^(https?:|data:)/.test(src) || /^\/\//.test(src) ? src : basePath() + '/' + src.replace(/^\/+/, ''));
@@ -15,7 +29,6 @@ export function renderHeader() {
   const markets = boot.markets.map(m =>
     `<option value="${esc(m.code)}" ${m.code === boot.market ? 'selected' : ''}>${esc(isEn() ? m.nameEn : m.name)}</option>`).join('');
   document.getElementById('site-header').innerHTML = `
-  ${boot.pricesAreExperimental ? `<div class="banner" role="note">${te('banner.experimental')}</div>` : ''}
   <div class="wrap header-in">
     <a class="brand" href="${href()}">${logoMark()}
       <span><span class="name">${isEn() ? 'DAI' : 'ضي'}</span><br><span class="sub">${te('brand.sub')}</span></span></a>
@@ -74,9 +87,29 @@ export function renderFooter() {
       <div><h3>${te('footer.policies')}</h3>${pol}</div>
       <div><h3>${te('footer.care')}</h3><p>${te('footer.careText')}</p>
         ${contactLines ? `<h3 style="margin-top:14px">${te('footer.contact')}</h3>${contactLines}` : ''}</div>
+      <div><h3>${te('footer.follow')}</h3>
+        <div class="social-row">${Object.entries(STORE_LINKS.social).map(([name, url]) =>
+          `<a class="social-btn" href="${esc(url)}" ${url === '#' ? 'data-placeholder="true"' : 'target="_blank" rel="noopener"'} aria-label="${name}">${socialIcon[name]}</a>`).join('')}</div>
+        <p class="pay-soon">${te('footer.paySoon')}</p>
+        <div class="pay-row" aria-label="Visa, Mastercard">
+          <span class="pay-badge visa" dir="ltr">VISA</span>
+          <span class="pay-badge mc" dir="ltr"><svg viewBox="0 0 36 22" aria-hidden="true"><circle cx="14" cy="11" r="8" fill="#EB001B"/><circle cx="22" cy="11" r="8" fill="#F79E1B" fill-opacity=".85"/></svg>Mastercard</span>
+        </div></div>
     </div>
     <p class="fine">${isEn() ? 'DAI, HOME CANDLES • LUXURY' : 'ضي DAI، HOME CANDLES • LUXURY'}</p>
   </div>`;
+  document.querySelectorAll('#site-footer [data-placeholder]').forEach(a =>
+    a.addEventListener('click', e => e.preventDefault()));
+  if (!document.getElementById('wa-float')) {
+    const waNumber = (boot.contact?.whatsapp || '').replace(/\D/g, '') || STORE_LINKS.whatsappNumber;
+    const a = document.createElement('a');
+    a.id = 'wa-float'; a.className = 'wa-float';
+    a.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(WA_MESSAGE)}`;
+    a.target = '_blank'; a.rel = 'noopener';
+    a.setAttribute('aria-label', te('wa.label'));
+    a.innerHTML = waIcon;
+    document.body.appendChild(a);
+  }
 }
 
 // بطاقة منتج واحدة، تستخدم في الرئيسية والمتجر والمجموعات والمنتجات المقترحة

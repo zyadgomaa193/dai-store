@@ -1,5 +1,5 @@
 // الترجمة: عربي وإنجليزي. اللغة تأتي من الخادم (مسار /en)، وt() تقرأ من القاموس.
-import { esc } from './util.js';
+import { esc } from './util.js?v=30';
 
 const dict = {
   ar: {
@@ -67,6 +67,7 @@ const dict = {
     'paystatus.pending': 'بانتظار الدفع عند الاستلام', 'paystatus.paid': 'مدفوع', 'paystatus.void': 'ملغي', 'paystatus.refund_due': 'استرداد مستحق',
     'footer.about': 'شموع منزلية فاخرة تصنع على مهل، بروائح تليق بمجلسك وهداياك.', 'footer.browse': 'تصفح', 'footer.care': 'عناية بالشمعة',
     'footer.careText': 'قص الفتيل قبل كل إشعال، ودع الشمع يذوب حتى الحواف في أول مرة.', 'footer.policies': 'السياسات', 'footer.contact': 'تواصل',
+    'footer.follow': 'تابعنا', 'footer.paySoon': 'وسائل دفع قادمة', 'wa.label': 'تواصل معنا واتساب',
     'pol.shipping': 'الشحن والتوصيل', 'pol.returns': 'الاستبدال والاسترجاع', 'pol.privacy': 'الخصوصية', 'pol.terms': 'الشروط والأحكام',
     'pol.shipH': 'رسوم الشحن حسب الدولة', 'pol.shipFee': 'رسوم الشحن', 'pol.shipFree': 'شحن مجاني للطلبات من',
     'pol.shipPay': 'طرق الدفع', 'pol.shipNote': 'يؤكد فريقنا موعد التوصيل هاتفياً بعد استلام الطلب.',
@@ -149,7 +150,7 @@ const dict = {
     'status.delivered': 'Delivered', 'status.cancelled': 'Cancelled',
     'paystatus.pending': 'Cash due on delivery', 'paystatus.paid': 'Paid', 'paystatus.void': 'Void', 'paystatus.refund_due': 'Refund due',
     'footer.about': 'Luxury home candles made slowly, with scents worthy of your majlis and your gifts.', 'footer.browse': 'Browse', 'footer.care': 'Candle care',
-    'footer.careText': 'Trim the wick before every burn and let the wax melt to the edges the first time.', 'footer.policies': 'Policies', 'footer.contact': 'Contact',
+    'footer.careText': 'Trim the wick before every burn and let the wax melt to the edges the first time.', 'footer.policies': 'Policies', 'footer.contact': 'Contact', 'footer.follow': 'Follow us', 'footer.paySoon': 'Card payments coming soon', 'wa.label': 'Chat with us on WhatsApp',
     'pol.shipping': 'Shipping & delivery', 'pol.returns': 'Returns & exchanges', 'pol.privacy': 'Privacy', 'pol.terms': 'Terms & conditions',
     'pol.shipH': 'Shipping fees by country', 'pol.shipFee': 'Shipping fee', 'pol.shipFree': 'Free shipping from',
     'pol.shipPay': 'Payment methods', 'pol.shipNote': 'Our team confirms the delivery time by phone after receiving the order.',

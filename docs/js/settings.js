@@ -1,5 +1,5 @@
 // إعدادات الصفحة القادمة من الخادم (اللغة والسوق)، وتنسيق المال، وتبديل السوق
-import { setLang, t, getLang } from './i18n.js';
+import { setLang, t, getLang } from './i18n.js?v=2';
 
 function readBoot() {
   try { const b = JSON.parse(document.getElementById('boot').textContent); const c = document.cookie.match(/dai-market=([^;]+)/); if (c && b.markets?.some(m => m.code === decodeURIComponent(c[1]))) b.market = decodeURIComponent(c[1]); if (location.pathname.includes('/en/') || location.pathname.endsWith('/en')) b.lang = 'en'; return b; }

@@ -26,8 +26,22 @@ h1,h2,h3{font-family:var(--font-head);line-height:1.35}
 #toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,90px);background:var(--brown);color:var(--ivory);padding:12px 22px;border-radius:999px;z-index:90;transition:transform .35s;box-shadow:var(--shadow);pointer-events:none}
 #toast.show{transform:translate(-50%,0)}
 footer{background:var(--brown);color:var(--ivory);padding:56px 0 28px}
-footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px}
+footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:32px}
 footer h3{margin-bottom:8px}
 footer a{opacity:.9}footer a:hover{opacity:1;color:var(--glow)}
 footer svg{width:64px;height:64px;color:var(--ivory);margin-bottom:8px}
 footer .fine{text-align:center;opacity:.7;font-size:13px;margin-top:36px}
+
+footer .social-row{display:flex;gap:12px;margin:6px 0 18px}
+footer .social-btn{width:44px;height:44px;border:1px solid rgba(247,241,230,.35);border-radius:50%;display:grid;place-items:center;color:var(--ivory);transition:.25s}
+footer .social-btn:hover{background:var(--amber);border-color:var(--amber);color:#fff;transform:translateY(-2px)}
+footer .social-btn svg{width:21px;height:21px;margin:0}
+footer .pay-soon{font-size:13px;opacity:.75;margin-bottom:8px}
+footer .pay-row{display:flex;gap:10px;flex-wrap:wrap}
+footer .pay-badge{display:inline-flex;align-items:center;gap:6px;background:#fff;color:#1A1F71;border-radius:8px;padding:5px 10px;font-size:12px;font-weight:700;letter-spacing:.4px}
+footer .pay-badge.mc{color:#222;font-weight:600}
+footer .pay-badge svg{width:30px;height:18px;margin:0}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:80;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.28);transition:transform .25s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:30px;height:30px}
+@media(max-width:640px){.wa-float{right:14px;bottom:14px;width:52px;height:52px}}
