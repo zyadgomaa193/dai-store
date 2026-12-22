@@ -1,728 +1,1146 @@
 [
-  {
-    "id": 1,
-    "slug": "oud-amber",
-    "type": "عطرية",
-    "scent": "عود",
-    "price": 129,
-    "prices": {},
-    "burnHours": 55,
-    "image": "https://images.pexels.com/photos/7004682/pexels-photo-7004682.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": true,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة عود وعنبر",
-      "description": "عود دافئ يفتتح المشهد وعنبر يستقر في المكان. تليق بالمجلس وأمسيات الشتاء.",
-      "notes": {
-        "top": "عود",
-        "heart": "عنبر",
-        "base": "مسك"
-      }
-    },
-    "en": {
-      "name": "Oud & Amber Candle",
-      "description": "Warm oud opens the scene while amber settles into the room. Made for the majlis and winter evenings.",
-      "type": "Scented",
-      "scent": "Oud",
-      "notes": {
-        "top": "Oud",
-        "heart": "Amber",
-        "base": "Musk"
-      }
-    }
+ {
+  "id": 1,
+  "slug": "oud-amber",
+  "type": "عطرية",
+  "scent": "عود",
+  "price": 129,
+  "prices": {},
+  "burnHours": 55,
+  "image": "https://images.pexels.com/photos/7004682/pexels-photo-7004682.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": true,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة عود وعنبر",
+   "description": "عود دافئ يفتتح المشهد وعنبر يستقر في المكان. تليق بالمجلس وأمسيات الشتاء.",
+   "notes": {
+    "top": "عود",
+    "heart": "عنبر",
+    "base": "مسك"
+   },
+   "salesDescription": "شمعة عود وعنبر من ضي هي اختيار من يبحث عن شمعة معطرة فاخرة برائحة شرقية دافئة تليق بالمجلس وغرفة المعيشة وأمسيات الشتاء في السعودية ومصر. حضور العود واضح من أول إشعال، ثم يهدأ العنبر والمسك ليتركا أثراً أنيقاً في المكان من غير حدة مزعجة. إن كنت تبحث عن شمعة عود للبيت أو هدية شموع فاخرة لمن تحب، فهذه بداية موفقة من مجموعة ضي.",
+   "detailedDescription": "النوتات العطرية: العود في الافتتاحية، والعنبر في القلب، والمسك في القاعدة. الاستخدامات: المجلس، غرفة المعيشة، المدخل، وجلسات الضيافة المسائية. مدة الاحتراق التقريبية 55 ساعة بحسب ظروف الاستخدام وطول الفتيل. نصيحة الاستخدام: أشعل الشمعة حتى يذوب سطحها بالكامل في أول مرة، وقص الفتيل قبل كل إشعال، ولا تتركها مشتعلة من غير مراقبة.",
+   "keywords": [
+    "شمعة عود",
+    "شمعة معطرة فاخرة",
+    "شموع عود وعنبر",
+    "شمعة للمجلس",
+    "هدية شموع",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
   },
-  {
-    "id": 2,
-    "slug": "musk",
-    "type": "عطرية",
-    "scent": "مسك",
-    "price": 99,
-    "prices": {},
-    "burnHours": 45,
-    "image": "https://images.pexels.com/photos/6311829/pexels-photo-6311829.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": true,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة المسك الأبيض",
-      "description": "مسك نقي هادئ يملأ الغرفة بنظافة ودفء من غير مبالغة.",
-      "notes": {
-        "top": "مسك أبيض",
-        "heart": "زنبق",
-        "base": "خشب ناعم"
-      }
-    },
-    "en": {
-      "name": "White Musk Candle",
-      "description": "Pure, calm musk that fills the room with clean warmth, never overpowering.",
-      "type": "Scented",
-      "scent": "Musk",
-      "notes": {
-        "top": "White musk",
-        "heart": "Lily",
-        "base": "Soft woods"
-      }
-    }
-  },
-  {
-    "id": 3,
-    "slug": "vanilla",
-    "type": "عطرية",
-    "scent": "فانيليا",
-    "price": 89,
-    "prices": {},
-    "burnHours": 40,
-    "image": "https://images.pexels.com/photos/6311832/pexels-photo-6311832.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": true,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة الفانيليا والكراميل",
-      "description": "فانيليا حلوة بلمسة كراميل، رائحة بيت دافئ في آخر الليل.",
-      "notes": {
-        "top": "فانيليا",
-        "heart": "كراميل",
-        "base": "تونكا"
-      }
-    },
-    "en": {
-      "name": "Vanilla & Caramel Candle",
-      "description": "Sweet vanilla with a touch of caramel, the scent of a warm home late at night.",
-      "type": "Scented",
-      "scent": "Vanilla",
-      "notes": {
-        "top": "Vanilla",
-        "heart": "Caramel",
-        "base": "Tonka bean"
-      }
-    }
-  },
-  {
-    "id": 4,
-    "slug": "lavender",
-    "type": "عطرية",
-    "scent": "لافندر",
-    "price": 85,
-    "prices": {},
-    "burnHours": 40,
-    "image": "https://images.pexels.com/photos/6755742/pexels-photo-6755742.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": true,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة اللافندر",
-      "description": "لافندر مهدئ لغرفة النوم ووقت القراءة قبل النوم.",
-      "notes": {
-        "top": "لافندر",
-        "heart": "مريمية",
-        "base": "مسك خفيف"
-      }
-    },
-    "en": {
-      "name": "Lavender Candle",
-      "description": "Soothing lavender for the bedroom and for reading before sleep.",
-      "type": "Scented",
-      "scent": "Lavender",
-      "notes": {
-        "top": "Lavender",
-        "heart": "Sage",
-        "base": "Light musk"
-      }
-    }
-  },
-  {
-    "id": 5,
-    "slug": "jasmine",
-    "type": "عطرية",
-    "scent": "ياسمين",
-    "price": 95,
-    "prices": {},
-    "burnHours": 42,
-    "image": "https://images.pexels.com/photos/6755748/pexels-photo-6755748.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": true,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة الياسمين",
-      "description": "ياسمين صباحي نقي يفتح المكان على خفيف.",
-      "notes": {
-        "top": "ياسمين",
-        "heart": "زهر البرتقال",
-        "base": "مسك"
-      }
-    },
-    "en": {
-      "name": "Jasmine Candle",
-      "description": "Fresh morning jasmine that opens the space gently.",
-      "type": "Scented",
-      "scent": "Jasmine",
-      "notes": {
-        "top": "Jasmine",
-        "heart": "Orange blossom",
-        "base": "Musk"
-      }
-    }
-  },
-  {
-    "id": 6,
-    "slug": "sandalwood",
-    "type": "عطرية",
-    "scent": "خشب",
-    "price": 119,
-    "prices": {},
-    "burnHours": 50,
-    "image": "https://images.pexels.com/photos/6755744/pexels-photo-6755744.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": true,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة خشب الصندل",
-      "description": "صندل كريمي عميق لمكتبك وجلستك الهادئة.",
-      "notes": {
-        "top": "صندل",
-        "heart": "أرز",
-        "base": "عنبر"
-      }
-    },
-    "en": {
-      "name": "Sandalwood Candle",
-      "description": "Deep, creamy sandalwood for your desk and quiet corners.",
-      "type": "Scented",
-      "scent": "Woody",
-      "notes": {
-        "top": "Sandalwood",
-        "heart": "Cedar",
-        "base": "Amber"
-      }
-    }
-  },
-  {
-    "id": 7,
-    "slug": "coffee-cardamom",
-    "type": "عطرية",
-    "scent": "قهوة",
-    "price": 89,
-    "prices": {},
-    "burnHours": 38,
-    "image": "https://images.pexels.com/photos/7233926/pexels-photo-7233926.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة قهوة وهيل",
-      "description": "قهوة عربية بهيلها، رائحة ضيافة من أول لحظة.",
-      "notes": {
-        "top": "قهوة",
-        "heart": "هيل",
-        "base": "فانيليا خفيفة"
-      }
-    },
-    "en": {
-      "name": "Coffee & Cardamom Candle",
-      "description": "Arabic coffee with cardamom, the scent of hospitality from the first moment.",
-      "type": "Scented",
-      "scent": "Coffee",
-      "notes": {
-        "top": "Coffee",
-        "heart": "Cardamom",
-        "base": "Light vanilla"
-      }
-    }
-  },
-  {
-    "id": 8,
-    "slug": "amber-musk",
-    "type": "عطرية",
-    "scent": "عنبر",
-    "price": 115,
-    "prices": {},
-    "burnHours": 48,
-    "image": "https://images.pexels.com/photos/7233881/pexels-photo-7233881.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة عنبر ومسك",
-      "description": "عنبر ذهبي ومسك دافئ يثبت في المكان ساعات.",
-      "notes": {
-        "top": "عنبر",
-        "heart": "مسك",
-        "base": "باتشولي"
-      }
-    },
-    "en": {
-      "name": "Amber & Musk Candle",
-      "description": "Golden amber and warm musk that linger in the room for hours.",
-      "type": "Scented",
-      "scent": "Amber",
-      "notes": {
-        "top": "Amber",
-        "heart": "Musk",
-        "base": "Patchouli"
-      }
-    }
-  },
-  {
-    "id": 9,
-    "slug": "massage-oil",
-    "type": "زيوت",
-    "scent": "مسك",
-    "price": 139,
-    "prices": {},
-    "burnHours": 30,
-    "image": "https://images.pexels.com/photos/36110486/pexels-photo-36110486.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة زيت التدليك",
-      "description": "شمع يذوب لزيت دافئ للتدليك والاسترخاء بعد يوم طويل.",
-      "notes": {
-        "top": "مسك",
-        "heart": "لوز حلو",
-        "base": "فانيليا"
-      }
-    },
-    "en": {
-      "name": "Massage Oil Candle",
-      "description": "A candle that melts into a warm oil for massage and unwinding after a long day.",
-      "type": "Oils",
-      "scent": "Musk",
-      "notes": {
-        "top": "Musk",
-        "heart": "Sweet almond",
-        "base": "Vanilla"
-      }
-    }
-  },
-  {
-    "id": 10,
-    "slug": "scent-oil",
-    "type": "زيوت",
-    "scent": "عود",
-    "price": 69,
-    "prices": {},
-    "burnHours": 0,
-    "image": "https://images.pexels.com/photos/30345472/pexels-photo-30345472/free-photo-of-hand-lighting-a-candle-in-minimalist-setting.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "زيت عطري للفواحة",
-      "description": "زيت مركز للفواحة الكهربائية، قطرات قليلة تكفي.",
-      "notes": {
-        "top": "عود",
-        "heart": "عنبر",
-        "base": "ورد"
-      }
-    },
-    "en": {
-      "name": "Fragrance Oil for Diffusers",
-      "description": "Concentrated oil for electric diffusers. A few drops are enough.",
-      "type": "Oils",
-      "scent": "Oud",
-      "notes": {
-        "top": "Oud",
-        "heart": "Amber",
-        "base": "Rose"
-      }
-    }
-  },
-  {
-    "id": 11,
-    "slug": "rose-mold",
-    "type": "قوالب",
-    "scent": "ورد",
-    "price": 59,
-    "prices": {},
-    "burnHours": 18,
-    "image": "https://images.pexels.com/photos/8272382/pexels-photo-8272382.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة قالب الورد",
-      "description": "وردة منحوتة من الشمع، قطعة ديكور قبل ما تكون شمعة.",
-      "notes": {
-        "top": "ورد",
-        "heart": "ليتشي",
-        "base": "مسك"
-      }
-    },
-    "en": {
-      "name": "Rose Mold Candle",
-      "description": "A rose sculpted in wax, a decor piece before it is a candle.",
-      "type": "Molded",
-      "scent": "Rose",
-      "notes": {
-        "top": "Rose",
-        "heart": "Lychee",
-        "base": "Musk"
-      }
-    }
-  },
-  {
-    "id": 12,
-    "slug": "geo-mold",
-    "type": "قوالب",
-    "scent": "فانيليا",
-    "price": 65,
-    "prices": {},
-    "burnHours": 20,
-    "image": "https://images.pexels.com/photos/9268045/pexels-photo-9268045.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "قوالب هندسية باستيل",
-      "description": "أشكال هندسية بألوان باستيل لرفك وطاولة قهوتك.",
-      "notes": {
-        "top": "فانيليا",
-        "heart": "قطن",
-        "base": "مسك"
-      }
-    },
-    "en": {
-      "name": "Geometric Pastel Molds",
-      "description": "Geometric shapes in pastel tones for your shelf and coffee table.",
-      "type": "Molded",
-      "scent": "Vanilla",
-      "notes": {
-        "top": "Vanilla",
-        "heart": "Cotton",
-        "base": "Musk"
-      }
-    }
-  },
-  {
-    "id": 13,
-    "slug": "bubble-mold",
-    "type": "قوالب",
-    "scent": "لافندر",
-    "price": 55,
-    "prices": {},
-    "burnHours": 16,
-    "image": "https://images.pexels.com/photos/5760937/pexels-photo-5760937.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة الفقاعات",
-      "description": "مكعب فقاعات مرح يليق بغرف البنات والهدايا الخفيفة.",
-      "notes": {
-        "top": "لافندر",
-        "heart": "فانيليا",
-        "base": "مسك"
-      }
-    },
-    "en": {
-      "name": "Bubble Candle",
-      "description": "A playful bubble cube for girls' rooms and light gifts.",
-      "type": "Molded",
-      "scent": "Lavender",
-      "notes": {
-        "top": "Lavender",
-        "heart": "Vanilla",
-        "base": "Musk"
-      }
-    }
-  },
-  {
-    "id": 14,
-    "slug": "travel-tin",
-    "type": "سفر",
-    "scent": "ياسمين",
-    "price": 49,
-    "prices": {},
-    "burnHours": 22,
-    "image": "https://images.pexels.com/photos/7233928/pexels-photo-7233928.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة السفر",
-      "description": "علبة معدنية صغيرة ترافقك في السفر والفندق.",
-      "notes": {
-        "top": "ياسمين",
-        "heart": "حمضيات",
-        "base": "مسك"
-      }
-    },
-    "en": {
-      "name": "Travel Candle",
-      "description": "A small metal tin to keep you company on trips and in hotels.",
-      "type": "Travel",
-      "scent": "Jasmine",
-      "notes": {
-        "top": "Jasmine",
-        "heart": "Citrus",
-        "base": "Musk"
-      }
-    }
-  },
-  {
-    "id": 15,
-    "slug": "ramadan-lantern",
-    "type": "موسمية",
-    "scent": "عود",
-    "price": 149,
-    "prices": {},
-    "burnHours": 60,
-    "image": "https://images.pexels.com/photos/7019998/pexels-photo-7019998.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "فانوس ليالي رمضان",
-      "description": "فانوس شمعي لأجواء رمضان والسهرات العائلية.",
-      "notes": {
-        "top": "عود",
-        "heart": "تمر",
-        "base": "عنبر"
-      }
-    },
-    "en": {
-      "name": "Ramadan Nights Lantern",
-      "description": "A wax lantern for Ramadan atmosphere and family evenings.",
-      "type": "Seasonal",
-      "scent": "Oud",
-      "notes": {
-        "top": "Oud",
-        "heart": "Dates",
-        "base": "Amber"
-      }
-    }
-  },
-  {
-    "id": 16,
-    "slug": "citronella",
-    "type": "خارجية",
-    "scent": "حمضيات",
-    "price": 79,
-    "prices": {},
-    "burnHours": 35,
-    "image": "https://images.pexels.com/photos/7004671/pexels-photo-7004671.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "سترونيلا خارجية طاردة",
-      "description": "للجلسات الخارجية، رائحة حمضية تبعد الحشرات.",
-      "notes": {
-        "top": "سترونيلا",
-        "heart": "ليمون",
-        "base": "نعناع"
-      }
-    },
-    "en": {
-      "name": "Outdoor Citronella",
-      "description": "For outdoor seating, with a fresh citrus scent.",
-      "type": "Outdoor",
-      "scent": "Citrus",
-      "notes": {
-        "top": "Citronella",
-        "heart": "Lemon",
-        "base": "Mint"
-      }
-    }
-  },
-  {
-    "id": 17,
-    "slug": "mini-favors",
-    "type": "توزيعات",
-    "scent": "مسك",
-    "price": 25,
-    "prices": {},
-    "burnHours": 8,
-    "image": "https://images.pexels.com/photos/6755802/pexels-photo-6755802.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "ميني توزيعات",
-      "description": "شموع صغيرة للتوزيعات والمناسبات، تباع بالحبة.",
-      "notes": {
-        "top": "مسك",
-        "heart": "ورد",
-        "base": "فانيليا"
-      }
-    },
-    "en": {
-      "name": "Mini Favors",
-      "description": "Small candles for favors and events, sold individually.",
-      "type": "Favors",
-      "scent": "Musk",
-      "notes": {
-        "top": "Musk",
-        "heart": "Rose",
-        "base": "Vanilla"
-      }
-    }
-  },
-  {
-    "id": 18,
-    "slug": "kids-safe",
-    "type": "أطفال",
-    "scent": "فانيليا",
-    "price": 45,
-    "prices": {},
-    "burnHours": 15,
-    "image": "https://images.pexels.com/photos/6755792/pexels-photo-6755792.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شموع أطفال آمنة",
-      "description": "أشكال لطيفة وشمع آمن لغرف الأطفال بإشراف الكبار.",
-      "notes": {
-        "top": "فانيليا",
-        "heart": "حليب",
-        "base": "مسك خفيف"
-      }
-    },
-    "en": {
-      "name": "Kids Safe Candles",
-      "description": "Cute shapes and gentle wax for children's rooms, with adult supervision.",
-      "type": "Kids",
-      "scent": "Vanilla",
-      "notes": {
-        "top": "Vanilla",
-        "heart": "Milk",
-        "base": "Light musk"
-      }
-    }
-  },
-  {
-    "id": 19,
-    "slug": "black-box",
-    "type": "هدايا",
-    "scent": "عود",
-    "price": 199,
-    "prices": {},
-    "burnHours": 55,
-    "image": "https://images.pexels.com/photos/6755803/pexels-photo-6755803.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "بوكس ضي الأسود، هدية فاخرة",
-      "description": "شمعة عود وعنبر في بوكس أسود فاخر جاهز للإهداء.",
-      "notes": {
-        "top": "عود",
-        "heart": "عنبر",
-        "base": "مسك"
-      }
-    },
-    "en": {
-      "name": "DAI Black Box, Luxury Gift",
-      "description": "An oud and amber candle in a premium black box, ready to gift.",
-      "type": "Gifts",
-      "scent": "Oud",
-      "notes": {
-        "top": "Oud",
-        "heart": "Amber",
-        "base": "Musk"
-      }
-    }
-  },
-  {
-    "id": 20,
-    "slug": "gift-set",
-    "type": "هدايا",
-    "scent": "متنوع",
-    "price": 249,
-    "prices": {},
-    "burnHours": 120,
-    "image": "https://images.pexels.com/photos/7234509/pexels-photo-7234509.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "طقم هدايا الروائح الثلاث",
-      "description": "ثلاث شموع صغيرة: عود ومسك وياسمين في علبة واحدة.",
-      "notes": {
-        "top": "عود",
-        "heart": "مسك",
-        "base": "ياسمين"
-      }
-    },
-    "en": {
-      "name": "Three Scents Gift Set",
-      "description": "Three small candles in one box: oud, musk and jasmine.",
-      "type": "Gifts",
-      "scent": "Assorted",
-      "notes": {
-        "top": "Oud",
-        "heart": "Musk",
-        "base": "Jasmine"
-      }
-    }
-  },
-  {
-    "id": 21,
-    "slug": "pillar",
-    "type": "كلاسيك",
-    "scent": "بدون رائحة",
-    "price": 75,
-    "prices": {},
-    "burnHours": 70,
-    "image": "https://images.pexels.com/photos/6755795/pexels-photo-6755795.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "شمعة عمودية كلاسيك",
-      "description": "عمود شمعي أنيق لطاولة الطعام والمناسبات.",
-      "notes": {
-        "top": "شمع نقي",
-        "heart": "",
-        "base": ""
-      }
-    },
-    "en": {
-      "name": "Classic Pillar Candle",
-      "description": "An elegant pillar for dining tables and occasions.",
-      "type": "Classic",
-      "scent": "Unscented",
-      "notes": {
-        "top": "Pure wax",
-        "heart": "",
-        "base": ""
-      }
-    }
-  },
-  {
-    "id": 22,
-    "slug": "subscription",
-    "type": "اشتراك",
-    "scent": "متنوع",
-    "price": 99,
-    "prices": {},
-    "burnHours": 45,
-    "image": "https://images.pexels.com/photos/7233962/pexels-photo-7233962.jpeg?auto=compress&cs=tinysrgb&w=900",
-    "featured": false,
-    "published": true,
-    "stock": null,
-    "ar": {
-      "name": "اشتراك رائحة الشهر",
-      "description": "شمعة جديدة كل شهر برائحة موسمية تصل لبابك.",
-      "notes": {
-        "top": "موسمي",
-        "heart": "متجدد",
-        "base": "مسك"
-      }
-    },
-    "en": {
-      "name": "Scent of the Month Subscription",
-      "description": "A new seasonally scented candle delivered to your door every month.",
-      "type": "Subscription",
-      "scent": "Assorted",
-      "notes": {
-        "top": "Seasonal",
-        "heart": "Rotating",
-        "base": "Musk"
-      }
-    }
+  "en": {
+   "name": "Oud & Amber Candle",
+   "description": "Warm oud opens the scene while amber settles into the room. Made for the majlis and winter evenings.",
+   "type": "Scented",
+   "scent": "Oud",
+   "notes": {
+    "top": "Oud",
+    "heart": "Amber",
+    "base": "Musk"
+   },
+   "salesDescription": "Warm oud opens the scene while amber settles into the room. Made for the majlis and winter evenings.",
+   "detailedDescription": "Scent notes: Oud, Amber, Musk. Approximate burn time 55 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "oud & amber candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
   }
+ },
+ {
+  "id": 2,
+  "slug": "musk",
+  "type": "عطرية",
+  "scent": "مسك",
+  "price": 99,
+  "prices": {},
+  "burnHours": 45,
+  "image": "https://images.pexels.com/photos/6311829/pexels-photo-6311829.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": true,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة المسك الأبيض",
+   "description": "مسك نقي هادئ يملأ الغرفة بنظافة ودفء من غير مبالغة.",
+   "notes": {
+    "top": "مسك أبيض",
+    "heart": "زنبق",
+    "base": "خشب ناعم"
+   },
+   "salesDescription": "شمعة المسك الأبيض من ضي لمن يحب الشموع المعطرة الهادئة برائحة نظيفة ناعمة تناسب غرفة النوم وغرفة المعيشة كل يوم. مسك أبيض رقيق مع زنبق وخشب ناعم يعطي إحساساً بالانتعاش والدفء معاً، وهي من أجمل شموع المسك للبيت وهدية راقية بسيطة في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: مسك أبيض في الافتتاحية، وزنبق في القلب، وخشب ناعم في القاعدة. الاستخدامات: غرفة النوم، الحمام، ركن القراءة، وطاولة التسريحة. مدة الاحتراق التقريبية 45 ساعة. قص الفتيل قبل كل إشعال وضع الشمعة على سطح ثابت بعيداً عن الستائر والتيارات الهوائية.",
+   "keywords": [
+    "شمعة مسك أبيض",
+    "شموع معطرة",
+    "شمعة لغرفة النوم",
+    "شموع هادئة",
+    "هدية شموع",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "White Musk Candle",
+   "description": "Pure, calm musk that fills the room with clean warmth, never overpowering.",
+   "type": "Scented",
+   "scent": "Musk",
+   "notes": {
+    "top": "White musk",
+    "heart": "Lily",
+    "base": "Soft woods"
+   },
+   "salesDescription": "Pure, calm musk that fills the room with clean warmth, never overpowering.",
+   "detailedDescription": "Scent notes: White musk, Lily, Soft woods. Approximate burn time 45 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "white musk candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 3,
+  "slug": "vanilla",
+  "type": "عطرية",
+  "scent": "فانيليا",
+  "price": 89,
+  "prices": {},
+  "burnHours": 40,
+  "image": "https://images.pexels.com/photos/6311832/pexels-photo-6311832.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": true,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة الفانيليا والكراميل",
+   "description": "فانيليا حلوة بلمسة كراميل، رائحة بيت دافئ في آخر الليل.",
+   "notes": {
+    "top": "فانيليا",
+    "heart": "كراميل",
+    "base": "تونكا"
+   },
+   "salesDescription": "شمعة الفانيليا والكراميل من ضي برائحة حلوة دافئة تشبه بيتاً عامراً في آخر الليل، وهي شمعة معطرة محببة لغرفة المعيشة والمطبخ المفتوح وجلسات العائلة. الفانيليا والكراميل والتونكا تصنع مزيجاً مريحاً يناسب من يبحث عن شموع فانيليا فاخرة أو هدية دافئة في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: فانيليا في الافتتاحية، وكراميل في القلب، وتونكا في القاعدة. الاستخدامات: غرفة المعيشة، ركن القهوة، جلسات الأصدقاء، وأمسيات الشتاء. مدة الاحتراق التقريبية 40 ساعة. لا تحرك الشمعة وهي مشتعلة أو ساخنة، واتركها تبرد قبل نقلها.",
+   "keywords": [
+    "شمعة فانيليا",
+    "شموع فانيليا وكراميل",
+    "شمعة معطرة حلوة",
+    "شموع للبيت",
+    "هدية شموع",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Vanilla & Caramel Candle",
+   "description": "Sweet vanilla with a touch of caramel, the scent of a warm home late at night.",
+   "type": "Scented",
+   "scent": "Vanilla",
+   "notes": {
+    "top": "Vanilla",
+    "heart": "Caramel",
+    "base": "Tonka bean"
+   },
+   "salesDescription": "Sweet vanilla with a touch of caramel, the scent of a warm home late at night.",
+   "detailedDescription": "Scent notes: Vanilla, Caramel, Tonka bean. Approximate burn time 40 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "vanilla & caramel candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 4,
+  "slug": "lavender",
+  "type": "عطرية",
+  "scent": "لافندر",
+  "price": 85,
+  "prices": {},
+  "burnHours": 40,
+  "image": "https://images.pexels.com/photos/6755742/pexels-photo-6755742.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": true,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة اللافندر",
+   "description": "لافندر مهدئ لغرفة النوم ووقت القراءة قبل النوم.",
+   "notes": {
+    "top": "لافندر",
+    "heart": "مريمية",
+    "base": "مسك خفيف"
+   },
+   "salesDescription": "شمعة اللافندر من ضي هي شمعة معطرة برائحة لافندر هادئة تناسب غرفة النوم ووقت القراءة والاسترخاء قبل النوم. رائحة عشبية نظيفة مع مريمية ومسك خفيف تعطي المكان سكوناً محبباً، وهي اختيار جميل لمن يبحث عن شموع لافندر للبيت أو هدية عناية بالنفس في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: لافندر في الافتتاحية، ومريمية في القلب، ومسك خفيف في القاعدة. الاستخدامات: غرفة النوم، ركن القراءة، الحمام، ووقت التأمل والهدوء. مدة الاحتراق التقريبية 40 ساعة. لا نعد بفوائد علاجية، فالشمعة للاستمتاع بالرائحة والأجواء، وتستخدم دائماً بإشراف ومسؤولية.",
+   "keywords": [
+    "شمعة لافندر",
+    "شموع لافندر",
+    "شمعة معطرة مهدئة الأجواء",
+    "شمعة لغرفة النوم",
+    "هدية عناية",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Lavender Candle",
+   "description": "Soothing lavender for the bedroom and for reading before sleep.",
+   "type": "Scented",
+   "scent": "Lavender",
+   "notes": {
+    "top": "Lavender",
+    "heart": "Sage",
+    "base": "Light musk"
+   },
+   "salesDescription": "Soothing lavender for the bedroom and for reading before sleep.",
+   "detailedDescription": "Scent notes: Lavender, Sage, Light musk. Approximate burn time 40 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "lavender candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 5,
+  "slug": "jasmine",
+  "type": "عطرية",
+  "scent": "ياسمين",
+  "price": 95,
+  "prices": {},
+  "burnHours": 42,
+  "image": "https://images.pexels.com/photos/6755748/pexels-photo-6755748.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": true,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة الياسمين",
+   "description": "ياسمين صباحي نقي يفتح المكان على خفيف.",
+   "notes": {
+    "top": "ياسمين",
+    "heart": "زهر البرتقال",
+    "base": "مسك"
+   },
+   "salesDescription": "شمعة الياسمين من ضي برائحة ياسمين صباحي نقي يفتح المكان على خفيف، وهي شمعة معطرة زهرية تناسب المدخل وغرفة المعيشة وطاولة الطعام. الياسمين وزهر البرتقال والمسك مزيج مشرق محبب في بيوت السعودية ومصر، وهدية لطيفة لمن يعشق روائح الزهور البيضاء.",
+   "detailedDescription": "النوتات العطرية: ياسمين في الافتتاحية، وزهر برتقال في القلب، ومسك في القاعدة. الاستخدامات: المدخل، غرفة المعيشة، طاولة الطعام، والصباحات الهادئة. مدة الاحتراق التقريبية 42 ساعة. قص الفتيل قبل كل إشعال حتى تحافظ على لهب ثابت ورائحة متوازنة.",
+   "keywords": [
+    "شمعة ياسمين",
+    "شموع ياسمين",
+    "شمعة معطرة زهرية",
+    "شموع للبيت",
+    "هدية شموع",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Jasmine Candle",
+   "description": "Fresh morning jasmine that opens the space gently.",
+   "type": "Scented",
+   "scent": "Jasmine",
+   "notes": {
+    "top": "Jasmine",
+    "heart": "Orange blossom",
+    "base": "Musk"
+   },
+   "salesDescription": "Fresh morning jasmine that opens the space gently.",
+   "detailedDescription": "Scent notes: Jasmine, Orange blossom, Musk. Approximate burn time 42 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "jasmine candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 6,
+  "slug": "sandalwood",
+  "type": "عطرية",
+  "scent": "خشب",
+  "price": 119,
+  "prices": {},
+  "burnHours": 50,
+  "image": "https://images.pexels.com/photos/6755744/pexels-photo-6755744.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": true,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة خشب الصندل",
+   "description": "صندل كريمي عميق لمكتبك وجلستك الهادئة.",
+   "notes": {
+    "top": "صندل",
+    "heart": "أرز",
+    "base": "عنبر"
+   },
+   "salesDescription": "شمعة خشب الصندل من ضي برائحة خشبية كريمية عميقة تناسب المكتب وغرفة المعيشة والجلسات الهادئة. الصندل والأرز والعنبر تعطي حضوراً رصيناً أنيقاً، وهي شمعة معطرة فاخرة لمن يبحث عن شموع خشب الصندل أو هدية رجالية راقية في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: صندل في الافتتاحية، وأرز في القلب، وعنبر في القاعدة. الاستخدامات: المكتب المنزلي، غرفة المعيشة، ركن القراءة، والمجلس. مدة الاحتراق التقريبية 50 ساعة. ضعها على سطح مقاوم للحرارة وبعيداً عن الأوراق والكتب القريبة من اللهب.",
+   "keywords": [
+    "شمعة خشب الصندل",
+    "شموع صندل",
+    "شمعة معطرة خشبية",
+    "شمعة للمكتب",
+    "هدية رجالية",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Sandalwood Candle",
+   "description": "Deep, creamy sandalwood for your desk and quiet corners.",
+   "type": "Scented",
+   "scent": "Woody",
+   "notes": {
+    "top": "Sandalwood",
+    "heart": "Cedar",
+    "base": "Amber"
+   },
+   "salesDescription": "Deep, creamy sandalwood for your desk and quiet corners.",
+   "detailedDescription": "Scent notes: Sandalwood, Cedar, Amber. Approximate burn time 50 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "sandalwood candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 7,
+  "slug": "coffee-cardamom",
+  "type": "عطرية",
+  "scent": "قهوة",
+  "price": 89,
+  "prices": {},
+  "burnHours": 38,
+  "image": "https://images.pexels.com/photos/7233926/pexels-photo-7233926.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة قهوة وهيل",
+   "description": "قهوة عربية بهيلها، رائحة ضيافة من أول لحظة.",
+   "notes": {
+    "top": "قهوة",
+    "heart": "هيل",
+    "base": "فانيليا خفيفة"
+   },
+   "salesDescription": "شمعة قهوة وهيل من ضي تستحضر رائحة القهوة العربية بالهيل، رائحة ضيافة يعرفها كل بيت في السعودية ومصر. شمعة معطرة دافئة تناسب المجلس وركن القهوة وطاولة الضيوف، وهدية مميزة لمحبي القهوة العربية وأجواء الكرم.",
+   "detailedDescription": "النوتات العطرية: قهوة في الافتتاحية، وهيل في القلب، وفانيليا خفيفة في القاعدة. الاستخدامات: المجلس، ركن القهوة، غرفة المعيشة، واستقبال الضيوف. مدة الاحتراق التقريبية 38 ساعة. أشعلها قبل وصول الضيوف بوقت قصير حتى تنتشر الرائحة بهدوء في المكان.",
+   "keywords": [
+    "شمعة قهوة وهيل",
+    "شموع قهوة عربية",
+    "شمعة معطرة للضيافة",
+    "شمعة للمجلس",
+    "هدية لمحبي القهوة",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Coffee & Cardamom Candle",
+   "description": "Arabic coffee with cardamom, the scent of hospitality from the first moment.",
+   "type": "Scented",
+   "scent": "Coffee",
+   "notes": {
+    "top": "Coffee",
+    "heart": "Cardamom",
+    "base": "Light vanilla"
+   },
+   "salesDescription": "Arabic coffee with cardamom, the scent of hospitality from the first moment.",
+   "detailedDescription": "Scent notes: Coffee, Cardamom, Light vanilla. Approximate burn time 38 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "coffee & cardamom candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 8,
+  "slug": "amber-musk",
+  "type": "عطرية",
+  "scent": "عنبر",
+  "price": 115,
+  "prices": {},
+  "burnHours": 48,
+  "image": "https://images.pexels.com/photos/7233881/pexels-photo-7233881.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة عنبر ومسك",
+   "description": "عنبر ذهبي ومسك دافئ يثبت في المكان ساعات.",
+   "notes": {
+    "top": "عنبر",
+    "heart": "مسك",
+    "base": "باتشولي"
+   },
+   "salesDescription": "شمعة عنبر ومسك من ضي برائحة عنبر ذهبي ومسك دافئ يثبت في المكان ويمنحه فخامة هادئة. شمعة معطرة شرقية تناسب غرفة المعيشة والمجلس وأمسيات الشتاء، واختيار موفق لمن يبحث عن شموع عنبر فاخرة أو هدية شموع راقية في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: عنبر في الافتتاحية، ومسك في القلب، وباتشولي في القاعدة. الاستخدامات: غرفة المعيشة، المجلس، المدخل، وجلسات المساء. مدة الاحتراق التقريبية 48 ساعة. اترك سطح الشمع يذوب بالكامل في أول إشعال حتى تحترق الشمعة بشكل متساو.",
+   "keywords": [
+    "شمعة عنبر ومسك",
+    "شموع عنبر",
+    "شمعة معطرة شرقية",
+    "شموع فاخرة",
+    "هدية شموع",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Amber & Musk Candle",
+   "description": "Golden amber and warm musk that linger in the room for hours.",
+   "type": "Scented",
+   "scent": "Amber",
+   "notes": {
+    "top": "Amber",
+    "heart": "Musk",
+    "base": "Patchouli"
+   },
+   "salesDescription": "Golden amber and warm musk that linger in the room for hours.",
+   "detailedDescription": "Scent notes: Amber, Musk, Patchouli. Approximate burn time 48 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "amber & musk candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 9,
+  "slug": "massage-oil",
+  "type": "زيوت",
+  "scent": "مسك",
+  "price": 139,
+  "prices": {},
+  "burnHours": 30,
+  "image": "https://images.pexels.com/photos/36110486/pexels-photo-36110486.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة زيت التدليك",
+   "description": "شمع يذوب لزيت دافئ للتدليك والاسترخاء بعد يوم طويل.",
+   "notes": {
+    "top": "مسك",
+    "heart": "لوز حلو",
+    "base": "فانيليا"
+   },
+   "salesDescription": "شمعة زيت التدليك من ضي تذوب لتصبح زيتاً دافئاً يستخدم في التدليك والاسترخاء بعد يوم طويل، برائحة مسك ولوز حلو وفانيليا. منتج عناية منزلي يجمع أجواء الشمعة المعطرة وطقس التدليك، وهدية جميلة لأمسيات الراحة في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: مسك في الافتتاحية، ولوز حلو في القلب، وفانيليا في القاعدة. الاستخدامات: أجواء الاسترخاء المنزلي والتدليك بعد إطفاء اللهب واختبار حرارة الزيت على مساحة صغيرة من الجلد. مدة الاحتراق التقريبية 30 ساعة. لا يستخدم على الجلد المتهيج أو الجروح، ويحفظ بعيداً عن الأطفال.",
+   "keywords": [
+    "شمعة زيت تدليك",
+    "شمعة مساج",
+    "شموع استرخاء",
+    "عناية منزلية",
+    "هدية عناية",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Massage Oil Candle",
+   "description": "A candle that melts into a warm oil for massage and unwinding after a long day.",
+   "type": "Oils",
+   "scent": "Musk",
+   "notes": {
+    "top": "Musk",
+    "heart": "Sweet almond",
+    "base": "Vanilla"
+   },
+   "salesDescription": "A candle that melts into a warm oil for massage and unwinding after a long day.",
+   "detailedDescription": "Scent notes: Musk, Sweet almond, Vanilla. Approximate burn time 30 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "massage oil candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 10,
+  "slug": "scent-oil",
+  "type": "زيوت",
+  "scent": "عود",
+  "price": 69,
+  "prices": {},
+  "burnHours": 0,
+  "image": "https://images.pexels.com/photos/30345472/pexels-photo-30345472/free-photo-of-hand-lighting-a-candle-in-minimalist-setting.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "زيت عطري للفواحة",
+   "description": "زيت مركز للفواحة الكهربائية، قطرات قليلة تكفي.",
+   "notes": {
+    "top": "عود",
+    "heart": "عنبر",
+    "base": "ورد"
+   },
+   "salesDescription": "زيت عطري للفواحة من ضي برائحة عود وعنبر وورد، زيت مركز تكفي منه قطرات قليلة لتعطير الغرفة بالفواحة الكهربائية. اختيار عملي لمن يحب روائح العود الشرقية في البيت أو المكتب، ويريد تعطيراً سريعاً من غير لهب في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: عود في الافتتاحية، وعنبر في القلب، وورد في القاعدة. الاستخدامات: الفواحة الكهربائية في غرفة المعيشة والمكتب والمدخل بحسب تعليمات جهازك. لا مدة احتراق لهذا المنتج لأنه زيت فواحة لا شمعة. لا يوضع على الجلد مباشرة، ويحفظ بعيداً عن متناول الأطفال والحرارة المباشرة.",
+   "keywords": [
+    "زيت عطري للفواحة",
+    "زيت عود للفواحة",
+    "تعطير البيت",
+    "فواحة كهربائية",
+    "روائح شرقية",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Fragrance Oil for Diffusers",
+   "description": "Concentrated oil for electric diffusers. A few drops are enough.",
+   "type": "Oils",
+   "scent": "Oud",
+   "notes": {
+    "top": "Oud",
+    "heart": "Amber",
+    "base": "Rose"
+   },
+   "salesDescription": "Concentrated oil for electric diffusers. A few drops are enough.",
+   "detailedDescription": "Scent notes: Oud, Amber, Rose. This is a diffuser oil, not a candle. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "fragrance oil for diffusers",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "slug": "rose-mold",
+  "type": "قوالب",
+  "scent": "ورد",
+  "price": 59,
+  "prices": {},
+  "burnHours": 18,
+  "image": "https://images.pexels.com/photos/8272382/pexels-photo-8272382.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة قالب الورد",
+   "description": "وردة منحوتة من الشمع، قطعة ديكور قبل ما تكون شمعة.",
+   "notes": {
+    "top": "ورد",
+    "heart": "ليتشي",
+    "base": "مسك"
+   },
+   "salesDescription": "شمعة قالب الورد من ضي وردة منحوتة من الشمع برائحة ورد وليتشي ومسك، قطعة ديكور قبل أن تكون شمعة. شمعة قالب أنيقة لطاولة التسريحة ورف الديكور وهدايا البنات والمناسبات، من أجمل شموع القوالب المزخرفة في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: ورد في الافتتاحية، وليتشي في القلب، ومسك في القاعدة. الاستخدامات: ديكور غرفة النوم، طاولة التسريحة، الرفوف، وتصوير المنتجات والهدايا. مدة الاحتراق التقريبية 18 ساعة، ولأنها قالب منحوت يفضل إشعالها على طبق مقاوم للحرارة لاحتواء الشمع الذائب.",
+   "keywords": [
+    "شمعة قالب ورد",
+    "شموع قوالب",
+    "شمعة ديكور",
+    "شموع مزخرفة",
+    "هدية بنات",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Rose Mold Candle",
+   "description": "A rose sculpted in wax, a decor piece before it is a candle.",
+   "type": "Molded",
+   "scent": "Rose",
+   "notes": {
+    "top": "Rose",
+    "heart": "Lychee",
+    "base": "Musk"
+   },
+   "salesDescription": "A rose sculpted in wax, a decor piece before it is a candle.",
+   "detailedDescription": "Scent notes: Rose, Lychee, Musk. Approximate burn time 18 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "rose mold candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 12,
+  "slug": "geo-mold",
+  "type": "قوالب",
+  "scent": "فانيليا",
+  "price": 65,
+  "prices": {},
+  "burnHours": 20,
+  "image": "https://images.pexels.com/photos/9268045/pexels-photo-9268045.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "قوالب هندسية باستيل",
+   "description": "أشكال هندسية بألوان باستيل لرفك وطاولة قهوتك.",
+   "notes": {
+    "top": "فانيليا",
+    "heart": "قطن",
+    "base": "مسك"
+   },
+   "salesDescription": "قوالب هندسية باستيل من ضي أشكال شمعية عصرية بألوان باستيل هادئة ورائحة فانيليا وقطن ومسك. شموع ديكور تناسب رف الكتب وطاولة القهوة والمكتب، وتضيف لمسة لونية ناعمة لبيتك في السعودية ومصر، وهدية خفيفة محببة لمحبي الديكور.",
+   "detailedDescription": "تباع الشمعة بالقطعة الواحدة بشكل هندسي واحد من الأشكال المعروضة. النوتات العطرية: فانيليا في الافتتاحية، وقطن في القلب، ومسك في القاعدة. الاستخدامات: رفوف الديكور، طاولة القهوة، المكتب، وغرف البنات. مدة الاحتراق التقريبية 20 ساعة. توضع عند الإشعال على قاعدة مقاومة للحرارة لأن الشمع القالب يذوب وينساب.",
+   "keywords": [
+    "شموع قوالب هندسية",
+    "شموع باستيل",
+    "شمعة ديكور عصرية",
+    "شموع للرفوف",
+    "هدية ديكور",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Geometric Pastel Molds",
+   "description": "Geometric shapes in pastel tones for your shelf and coffee table.",
+   "type": "Molded",
+   "scent": "Vanilla",
+   "notes": {
+    "top": "Vanilla",
+    "heart": "Cotton",
+    "base": "Musk"
+   },
+   "salesDescription": "Geometric shapes in pastel tones for your shelf and coffee table.",
+   "detailedDescription": "Scent notes: Vanilla, Cotton, Musk. Approximate burn time 20 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "geometric pastel molds",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 13,
+  "slug": "bubble-mold",
+  "type": "قوالب",
+  "scent": "لافندر",
+  "price": 55,
+  "prices": {},
+  "burnHours": 16,
+  "image": "https://images.pexels.com/photos/5760937/pexels-photo-5760937.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة الفقاعات",
+   "description": "مكعب فقاعات مرح يليق بغرف البنات والهدايا الخفيفة.",
+   "notes": {
+    "top": "لافندر",
+    "heart": "فانيليا",
+    "base": "مسك"
+   },
+   "salesDescription": "شمعة الفقاعات من ضي مكعب شمعي مرح برائحة لافندر وفانيليا ومسك، من شموع القوالب العصرية المحببة لغرف البنات وطاولات الديكور. قطعة لطيفة للتصوير والهدايا الخفيفة وتوزيعات المناسبات في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: لافندر في الافتتاحية، وفانيليا في القلب، ومسك في القاعدة. الاستخدامات: ديكور الغرف، طاولة التسريحة، الرفوف، والهدايا. مدة الاحتراق التقريبية 16 ساعة. أشعلها على طبق مقاوم للحرارة وراقب ذوبان القالب أثناء الاستخدام.",
+   "keywords": [
+    "شمعة فقاعات",
+    "شموع قوالب عصرية",
+    "شمعة ديكور",
+    "شموع بنات",
+    "هدية خفيفة",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Bubble Candle",
+   "description": "A playful bubble cube for girls' rooms and light gifts.",
+   "type": "Molded",
+   "scent": "Lavender",
+   "notes": {
+    "top": "Lavender",
+    "heart": "Vanilla",
+    "base": "Musk"
+   },
+   "salesDescription": "A playful bubble cube for girls' rooms and light gifts.",
+   "detailedDescription": "Scent notes: Lavender, Vanilla, Musk. Approximate burn time 16 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "bubble candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 14,
+  "slug": "travel-tin",
+  "type": "سفر",
+  "scent": "ياسمين",
+  "price": 49,
+  "prices": {},
+  "burnHours": 22,
+  "image": "https://images.pexels.com/photos/7233928/pexels-photo-7233928.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة السفر",
+   "description": "علبة معدنية صغيرة ترافقك في السفر والفندق.",
+   "notes": {
+    "top": "ياسمين",
+    "heart": "حمضيات",
+    "base": "مسك"
+   },
+   "salesDescription": "شمعة السفر من ضي في علبة معدنية صغيرة برائحة ياسمين وحمضيات ومسك، ترافقك في السفر والفندق والمكتب. شمعة معطرة عملية لمن يحب أن يحمل أجواء بيته معه، وهدية ذكية للمسافرين في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: ياسمين في الافتتاحية، وحمضيات في القلب، ومسك في القاعدة. الاستخدامات: غرف الفنادق، المكتب، وحقيبة السفر بعد التأكد من قواعد مكان الإقامة بشأن الشموع. مدة الاحتراق التقريبية 22 ساعة. أغلق العلبة بعد أن تبرد الشمعة تماماً ولا تشعلها قرب الستائر أو الأقمشة.",
+   "keywords": [
+    "شمعة سفر",
+    "شموع صغيرة",
+    "شمعة معطرة للفندق",
+    "هدية مسافر",
+    "شموع عملية",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Travel Candle",
+   "description": "A small metal tin to keep you company on trips and in hotels.",
+   "type": "Travel",
+   "scent": "Jasmine",
+   "notes": {
+    "top": "Jasmine",
+    "heart": "Citrus",
+    "base": "Musk"
+   },
+   "salesDescription": "A small metal tin to keep you company on trips and in hotels.",
+   "detailedDescription": "Scent notes: Jasmine, Citrus, Musk. Approximate burn time 22 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "travel candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 15,
+  "slug": "ramadan-lantern",
+  "type": "موسمية",
+  "scent": "عود",
+  "price": 149,
+  "prices": {},
+  "burnHours": 60,
+  "image": "https://images.pexels.com/photos/7019998/pexels-photo-7019998.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "فانوس ليالي رمضان",
+   "description": "فانوس شمعي لأجواء رمضان والسهرات العائلية.",
+   "notes": {
+    "top": "عود",
+    "heart": "تمر",
+    "base": "عنبر"
+   },
+   "salesDescription": "فانوس ليالي رمضان من ضي فانوس شمعي برائحة عود وتمر وعنبر يضفي على سهرات رمضان والعائلة أجواء دافئة. قطعة موسمية لطاولة الإفطار والمجلس وهدايا رمضان، تجمع نور الشمعة وروح الشهر في بيوت السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: عود في الافتتاحية، وتمر في القلب، وعنبر في القاعدة. الاستخدامات: طاولة الإفطار، المجلس، سهرات رمضان العائلية، وهدايا الشهر الكريم. مدة الاحتراق التقريبية 60 ساعة. يوضع على سطح ثابت مقاوم للحرارة وبعيداً عن الأطفال والزينة القابلة للاشتعال.",
+   "keywords": [
+    "فانوس رمضان شمعي",
+    "شموع رمضان",
+    "هدايا رمضان",
+    "شمعة عود رمضانية",
+    "ديكور رمضان",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Ramadan Nights Lantern",
+   "description": "A wax lantern for Ramadan atmosphere and family evenings.",
+   "type": "Seasonal",
+   "scent": "Oud",
+   "notes": {
+    "top": "Oud",
+    "heart": "Dates",
+    "base": "Amber"
+   },
+   "salesDescription": "A wax lantern for Ramadan atmosphere and family evenings.",
+   "detailedDescription": "Scent notes: Oud, Dates, Amber. Approximate burn time 60 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "ramadan nights lantern",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 16,
+  "slug": "citronella",
+  "type": "خارجية",
+  "scent": "حمضيات",
+  "price": 79,
+  "prices": {},
+  "burnHours": 35,
+  "image": "https://images.pexels.com/photos/7004671/pexels-photo-7004671.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة سترونيلا خارجية",
+   "description": "للجلسات الخارجية، رائحة حمضية منعشة في الهواء الطلق.",
+   "notes": {
+    "top": "سترونيلا",
+    "heart": "ليمون",
+    "base": "نعناع"
+   },
+   "salesDescription": "شمعة سترونيلا خارجية من ضي برائحة حمضية منعشة من السترونيلا والليمون والنعناع، مصممة للجلسات الخارجية والحديقة والبلكونة. شمعة خارجية عملية لأمسيات الصيف في السعودية ومصر، برائحة نظيفة محببة في الهواء الطلق.",
+   "detailedDescription": "النوتات العطرية: سترونيلا في الافتتاحية، وليمون في القلب، ونعناع في القاعدة. الاستخدامات: الحديقة، البلكونة، الجلسات الخارجية، وحول طاولة العشاء في الهواء الطلق. مدة الاحتراق التقريبية 35 ساعة. لا نعد بنتيجة مضمونة ضد الحشرات، فالفعالية تختلف بحسب المكان والهواء، وتستخدم في الخارج أو مكان جيد التهوية.",
+   "keywords": [
+    "شمعة سترونيلا",
+    "شموع خارجية",
+    "شمعة حديقة",
+    "شموع بلكونة",
+    "جلسات خارجية",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Outdoor Citronella",
+   "description": "For outdoor seating, with a fresh citrus scent.",
+   "type": "Outdoor",
+   "scent": "Citrus",
+   "notes": {
+    "top": "Citronella",
+    "heart": "Lemon",
+    "base": "Mint"
+   },
+   "salesDescription": "For outdoor seating, with a fresh citrus scent.",
+   "detailedDescription": "Scent notes: Citronella, Lemon, Mint. Approximate burn time 35 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "outdoor citronella",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 17,
+  "slug": "mini-favors",
+  "type": "توزيعات",
+  "scent": "مسك",
+  "price": 25,
+  "prices": {},
+  "burnHours": 8,
+  "image": "https://images.pexels.com/photos/6755802/pexels-photo-6755802.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "ميني توزيعات",
+   "description": "شموع صغيرة للتوزيعات والمناسبات، تباع بالحبة.",
+   "notes": {
+    "top": "مسك",
+    "heart": "ورد",
+    "base": "فانيليا"
+   },
+   "salesDescription": "ميني توزيعات ضي شموع صغيرة برائحة مسك وورد وفانيليا، تباع بالحبة وتناسب توزيعات الأفراح والمواليد والمناسبات. هدية صغيرة أنيقة لضيوفك في السعودية ومصر، بشكل بسيط يليق بطاولات الاحتفال وبطاقات الشكر.",
+   "detailedDescription": "النوتات العطرية: مسك في الافتتاحية، وورد في القلب، وفانيليا في القاعدة. الاستخدامات: توزيعات الأفراح، المواليد، حفلات التخرج، وهدايا الضيوف. مدة الاحتراق التقريبية 8 ساعات للحبة. يفضل طلب الكمية مبكراً قبل المناسبة، وتشعل كل حبة على قاعدة مقاومة للحرارة.",
+   "keywords": [
+    "توزيعات شموع",
+    "ميني شموع",
+    "توزيعات أفراح",
+    "توزيعات مواليد",
+    "هدايا مناسبات",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Mini Favors",
+   "description": "Small candles for favors and events, sold individually.",
+   "type": "Favors",
+   "scent": "Musk",
+   "notes": {
+    "top": "Musk",
+    "heart": "Rose",
+    "base": "Vanilla"
+   },
+   "salesDescription": "Small candles for favors and events, sold individually.",
+   "detailedDescription": "Scent notes: Musk, Rose, Vanilla. Approximate burn time 8 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "mini favors",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 18,
+  "slug": "kids-safe",
+  "type": "أطفال",
+  "scent": "فانيليا",
+  "price": 45,
+  "prices": {},
+  "burnHours": 15,
+  "image": "https://images.pexels.com/photos/6755792/pexels-photo-6755792.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شموع أطفال بأشكال لطيفة",
+   "description": "أشكال لطيفة لغرف الأطفال، والإشعال بإشراف الكبار فقط.",
+   "notes": {
+    "top": "فانيليا",
+    "heart": "حليب",
+    "base": "مسك خفيف"
+   },
+   "salesDescription": "شموع بأشكال لطيفة من ضي بأشكال لطيفة ورائحة فانيليا وحليب ومسك خفيف، مصممة كقطع ديكور محببة لغرف الأطفال. تستخدم دائماً بإشراف الكبار فقط، وهي هدية لطيفة لأعياد ميلاد الأطفال وغرفهم في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: فانيليا في الافتتاحية، وحليب في القلب، ومسك خفيف في القاعدة. الاستخدامات: ديكور غرف الأطفال وأعياد الميلاد، والإشعال بإشراف شخص بالغ فقط وبعيداً عن متناول الأطفال. مدة الاحتراق التقريبية 15 ساعة. لا تترك أي شمعة مشتعلة في غرفة طفل من غير مراقبة مباشرة.",
+   "keywords": [
+    "شموع أطفال",
+    "شمعة ديكور أطفال",
+    "هدية أطفال",
+    "شموع أشكال لطيفة",
+    "غرف أطفال",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Kids Safe Candles",
+   "description": "Cute shapes and gentle wax for children's rooms, with adult supervision.",
+   "type": "Kids",
+   "scent": "Vanilla",
+   "notes": {
+    "top": "Vanilla",
+    "heart": "Milk",
+    "base": "Light musk"
+   },
+   "salesDescription": "Cute shapes and gentle wax for children's rooms, with adult supervision.",
+   "detailedDescription": "Scent notes: Vanilla, Milk, Light musk. Approximate burn time 15 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "kids safe candles",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 19,
+  "slug": "black-box",
+  "type": "هدايا",
+  "scent": "عود",
+  "price": 199,
+  "prices": {},
+  "burnHours": 55,
+  "image": "https://images.pexels.com/photos/6755803/pexels-photo-6755803.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "بوكس ضي الأسود، هدية فاخرة",
+   "description": "شمعة عود وعنبر في بوكس أسود فاخر جاهز للإهداء.",
+   "notes": {
+    "top": "عود",
+    "heart": "عنبر",
+    "base": "مسك"
+   },
+   "salesDescription": "بوكس ضي الأسود هدية فاخرة تجمع شمعة عود وعنبر في علبة سوداء أنيقة جاهزة للإهداء من غير تغليف إضافي. اختيار راق لهدايا العملاء والمناسبات والزيارات في السعودية ومصر، برائحة شرقية دافئة وحضور يليق بالمجلس وغرفة المعيشة.",
+   "detailedDescription": "النوتات العطرية: عود في الافتتاحية، وعنبر في القلب، ومسك في القاعدة. الاستخدامات: هدايا العملاء، المناسبات، الزيارات، والمجلس وغرفة المعيشة بعد الإهداء. مدة الاحتراق التقريبية 55 ساعة. قص الفتيل قبل كل إشعال.",
+   "keywords": [
+    "بوكس هدية شموع",
+    "هدية فاخرة",
+    "شمعة عود هدية",
+    "هدايا عملاء",
+    "شموع فاخرة",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "DAI Black Box, Luxury Gift",
+   "description": "An oud and amber candle in a premium black box, ready to gift.",
+   "type": "Gifts",
+   "scent": "Oud",
+   "notes": {
+    "top": "Oud",
+    "heart": "Amber",
+    "base": "Musk"
+   },
+   "salesDescription": "An oud and amber candle in a premium black box, ready to gift.",
+   "detailedDescription": "Scent notes: Oud, Amber, Musk. Approximate burn time 55 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "dai black box, luxury gift",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 20,
+  "slug": "gift-set",
+  "type": "هدايا",
+  "scent": "متنوع",
+  "price": 249,
+  "prices": {},
+  "burnHours": 120,
+  "image": "https://images.pexels.com/photos/7234509/pexels-photo-7234509.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "طقم هدايا الروائح الثلاث",
+   "description": "ثلاث شموع صغيرة: عود ومسك وياسمين في علبة واحدة.",
+   "notes": {
+    "top": "عود",
+    "heart": "مسك",
+    "base": "ياسمين"
+   },
+   "salesDescription": "طقم هدايا الروائح الثلاث من ضي يجمع ثلاث شموع صغيرة بروائح العود والمسك والياسمين في علبة واحدة. طقم شموع هدية مثالي لمن يريد تجربة روائح ضي الأساسية أو إهداء مجموعة متنوعة أنيقة في السعودية ومصر.",
+   "detailedDescription": "النوتات العطرية: عود ومسك وياسمين، كل شمعة برائحة مستقلة تناسب وقتاً ومكاناً مختلفاً. الاستخدامات: الهدايا، تجربة الروائح، غرف متعددة في البيت، وضيافة المناسبات. مدة الاحتراق التقريبية 120 ساعة لمجموع الشموع الثلاث. أشعل كل شمعة على حدة وقص فتيلها قبل الاستخدام.",
+   "keywords": [
+    "طقم هدايا شموع",
+    "مجموعة شموع",
+    "هدية شموع متنوعة",
+    "شموع عود ومسك وياسمين",
+    "هدايا فاخرة",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Three Scents Gift Set",
+   "description": "Three small candles in one box: oud, musk and jasmine.",
+   "type": "Gifts",
+   "scent": "Assorted",
+   "notes": {
+    "top": "Oud",
+    "heart": "Musk",
+    "base": "Jasmine"
+   },
+   "salesDescription": "Three small candles in one box: oud, musk and jasmine.",
+   "detailedDescription": "Scent notes: Oud, Musk, Jasmine. Approximate burn time 120 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "three scents gift set",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 21,
+  "slug": "pillar",
+  "type": "كلاسيك",
+  "scent": "بدون رائحة",
+  "price": 75,
+  "prices": {},
+  "burnHours": 70,
+  "image": "https://images.pexels.com/photos/6755795/pexels-photo-6755795.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "شمعة عمودية كلاسيك",
+   "description": "عمود شمعي أنيق لطاولة الطعام والمناسبات.",
+   "notes": {
+    "top": "",
+    "heart": "",
+    "base": ""
+   },
+   "salesDescription": "شمعة عمودية كلاسيك من ضي بلا رائحة، عمود شمعي أنيق لطاولة الطعام والمناسبات والديكور الكلاسيكي. اختيار من يحب نور الشمعة الصافي من غير عطر، وتناسب الشمعدانات والتنسيقات الطويلة في بيوت السعودية ومصر.",
+   "detailedDescription": "المكونات والطبيعة: شمع بلا نوتات عطرية مضافة. الاستخدامات: طاولة الطعام، المناسبات، الشمعدانات، وتنسيقات الديكور الكلاسيكية. مدة الاحتراق التقريبية 70 ساعة. توضع على قاعدة مقاومة للحرارة لاحتواء الشمع الذائب، وبعيداً عن التيارات الهوائية حتى يحترق العمود بتساو.",
+   "keywords": [
+    "شمعة عمودية",
+    "شموع بلا رائحة",
+    "شموع طاولة طعام",
+    "شموع كلاسيك",
+    "ديكور مناسبات",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Classic Pillar Candle",
+   "description": "An elegant pillar for dining tables and occasions.",
+   "type": "Classic",
+   "scent": "Unscented",
+   "notes": {
+    "top": "Pure wax",
+    "heart": "",
+    "base": ""
+   },
+   "salesDescription": "An elegant pillar for dining tables and occasions.",
+   "detailedDescription": "Scent notes: Pure wax. Approximate burn time 70 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "classic pillar candle",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ },
+ {
+  "id": 22,
+  "slug": "subscription",
+  "type": "اشتراك",
+  "scent": "متنوع",
+  "price": 99,
+  "prices": {},
+  "burnHours": 45,
+  "image": "https://images.pexels.com/photos/7233962/pexels-photo-7233962.jpeg?auto=compress&cs=tinysrgb&w=900",
+  "featured": false,
+  "published": true,
+  "stock": null,
+  "ar": {
+   "name": "اشتراك رائحة الشهر",
+   "description": "شمعة جديدة كل شهر برائحة موسمية تصل لبابك.",
+   "notes": {
+    "top": "",
+    "heart": "",
+    "base": "مسك"
+   },
+   "salesDescription": "شمعة رائحة الشهر من ضي برائحة موسمية متجددة، اختيار مناسب لتجربة روائح الموسم أو الإهداء في السعودية ومصر. هذا المنتج طلب لمرة واحدة وليس اشتراكاً متكرراً.",
+   "detailedDescription": "النوتات العطرية: رائحة موسمية متجددة كل شهر مع قاعدة مسك ناعمة بحسب إصدار الشهر. الاستخدامات: غرفة المعيشة وغرفة النوم وتجربة روائح جديدة دورياً. مدة الاحتراق التقريبية 45 ساعة لشمعة الشهر. يباع كطلب لمرة واحدة عند إتمام الشراء.",
+   "keywords": [
+    "اشتراك شموع شهري",
+    "شمعة كل شهر",
+    "اشتراك رائحة الشهر",
+    "هدية اشتراك",
+    "شموع موسمية",
+    "شموع السعودية",
+    "شموع مصر"
+   ]
+  },
+  "en": {
+   "name": "Scent of the Month Subscription",
+   "description": "A new seasonally scented candle delivered to your door every month.",
+   "type": "Subscription",
+   "scent": "Assorted",
+   "notes": {
+    "top": "Seasonal",
+    "heart": "Rotating",
+    "base": "Musk"
+   },
+   "salesDescription": "A new seasonally scented candle delivered to your door every month.",
+   "detailedDescription": "Scent notes: Seasonal, Rotating, Musk. Approximate burn time 45 hours. Trim the wick before each burn and never leave a lit candle unattended.",
+   "keywords": [
+    "scent of the month subscription",
+    "scented candles",
+    "candles Saudi Arabia",
+    "candles Egypt"
+   ]
+  }
+ }
 ]

@@ -46,12 +46,12 @@ export const quoteCart = items =>
   (location.hostname.endsWith('github.io') ? staticQuote(items) : request(`/api/v1/cart/quote?${q()}`, jsonPost({ market: boot.market, items })).catch(() => staticQuote(items)));
 
 export const createOrder = (payload, idempotencyKey) =>
-  location.hostname.endsWith('github.io') ? lovableOrder(payload)
+  location.hostname.endsWith('github.io') ? lovableOrder(payload, idempotencyKey)
   : request(`/api/v1/orders?${q()}`, jsonPost({ ...payload, market: boot.market, locale: getLang() }, { 'Idempotency-Key': idempotencyKey })).catch(err => { if (err.status && err.status < 500 && err.status !== 404) throw err; return staticOrder(payload); });
 
 // واجهة GitHub Pages ترسل الطلب لباك إند Lovable المنشور ليظهر في داشبورد الطلبات.
 // لا fallback تجريبي صامت هنا: لو فشل الإرسال يظهر الخطأ للعميل ولا يُدّعى أن الطلب وصل.
-async function lovableOrder(payload) {
+async function lovableOrder(payload, idempotencyKey) {
   const body = {
     customerName: payload.customerName,
     phone: payload.phone,
@@ -60,9 +60,10 @@ async function lovableOrder(payload) {
     city: payload.city,
     address: payload.address,
     items: (payload.items || []).map(i => ({ productId: i.productId, quantity: i.quantity })),
-    paymentMethod: 'cod'
+    paymentMethod: 'cod',
+    ...(payload.notes ? { notes: payload.notes } : {})
   };
-  const data = await request('https://dai-orders-dashboard.lovable.app/api/public/create-order', jsonPost(body), 20000);
+  const data = await request('https://dai-orders-dashboard.lovable.app/api/public/create-order', jsonPost(body, idempotencyKey ? { 'Idempotency-Key': idempotencyKey } : {}), 20000);
   const quote = await staticQuote(payload.items || []);
   const order = { ...quote,
     orderNumber: data?.orderNumber || data?.order_number || data?.order?.orderNumber || data?.order?.order_number || data?.id,
