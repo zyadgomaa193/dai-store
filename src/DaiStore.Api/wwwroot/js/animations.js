@@ -137,7 +137,9 @@ export async function playPageTransition(swap) {
   app.classList.add('page-leave');
   await new Promise(r => setTimeout(r, 150));
   if (gen !== transitionGen) { await swap(); return; }   // تنقل سريع: الأحدث يكسب
-  try { await swap(); } finally {
+  // سقف للإخفاء: لو التحميل بطيء ترجع الصفحة القديمة تظهر بدل فراغ
+  const cap = setTimeout(() => { if (gen === transitionGen) app.classList.remove('page-leave'); }, 400);
+  try { await swap(); } finally { clearTimeout(cap);
     if (gen === transitionGen) {
       app.classList.remove('page-leave');
       app.classList.add('page-enter');
