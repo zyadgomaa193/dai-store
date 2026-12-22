@@ -1,7 +1,7 @@
 // صفحات الموقع: الرئيسية، المتجر، المنتج، المجموعات، الحكاية، التواصل، السياسات، الدفع، الطلب، 404
-import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api.js?v=7';
+import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api.js?v=9';
 import { cart, toast } from './cart.js';
-import { productCard, bindAddButtons, imgSrc } from './components.js?v=7';
+import { productCard, bindAddButtons, imgSrc } from './components.js?v=9';
 import { logoMark } from './logo.js';
 import { startEmbers, initReveal, heroParallax } from './animations.js';
 import { t, te, isEn } from './i18n.js';
@@ -46,7 +46,27 @@ export async function homePage() {
   if (!alive(id)) return;
   setMeta('', t('hero.text'));
   const featured = products.filter(p => p.featured);
-  const cols = collectionList(products);
+  const byType = k => products.filter(p => p.typeKey === k);
+  const mainTypes = ['عطرية', 'زيوت', 'قوالب', 'هدايا'];
+  const rest = products.filter(p => !mainTypes.includes(p.typeKey));
+  const HOME_SECTIONS = [
+    ['عطرية', 'col.scented', 'home.scentedD', 'oud-amber'],
+    ['زيوت', 'col.oils', 'home.oilsD', 'massage-oil'],
+    ['قوالب', 'col.molds', 'home.moldsD', 'rose-mold'],
+    ['هدايا', 'col.gifts', 'home.giftsD', 'black-box']
+  ];
+  const bannerSection = (title, desc, img, list, shopHref) => section(`
+    <a class="cat-banner reveal" href="${shopHref}">
+      <img src="${esc(imgSrc(img))}" alt="" loading="lazy">
+      <span class="cat-banner-text"><h2>${esc(title)}</h2><p>${esc(desc)}</p>
+      <span class="cat-banner-cta">${te('home.shopSection')}</span></span></a>
+    <div class="grid cat-grid">${list.map(productCard).join('')}</div>`, 'cat-section');
+  const sectionsHtml = HOME_SECTIONS.map(([k, tk, dk, slug]) => {
+    const list = byType(k); if (!list.length) return '';
+    const hero = products.find(x => x.slug === slug) || list[0];
+    return bannerSection(t(tk), t(dk), hero.image, list, `${href('shop')}?type=${encodeURIComponent(k)}`);
+  }).join('') + (rest.length ? bannerSection(t('home.more'), t('home.moreD'),
+    (products.find(x => x.slug === 'ramadan-lantern') || rest[0]).image, rest, href('shop')) : '');
   app().innerHTML = `
   <section class="hero">
     <div class="breath"></div><canvas id="embers" aria-hidden="true"></canvas>
@@ -61,8 +81,7 @@ export async function homePage() {
   <div class="marquee" aria-hidden="true"><span class="track">${esc(t('marquee')).repeat(8)}</span></div>
   ${section(`<div class="section-head reveal"><h2>${te('home.featured')}</h2><p>${te('home.featuredSub')}</p></div>
     <div class="grid">${featured.map(productCard).join('')}</div>`)}
-  ${section(`<div class="section-head reveal"><h2>${te('home.collections')}</h2></div>
-    <div class="grid">${cols.map(collectionTile).join('')}</div>`)}
+  ${sectionsHtml}
   ${section(`<div class="section-head reveal"><h2>${te('home.why')}</h2></div>
     <div class="grid">${[1, 2, 3].map(n => `<article class="card reveal"><div class="body"><h3>${te('home.why' + n + 't')}</h3><p class="meta">${te('home.why' + n + 'd')}</p></div></article>`).join('')}</div>`, 'dark')}`;
   startEmbers($('#embers'));
