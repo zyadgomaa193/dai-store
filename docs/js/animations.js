@@ -95,16 +95,33 @@ export async function heroParallax(el) {
 }
 export function killScrollTriggers() { window.ScrollTrigger?.getAll().forEach(t => t.kill()); }
 
-// ---------- مؤشر ماوس متوهج على الديسكتوب فقط ----------
+// ---------- مؤشر اللوجو على الديسكتوب فقط: اللوجو مصغر، الشعلة المولعة رأس المؤشر ----------
 export function initCursorGlow() {
   const glow = document.getElementById('cursor-glow');
-  if (!glow || reduced || matchMedia('(pointer:coarse)').matches) return;
-  let x = -400, y = -400, tx = x, ty = y, active = false;
-  addEventListener('pointermove', e => { tx = e.clientX; ty = e.clientY; if (!active) { active = true; loop(); } });
-  function loop() {
-    x += (tx - x) * .08; y += (ty - y) * .08;
-    glow.style.left = x + 'px'; glow.style.top = y + 'px';
-    if (Math.abs(tx - x) < .5 && Math.abs(ty - y) < .5) { active = false; return; }   // يتوقف عند السكون
-    requestAnimationFrame(loop);
-  }
+  if (!glow || reduced || !matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  glow.innerHTML = `
+  <svg viewBox="0 0 150 150" aria-hidden="true">
+    <defs>
+      <radialGradient id="cursor-flame" cx="50%" cy="72%" r="65%">
+        <stop offset="0%" stop-color="#FFF3C4"/><stop offset="45%" stop-color="#E8A94E"/><stop offset="100%" stop-color="#C96A1B"/>
+      </radialGradient>
+    </defs>
+    <circle cx="75" cy="75" r="63" fill="rgba(42,26,18,.28)" stroke="#C98A2D" stroke-width="5"/>
+    <g fill="none" stroke="#7A4A12" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M75 63 V57"/>
+      <path d="M43 63 H107 V95 Q107 121 80 124.5 Q43 121 43 95 Z"/>
+      <path d="M43 72 Q64 79 83 71.5 Q98 65.5 107 71" stroke-width="4.5"/>
+      <path d="M43 76 Q72 72 88.5 89 Q101 103 89 121" stroke-width="4.5"/>
+    </g>
+    <path class="flame" fill="url(#cursor-flame)" stroke="#C96A1B" stroke-width="2.5"
+      d="M75 32 C81.5 42.5 84.5 47.5 84.5 53.5 a9.5 9.5 0 1 1 -19 0 C65.5 47.5 68.5 42.5 75 32Z"/>
+  </svg>`;
+  document.documentElement.classList.add('cursor-logo-on');
+  addEventListener('pointermove', e => {
+    // فوق حقول الكتابة يرجع المؤشر الطبيعي ويختفي اللوجو
+    const typing = e.target.closest?.('input,textarea,select');
+    glow.classList.toggle('on', !typing);
+    glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px';
+  }, { passive: true });
+  document.addEventListener('mouseleave', () => glow.classList.remove('on'));
 }

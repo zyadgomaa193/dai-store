@@ -3,9 +3,18 @@
 .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
 .js .reveal.in{opacity:1;transform:none}
 .gsap-on .reveal{transition:none}
-#cursor-glow{position:fixed;width:180px;height:180px;border-radius:50%;pointer-events:none;z-index:9999;
-  background:radial-gradient(circle,rgba(255,214,140,.95) 0 4px,rgba(232,169,78,.55) 12%,rgba(232,169,78,.22) 38%,transparent 68%);border:1.5px solid rgba(255,214,140,.65);box-shadow:0 0 42px 14px rgba(232,169,78,.45),inset 0 0 34px rgba(255,190,90,.5);
-  transform:translate(-50%,-50%);left:-400px;top:-400px;mix-blend-mode:normal;will-change:left,top}
+/* مؤشر اللوجو: اللوجو مصغر بحجم الماوس، الشعلة المولعة هي رأس المؤشر، وحواليها وهج خفيف */
+#cursor-glow{position:fixed;width:36px;height:36px;pointer-events:none;z-index:9999;
+  left:-400px;top:-400px;opacity:0;transition:opacity .15s ease;will-change:left,top;
+  /* رأس الشعلة عند نقطة الضغط: الشعلة في اللوجو عند 50% أفقياً و21% رأسياً */
+  transform:translate(-50%,-21%);
+  filter:drop-shadow(0 0 6px rgba(232,169,78,.75)) drop-shadow(0 0 14px rgba(232,169,78,.35))}
+#cursor-glow.on{opacity:1}
+#cursor-glow svg{display:block;width:100%;height:100%;overflow:visible}
+#cursor-glow .flame{transform-origin:75px 63px;animation:flame-flicker .9s ease-in-out infinite alternate}
+@keyframes flame-flicker{from{transform:scale(1) rotate(-2deg)}to{transform:scale(1.12,1.22) rotate(2.5deg)}}
+html.cursor-logo-on,html.cursor-logo-on *{cursor:none!important}
+html.cursor-logo-on input,html.cursor-logo-on textarea,html.cursor-logo-on select{cursor:auto!important}
 @media(pointer:coarse){#cursor-glow{display:none}}
 .float-slow{animation:floaty 6s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
