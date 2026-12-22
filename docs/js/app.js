@@ -1,6 +1,6 @@
 // نقطة دخول الواجهة: توجيه بروابط نظيفة وربط المكونات
 import { renderHeader, renderFooter, refreshHeader, initCart } from './components.js?v=10';
-import { initCursorGlow, killScrollTriggers } from './animations.js?v=8';
+import { initCursorGlow, killScrollTriggers, playPageTransition } from './animations.js?v=9';
 import {
   homePage, shopPage, productPage, collectionsPage, storyPage, contactPage, policyPage,
   checkoutPage, orderPage, notFoundPage, beginNav
@@ -23,7 +23,7 @@ async function route() {
   killScrollTriggers();
   refreshHeader();
   if (!first) window.scrollTo({ top: 0 });
-  try {
+  const render = async () => { try {
     switch (route) {
       case '': await homePage(); break;
       case 'shop': await shopPage(); break;
@@ -39,7 +39,8 @@ async function route() {
   } catch (err) {
     console.error(err);
     document.getElementById('app').innerHTML = '<section class="section"><div class="wrap center"><p role="alert">Something went wrong / حدث خطأ غير متوقع</p></div></section>';
-  }
+  } };
+  if (first) await render(); else await playPageTransition(render);
   // بعد التنقل نقل التركيز لمحتوى الصفحة ليقرأه قارئ الشاشة، ولا نفعل ذلك عند أول تحميل
   if (!first) document.getElementById('app').focus({ preventScroll: true });
   first = false;

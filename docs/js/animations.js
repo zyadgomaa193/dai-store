@@ -125,3 +125,28 @@ export function initCursorGlow() {
   }, { passive: true });
   document.addEventListener('mouseleave', () => glow.classList.remove('on'));
 }
+
+// ---------- انتقال بين الصفحات بهوية ضي: وهج شمعة يفتح ستارة عنبرية ----------
+// بصري فقط (pointer-events:none) فلا يعطل السلة أو الدفع، ويتخطى عند تقليل الحركة
+let transitionEl = null, transitionBusy = false;
+export async function playPageTransition(swap) {
+  if (reduced) { await swap(); return; }
+  if (!transitionEl) {
+    transitionEl = document.createElement('div');
+    transitionEl.id = 'page-transition';
+    transitionEl.setAttribute('aria-hidden', 'true');
+    transitionEl.innerHTML = '<div class="curtain"></div><div class="smoke"></div><div class="flame-core"></div>';
+    document.body.appendChild(transitionEl);
+  }
+  if (transitionBusy) { await swap(); return; }   // تنقل سريع متتالٍ: بدّل فوراً بلا تراكم
+  transitionBusy = true;
+  transitionEl.classList.remove('run'); void transitionEl.offsetWidth;
+  transitionEl.classList.add('run');
+  const done = new Promise(r => setTimeout(r, 680));
+  await new Promise(r => setTimeout(r, 300));       // ذروة الستارة: بدّل الصفحة تحتها
+  try { await swap(); } finally {
+    await done;
+    transitionEl.classList.remove('run');
+    transitionBusy = false;
+  }
+}
