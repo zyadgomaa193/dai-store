@@ -24,9 +24,9 @@ export function renderHeader() {
       ${boot.markets.length > 1 ? `<label class="sr-only" for="market-select">${te('market.label')}</label>
         <select id="market-select" class="market-select">${markets}</select>` : ''}
       <a class="lang-link" id="lang-link" href="${esc(otherLangPath())}" lang="${isEn() ? 'ar' : 'en'}" hreflang="${isEn() ? 'ar' : 'en'}">${te('lang.other')}</a>
-      <button type="button" class="icon-btn cart-btn" id="open-cart" aria-label="${te('cart.open')}">🛍
+      <button type="button" class="icon-btn cart-btn" id="open-cart" aria-label="${te('cart.open')}"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.6H8a1.8 1.8 0 0 1-1.8-1.6L5 8Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
         <span class="cart-count" id="cart-count" aria-hidden="true">0</span></button>
-      <button type="button" class="icon-btn burger" id="burger" aria-label="${te('cart.menu')}" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+      <button type="button" class="icon-btn burger" id="burger" aria-label="${te('cart.menu')}" aria-expanded="false" aria-controls="mobile-menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
     </div>
   </div>
   <nav class="wrap mobile-menu" id="mobile-menu" aria-label="${te('common.menu')}">${nav}</nav>`;

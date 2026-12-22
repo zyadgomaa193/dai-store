@@ -1,10 +1,10 @@
 /* درج السلة الجانبي وشريط الشحن المجاني */
-#cart-drawer{position:fixed;top:0;inset-inline-end:0;height:100dvh;width:min(400px,92vw);background:var(--ivory-2);
-  z-index:80;visibility:hidden;transition:transform .4s cubic-bezier(.22,1,.36,1),visibility 0s .4s;
+#cart-drawer{position:fixed;top:0;left:0;height:100dvh;width:min(400px,92vw);background:var(--ivory-2);
+  z-index:200;visibility:hidden;transition:transform .4s cubic-bezier(.22,1,.36,1),visibility 0s .4s;
   box-shadow:var(--shadow);display:flex;flex-direction:column}
 html[dir="rtl"] #cart-drawer{transform:translateX(-105%)}
-html[dir="ltr"] #cart-drawer{transform:translateX(105%)}
-#cart-drawer.open{transform:none;visibility:visible;transition:transform .4s cubic-bezier(.22,1,.36,1),visibility 0s}
+html[dir="ltr"] #cart-drawer{left:auto;right:0;transform:translateX(105%)}
+html[dir] #cart-drawer.open{transform:none;visibility:visible;transition:transform .4s cubic-bezier(.22,1,.36,1),visibility 0s}
 .drawer-head h2{font-size:22px}
 .drawer-head{display:flex;justify-content:space-between;align-items:center;padding:20px;border-bottom:1px solid var(--sand)}
 .drawer-items{flex:1;overflow:auto;padding:16px 20px;display:flex;flex-direction:column;gap:16px}
@@ -18,5 +18,5 @@ html[dir="ltr"] #cart-drawer{transform:translateX(105%)}
 .ship-bar{height:8px;background:var(--sand);border-radius:999px;overflow:hidden;margin:8px 0}
 .ship-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--amber),var(--glow));transition:width .5s}
 .drawer-foot{padding:20px;border-top:1px solid var(--sand);display:grid;gap:10px}
-.scrim{position:fixed;inset:0;background:rgba(42,26,18,.45);z-index:70;opacity:0;pointer-events:none;transition:opacity .3s}
+.scrim{position:fixed;inset:0;background:rgba(42,26,18,.45);z-index:190;opacity:0;pointer-events:none;transition:opacity .3s}
 .scrim.on{opacity:1;pointer-events:auto}

@@ -2,10 +2,10 @@
 #site-header{position:sticky;top:0;z-index:60;background:rgba(247,241,230,.92);backdrop-filter:blur(10px);
   border-bottom:1px solid rgba(201,138,45,.25)}
 .header-in{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;color:var(--brown)}
+.brand{display:flex;align-items:center;gap:12px;color:var(--brown);flex:none}.brand>span{white-space:nowrap;line-height:1.15}
 .brand svg{width:48px;height:48px}
 .brand .name{font-family:var(--font-head);font-size:30px;font-weight:700;line-height:1}
-.brand .sub{font-size:10px;letter-spacing:3px;color:var(--amber-ink)}
+.brand .sub{font-size:10px;letter-spacing:1.5px;white-space:nowrap;color:var(--amber-ink)}
 nav.main{display:flex;gap:26px;font-weight:500}
 nav.main a{position:relative;padding:4px 0}
 nav.main a::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:0;height:2px;background:var(--amber);transition:width .3s}
