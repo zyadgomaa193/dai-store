@@ -55,18 +55,18 @@ export async function homePage() {
     ['قوالب', 'col.molds', 'home.moldsD', 'rose-mold'],
     ['هدايا', 'col.gifts', 'home.giftsD', 'black-box']
   ];
-  const bannerSection = (title, desc, img, list, shopHref) => section(`
+  const bannerSection = (title, desc, img, list, shopHref, cta = 'home.shopSection') => section(`
     <a class="cat-banner reveal" href="${shopHref}">
       <img src="${esc(imgSrc(img))}" alt="" loading="lazy">
       <span class="cat-banner-text"><h2>${esc(title)}</h2><p>${esc(desc)}</p>
-      <span class="cat-banner-cta">${te('home.shopSection')}</span></span></a>
+      <span class="cat-banner-cta">${te(cta)}</span></span></a>
     <div class="grid cat-grid">${list.map(productCard).join('')}</div>`, 'cat-section');
   const sectionsHtml = HOME_SECTIONS.map(([k, tk, dk, slug]) => {
     const list = byType(k); if (!list.length) return '';
     const hero = products.find(x => x.slug === slug) || list[0];
     return bannerSection(t(tk), t(dk), hero.image, list, `${href('shop')}?type=${encodeURIComponent(k)}`);
   }).join('') + (rest.length ? bannerSection(t('home.more'), t('home.moreD'),
-    (products.find(x => x.slug === 'ramadan-lantern') || rest[0]).image, rest, href('shop')) : '');
+    (products.find(x => x.slug === 'ramadan-lantern') || rest[0]).image, rest, href('shop'), 'home.shopAll') : '');
   app().innerHTML = `
   <section class="hero">
     <div class="breath"></div><canvas id="embers" aria-hidden="true"></canvas>

@@ -1,6 +1,6 @@
 // المكونات المشتركة: الهيدر، الفوتر، بطاقة المنتج، ودرج السلة (مع إمكانية الوصول)
 import { cart, toast } from './cart.js';
-import { getProducts, quoteCart } from './api.js?v=7';
+import { getProducts, quoteCart } from './api.js?v=9';
 import { t, te, isEn } from './i18n.js';
 import { boot, market, money, switchMarket } from './settings.js';
 import { esc, $, $$ } from './util.js';
@@ -8,7 +8,7 @@ import { href, otherLangPath, parse, basePath } from './router.js';
 import { logoMark } from './logo.js';
 
 const navLinks = () => [['', 'nav.home'], ['shop', 'nav.shop'], ['collections', 'nav.collections'], ['story', 'nav.story'], ['contact', 'nav.contact']];
-export const imgSrc = src => (/^(https?:)?\/\//.test(src) ? src : basePath() + '/' + src.replace(/^\/+/, ''));
+export const imgSrc = src => (/^(https?:|data:)/.test(src) || /^\/\//.test(src) ? src : basePath() + '/' + src.replace(/^\/+/, ''));
 
 export function renderHeader() {
   const nav = navLinks().map(([r, k]) => `<a href="${href(r)}" data-route="${r}">${te(k)}</a>`).join('');
