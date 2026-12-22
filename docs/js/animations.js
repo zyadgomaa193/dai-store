@@ -138,7 +138,7 @@ export async function playPageTransition(swap) {
     transitionEl.innerHTML = '<div class="curtain"></div><div class="smoke"></div><div class="flame-core"></div>';
     document.body.appendChild(transitionEl);
   }
-  if (transitionBusy) { await swap(); return; }   // تنقل سريع متتالٍ: بدّل فوراً بلا تراكم
+  if (transitionBusy) { await new Promise(r => setTimeout(r, 320)); await swap(); return; }   // تنقل سريع: استنى ذروة الستارة ثم بدّل أحدث صفحة فقط
   transitionBusy = true;
   transitionEl.classList.remove('run'); void transitionEl.offsetWidth;
   transitionEl.classList.add('run');
