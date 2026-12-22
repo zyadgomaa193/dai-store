@@ -144,7 +144,7 @@ export async function productPage(slug) {
   if (!alive(id)) return;
   const p = products.find(x => x.slug === slug);
   if (!p) return notFoundPage();
-  setMeta(p.name, p.description);
+  setMeta(p.name, p.salesDescription||p.description);
   const max = Math.min(50, p.available ?? 50);
   let qty = 1;
   const related = [...products.filter(x => x.id !== p.id && x.typeKey === p.typeKey),
@@ -157,9 +157,10 @@ export async function productPage(slug) {
       <div class="reveal">
         <p class="meta">${esc(p.type)} · ${esc(p.scent)}</p>
         <h1 class="ptitle">${esc(p.name)}</h1>
-        <p>${esc(p.description)}</p>
+        <p class="sales-desc">${esc(p.salesDescription||p.description)}</p>
         ${notes.length ? `<div class="notes" style="grid-template-columns:repeat(${notes.length},1fr)">${notes.map(([k, v]) => `<div><b>${te('product.' + k)}</b>${esc(v)}</div>`).join('')}</div>` : ''}
         ${p.burnHours ? `<p>${te('product.burn', { h: p.burnHours })}</p>` : ''}
+        ${p.detailedDescription ? `<div class="detail-desc"><h2>${te('product.details')}</h2><p>${esc(p.detailedDescription)}</p></div>` : ''}
         <p class="price big">${money(p.price, p.currency)} <span class="price-note">${te('common.vatIncluded')}</span></p>
         <p class="stock ${p.inStock ? 'ok' : 'out'}" role="status">${p.inStock ? (p.available != null && p.available <= 5 ? te('product.low', { n: p.available }) : te('product.inStock')) : te('common.soldOut')}</p>
         <div class="buy">

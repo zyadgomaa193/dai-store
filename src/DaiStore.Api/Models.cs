@@ -3,7 +3,8 @@ namespace DaiStore.Api;
 
 // ---------- الكتالوج (كما في Data/products.json) ----------
 public sealed record NotesText(string Top = "", string Heart = "", string Base = "");
-public sealed record LocaleText(string Name, string Description, NotesText Notes, string? Type = null, string? Scent = null);
+public sealed record LocaleText(string Name, string Description, NotesText Notes, string? Type = null, string? Scent = null,
+    string? SalesDescription = null, string? DetailedDescription = null, List<string>? Keywords = null);
 
 public sealed record CatalogProduct(
     int Id, string Slug, string Type, string Scent, decimal Price,
@@ -14,7 +15,8 @@ public sealed record CatalogProduct(
 public sealed record ProductDto(
     int Id, string Slug, string Name, string Type, string TypeKey, string Scent, string ScentKey,
     decimal Price, string Currency, int BurnHours, string Image, string Description,
-    NotesText Notes, bool Featured, bool InStock, int? Available);
+    NotesText Notes, bool Featured, bool InStock, int? Available,
+    string? SalesDescription = null, string? DetailedDescription = null, List<string>? Keywords = null);
 
 public sealed record CartItemRequest(int ProductId, int Quantity);
 public sealed record QuoteRequest(string? Market, List<CartItemRequest>? Items);

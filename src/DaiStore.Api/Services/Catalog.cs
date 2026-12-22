@@ -73,7 +73,7 @@ public sealed class CatalogService
         var avail = Available(p);
         return new ProductDto(p.Id, p.Slug, t.Name, t.Type ?? p.Type, p.Type, t.Scent ?? p.Scent, p.Scent,
             price.Value, m.Currency, p.BurnHours, p.Image, t.Description, t.Notes, p.Featured,
-            avail is null || avail > 0, avail);
+            avail is null || avail > 0, avail, t.SalesDescription ?? t.Description, t.DetailedDescription, t.Keywords);
     }
 
     public List<ProductDto> List(string marketCode, string? locale, string? type = null, string? scent = null,

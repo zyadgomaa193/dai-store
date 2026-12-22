@@ -66,7 +66,7 @@ async function staticProducts() {
     const t = en ? p.en : p.ar;
     const price = p.prices?.[boot.market] ?? (boot.market === 'SA' ? p.price : Math.round(p.price * 12.5 / 5) * 5);
     return { id:p.id, slug:p.slug, name:t.name, type:t.type || p.type, typeKey:p.type, scent:t.scent || p.scent, scentKey:p.scent,
-      price, currency:m.currency, burnHours:p.burnHours, image:p.image, description:t.description, notes:t.notes,
+      price, currency:m.currency, burnHours:p.burnHours, image:p.image, description:t.description, salesDescription:t.salesDescription||t.description, detailedDescription:t.detailedDescription||'', keywords:t.keywords||[], notes:t.notes,
       featured:p.featured, inStock:true, available:null };
   });
 }
