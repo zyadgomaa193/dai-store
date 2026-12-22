@@ -23,13 +23,34 @@ html.cursor-logo-on input,html.cursor-logo-on textarea,html.cursor-logo-on selec
   .reveal{opacity:1;transform:none}
 }
 
-/* انتقال هادئ بين الصفحات: تلاشي وانزلاق خفيف ولمحة عنبرية رقيقة أعلى الصفحة */
-#app{transition:opacity .15s ease,transform .15s ease}
-#app.page-leave{opacity:0;transform:translateY(6px)}
-#app.page-enter{animation:dai-page-in .32s cubic-bezier(.22,1,.36,1) both}
-@keyframes dai-page-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-#app::before{content:"";position:fixed;top:0;inset-inline:0;height:2px;z-index:160;pointer-events:none;
-  background:linear-gradient(90deg,transparent,rgba(201,138,45,.55),transparent);
-  opacity:0;transition:opacity .25s ease}
-#app.page-leave::before,#app.page-enter::before{opacity:1}
-@media(prefers-reduced-motion:reduce){#app{transition:none}#app.page-enter{animation:none}}
+
+/* انتقال الشمعة الولعة بين الصفحات */
+#app{transition:opacity .3s ease,transform .3s ease}
+#app.page-leave{opacity:.25;transform:scale(.992)}
+#app.page-enter{animation:dai-page-in .45s cubic-bezier(.22,1,.36,1) both}
+@keyframes dai-page-in{from{opacity:.3;transform:translateY(14px) scale(.995)}to{opacity:1;transform:none}}
+#dai-flame-transition{position:fixed;inset:0;z-index:300;pointer-events:none;display:grid;place-items:center;opacity:0;visibility:hidden}
+#dai-flame-transition.play{opacity:1;visibility:visible}
+.dft-glow{position:absolute;width:min(92vmin,760px);aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,214,140,.5) 0%,rgba(232,169,78,.28) 38%,rgba(201,106,27,.10) 62%,transparent 72%)}
+#dai-flame-transition.play .dft-glow{animation:dft-glow .95s cubic-bezier(.22,1,.36,1) both}
+@keyframes dft-glow{0%{transform:scale(.25);opacity:0}35%{opacity:1}70%{transform:scale(1.35);opacity:.85}100%{transform:scale(1.7);opacity:0}}
+.dft-candle{position:relative;width:120px;height:170px;filter:drop-shadow(0 0 26px rgba(232,169,78,.8))}
+.dft-candle svg{width:100%;height:100%;overflow:visible}
+#dai-flame-transition.play .dft-candle{animation:dft-candle .95s cubic-bezier(.22,1,.36,1) both}
+@keyframes dft-candle{
+  0%{transform:translateY(46vh) scale(.35);opacity:0}
+  30%{transform:translateY(6vh) scale(.8);opacity:1}
+  52%{transform:translateY(0) scale(1.55);opacity:1}
+  78%{transform:translateY(-4vh) scale(2.6);opacity:.55}
+  100%{transform:translateY(-7vh) scale(3.4);opacity:0}}
+.dft-flame-path{transform-origin:60px 72px}
+#dai-flame-transition.play .dft-flame-path{animation:dft-flame .95s ease-in-out both}
+@keyframes dft-flame{0%,100%{transform:scale(1)}30%{transform:scale(1.15,1.35) rotate(-3deg)}55%{transform:scale(1.5,1.9) rotate(3deg)}80%{transform:scale(1.9,2.5)}}
+.dft-sparks{position:absolute;left:50%;top:26%}
+.dft-sparks i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;opacity:0;
+  background:radial-gradient(circle,#FFF3C4,#E8A94E 70%,transparent);box-shadow:0 0 10px rgba(232,169,78,.9)}
+#dai-flame-transition.play .dft-sparks i{animation:dft-spark .62s cubic-bezier(.16,.84,.44,1) var(--dl) both}
+@keyframes dft-spark{0%{transform:translate(0,0) scale(.4);opacity:0}18%{opacity:1}
+  100%{transform:translate(var(--x),var(--y)) scale(1.15);opacity:0}}
+@media(prefers-reduced-motion:reduce){#dai-flame-transition{display:none}#app{transition:none}#app.page-enter{animation:none}}

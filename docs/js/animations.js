@@ -126,24 +126,47 @@ export function initCursorGlow() {
   document.addEventListener('mouseleave', () => glow.classList.remove('on'));
 }
 
-// ---------- انتقال هادئ بين الصفحات: تلاشي وانزلاق خفيف ولمحة عنبرية رقيقة ----------
-// بلا ستارة ولا وهج مفاجئ: الصفحة تتلاشى بهدوء، تتبدل، ثم تظهر منزلقة قليلاً
+
+// ---------- انتقال الشمعة الولعة: شمعة تطلع، شعلة تفرقع شرر في الهوا، تكبر وتتلاشى على الصفحة الجديدة ----------
+// إبداعي وواضح لكن ناعم: وهج دافئ شفاف لا ستارة معتمة، وكل الحركة أقل من ثانية
 let transitionGen = 0;
+function flameOverlay() {
+  let el = document.getElementById('dai-flame-transition');
+  if (el) return el;
+  el = document.createElement('div');
+  el.id = 'dai-flame-transition'; el.setAttribute('aria-hidden', 'true');
+  const sparks = Array.from({ length: 26 }, (_, i) => {
+    const a = (i / 26) * Math.PI * 2 + (i % 5) * .12;
+    const d = 90 + (i % 7) * 34;
+    return `<i style="--x:${Math.cos(a) * d}px;--y:${Math.sin(a) * d - 70}px;--s:${3 + (i % 4)}px;--dl:${(i % 6) * 28}ms"></i>`;
+  }).join('');
+  el.innerHTML = `<div class="dft-glow"></div><div class="dft-candle">
+    <svg viewBox="0 0 120 170"><defs><radialGradient id="dft-flame" cx="50%" cy="70%" r="65%">
+      <stop offset="0%" stop-color="#FFF6D8"/><stop offset="45%" stop-color="#E8A94E"/><stop offset="100%" stop-color="#C96A1B"/>
+    </radialGradient></defs>
+    <path class="dft-flame-path" fill="url(#dft-flame)" d="M60 6 C72 30 80 42 80 56 a20 20 0 1 1 -40 0 C40 42 48 30 60 6Z"/>
+    <rect x="57" y="72" width="6" height="14" rx="3" fill="#5A3410"/>
+    <path d="M28 86 H92 V132 Q92 158 60 160 Q28 158 28 132 Z" fill="rgba(42,26,18,.92)" stroke="#C98A2D" stroke-width="3"/>
+    <path d="M28 100 Q48 108 68 100 Q82 94 92 100" fill="none" stroke="#E8A94E" stroke-width="3" stroke-linecap="round"/>
+    </svg><div class="dft-sparks">${sparks}</div></div>`;
+  document.body.appendChild(el);
+  return el;
+}
 export async function playPageTransition(swap) {
   const app = document.getElementById('app');
   if (reduced || !app) { await swap(); return; }
   const gen = ++transitionGen;
-  app.classList.remove('page-enter');
+  const overlay = flameOverlay();
+  overlay.classList.remove('play'); void overlay.offsetWidth; overlay.classList.add('play');
   app.classList.add('page-leave');
-  await new Promise(r => setTimeout(r, 150));
-  if (gen !== transitionGen) { await swap(); return; }   // تنقل سريع: الأحدث يكسب
-  // سقف للإخفاء: لو التحميل بطيء ترجع الصفحة القديمة تظهر بدل فراغ
-  const cap = setTimeout(() => { if (gen === transitionGen) app.classList.remove('page-leave'); }, 400);
-  try { await swap(); } finally { clearTimeout(cap);
+  await new Promise(r => setTimeout(r, 430));          // ذروة الولعة: الشمعة كبرت والشرر فرقع
+  if (gen !== transitionGen) { await swap(); return; } // تنقل سريع: الأحدث يكسب
+  const cap = setTimeout(() => { if (gen === transitionGen) app.classList.remove('page-leave'); }, 500);
+  try { await swap(); } finally {
+    clearTimeout(cap);
     if (gen === transitionGen) {
-      app.classList.remove('page-leave');
-      app.classList.add('page-enter');
-      setTimeout(() => { if (gen === transitionGen) app.classList.remove('page-enter'); }, 340);
+      app.classList.remove('page-leave'); app.classList.add('page-enter');
+      setTimeout(() => { if (gen === transitionGen) { app.classList.remove('page-enter'); overlay.classList.remove('play'); } }, 520);
     }
   }
 }
