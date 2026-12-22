@@ -203,6 +203,7 @@ export function openCart() {
   if (!d.classList.contains('open')) lastFocus = document.activeElement;
   d.inert = false;
   d.classList.add('open');
+  if(!d.querySelector('#close-cart')){d.innerHTML=`<div class="drawer-head"><h2>${te('cart.title')}</h2><button type="button" class="icon-btn" id="close-cart" aria-label="${te('cart.close')}">✕</button></div><div class="drawer-items"><p>…</p></div>`;d.querySelector('#close-cart').onclick=closeCart;}
   scrim.classList.add('on');
   document.body.classList.add('no-scroll');
   document.addEventListener('keydown', onKey);

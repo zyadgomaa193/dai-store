@@ -3,9 +3,9 @@
 .js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
 .js .reveal.in{opacity:1;transform:none}
 .gsap-on .reveal{transition:none}
-#cursor-glow{position:fixed;width:340px;height:340px;border-radius:50%;pointer-events:none;z-index:1;
-  background:radial-gradient(circle,rgba(232,169,78,.20),transparent 65%);
-  transform:translate(-50%,-50%);left:-400px;top:-400px;mix-blend-mode:multiply;will-change:left,top}
+#cursor-glow{position:fixed;width:180px;height:180px;border-radius:50%;pointer-events:none;z-index:9999;
+  background:radial-gradient(circle,rgba(255,214,140,.95) 0 4px,rgba(232,169,78,.55) 12%,rgba(232,169,78,.22) 38%,transparent 68%);border:1.5px solid rgba(255,214,140,.65);box-shadow:0 0 42px 14px rgba(232,169,78,.45),inset 0 0 34px rgba(255,190,90,.5);
+  transform:translate(-50%,-50%);left:-400px;top:-400px;mix-blend-mode:screen;will-change:left,top}
 @media(pointer:coarse){#cursor-glow{display:none}}
 .float-slow{animation:floaty 6s ease-in-out infinite}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}

@@ -1,5 +1,5 @@
 /* الهيرو السينمائي: خلفية بنية، شرر متطاير، ضوء يتنفس، عنوان كبير */
-.hero{position:relative;background:radial-gradient(1000px 520px at 70% 20%,#5C3A22,var(--brown) 65%);
+.hero{position:relative;background:linear-gradient(rgba(42,26,18,.72),rgba(42,26,18,.86)),url('https://images.pexels.com/photos/7004682/pexels-photo-7004682.jpeg?auto=compress&cs=tinysrgb&w=1800') center/cover;
   color:var(--ivory);overflow:hidden;padding:96px 0 110px;text-align:center}
 .hero .breath{position:absolute;inset:0;background:radial-gradient(520px 320px at 50% 42%,rgba(232,169,78,.35),transparent 70%);
   animation:breath 5s ease-in-out infinite;pointer-events:none}
