@@ -145,7 +145,7 @@ export function initCursorGlow() {
       if (bottom < -160 || top > innerHeight + 160) continue;
       const ddx = Math.max(r.left - x, 0, x - r.right), ddy = Math.max(top - y, 0, y - bottom);
       const d = Math.hypot(ddx, ddy);
-      if (d > 140 || !el.isConnected || el.closest('[inert]')) continue;
+      if (d > 95 || !el.isConnected || el.closest('[inert]')) continue;
       if (drawerOpen && !drawerOpen.contains(el)) continue;
       if (!drawerOpen && el.closest('#cart-drawer')) continue;
       try { if (el.checkVisibility && !el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) continue; } catch {}
@@ -159,7 +159,7 @@ export function initCursorGlow() {
       if (el.matches(GLOW_ONLY)) el.classList.add('candle-glow-btn');
       else {
         el.classList.add('candle-lit');
-        el.classList.toggle('candle-lit-strong', d < 80 && !isDark(el));
+        el.classList.toggle('candle-lit-strong', d < 50 && !isDark(el));
         el.classList.toggle('candle-lit-dark', isDark(el));
       }
       next.add(el);
