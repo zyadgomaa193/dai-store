@@ -1,7 +1,7 @@
 // طبقة الاتصال بالـ API: مهلة، أخطاء موحدة، وذاكرة مؤقتة للمنتجات. لا حساب أسعار في المتصفح أبداً.
-import { boot, market } from './settings.js?v=30';
-import { getLang } from './i18n.js?v=2';
-import { basePath } from './router.js?v=30';
+import { boot, market } from './settings.js?v=31';
+import { getLang } from './i18n.js?v=31';
+import { basePath } from './router.js?v=31';
 
 export class ApiError extends Error {
   constructor(message, { status = 0, code = 'network', issues = [] } = {}) {

@@ -1,13 +1,13 @@
 // صفحات الموقع: الرئيسية، المتجر، المنتج، المجموعات، الحكاية، التواصل، السياسات، الدفع، الطلب، 404
-import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api.js?v=30';
-import { cart, toast } from './cart.js?v=30';
-import { productCard, bindAddButtons, imgSrc } from './components.js?v=30';
-import { logoMark } from './logo.js?v=30';
-import { startEmbers, initReveal, heroParallax } from './animations.js?v=30';
-import { t, te, isEn } from './i18n.js?v=2';
-import { boot, market, money } from './settings.js?v=30';
-import { esc, $, $$, norm, debounce, uuid, store } from './util.js?v=30';
-import { href, navigate, parse } from './router.js?v=30';
+import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api.js?v=31';
+import { cart, toast } from './cart.js?v=31';
+import { productCard, bindAddButtons, imgSrc } from './components.js?v=31';
+import { logoMark } from './logo.js?v=31';
+import { startEmbers, initReveal, heroParallax } from './animations.js?v=31';
+import { t, te, isEn } from './i18n.js?v=31';
+import { boot, market, money } from './settings.js?v=31';
+import { esc, $, $$, norm, debounce, uuid, store } from './util.js?v=31';
+import { href, navigate, parse } from './router.js?v=31';
 
 const app = () => document.getElementById('app');
 let navId = 0;
@@ -41,7 +41,7 @@ function errorView(id, retry) {
 // ---------- الرئيسية ----------
 export async function homePage() {
   const id = navId;
-  const { BANNERS } = await import('./banners.js?v=30');
+  const { BANNERS } = await import('./banners.js?v=31');
   let products;
   try { products = await getProducts(); } catch { return errorView(id, homePage); }
   if (!alive(id)) return;

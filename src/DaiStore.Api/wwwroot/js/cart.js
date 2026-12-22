@@ -1,5 +1,5 @@
 // حالة السلة: حفظ في المتصفح بنفس صيغة النسخة السابقة (مفتاح dai-cart-v1) حتى لا تضيع سلال الزوار
-import { store } from './util.js?v=30';
+import { store } from './util.js?v=31';
 
 const KEY = 'dai-cart-v1';
 const MAX = 50;

@@ -1,16 +1,16 @@
 // المكونات المشتركة: الهيدر، الفوتر، بطاقة المنتج، ودرج السلة (مع إمكانية الوصول)
-import { cart, toast } from './cart.js?v=30';
-import { getProducts, quoteCart } from './api.js?v=30';
-import { t, te, isEn } from './i18n.js?v=2';
-import { boot, market, money, switchMarket } from './settings.js?v=30';
-import { esc, $, $$ } from './util.js?v=30';
-import { href, otherLangPath, parse, basePath } from './router.js?v=30';
-import { logoMark } from './logo.js?v=30';
+import { cart, toast } from './cart.js?v=31';
+import { getProducts, quoteCart } from './api.js?v=31';
+import { t, te, isEn } from './i18n.js?v=31';
+import { boot, market, money, switchMarket } from './settings.js?v=31';
+import { esc, $, $$ } from './util.js?v=31';
+import { href, otherLangPath, parse, basePath } from './router.js?v=31';
+import { logoMark } from './logo.js?v=31';
 
 
 // روابط التواصل: غيّر القيم المؤقتة هنا فقط عند اعتماد الحسابات والرقم الحقيقي
 export const STORE_LINKS = {
-  whatsappNumber: '9665XXXXXXXX', // placeholder: ضع رقم واتساب ضي بصيغة دولية من غير +
+  whatsappNumber: '201005494775', // رقم واتساب ضي بصيغة دولية من غير +
   social: { tiktok: '#', instagram: '#', snapchat: '#' } // placeholder: ضع روابط حسابات ضي الرسمية
 };
 const WA_MESSAGE = 'السلام عليكم.. ابغي أحد يختار لي أنسب شمعة مميزه من ضي✨';

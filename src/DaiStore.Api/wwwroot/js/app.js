@@ -1,12 +1,12 @@
 // نقطة دخول الواجهة: توجيه بروابط نظيفة وربط المكونات
-import { renderHeader, renderFooter, refreshHeader, initCart } from './components.js?v=30';
-import { initCursorGlow, killScrollTriggers, playPageTransition } from './animations.js?v=30';
+import { renderHeader, renderFooter, refreshHeader, initCart } from './components.js?v=31';
+import { initCursorGlow, killScrollTriggers, playPageTransition } from './animations.js?v=31';
 import {
   homePage, shopPage, productPage, collectionsPage, storyPage, contactPage, policyPage,
   checkoutPage, orderPage, notFoundPage, beginNav
-} from './pages.js?v=30';
-import { startRouter, parse } from './router.js?v=30';
-import { isEn } from './i18n.js?v=2';
+} from './pages.js?v=31';
+import { startRouter, parse } from './router.js?v=31';
+import { isEn } from './i18n.js?v=31';
 
 document.documentElement.classList.add('js');
 document.documentElement.lang = isEn() ? 'en' : 'ar';

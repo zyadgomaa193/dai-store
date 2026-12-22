@@ -1,5 +1,5 @@
 // الترجمة: عربي وإنجليزي. اللغة تأتي من الخادم (مسار /en)، وt() تقرأ من القاموس.
-import { esc } from './util.js?v=30';
+import { esc } from './util.js?v=31';
 
 const dict = {
   ar: {
