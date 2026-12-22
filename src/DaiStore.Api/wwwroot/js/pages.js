@@ -1,7 +1,7 @@
 // صفحات الموقع: الرئيسية، المتجر، المنتج، المجموعات، الحكاية، التواصل، السياسات، الدفع، الطلب، 404
-import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api.js';
+import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api.js?v=7';
 import { cart, toast } from './cart.js';
-import { productCard, bindAddButtons, imgSrc } from './components.js';
+import { productCard, bindAddButtons, imgSrc } from './components.js?v=7';
 import { logoMark } from './logo.js';
 import { startEmbers, initReveal, heroParallax } from './animations.js';
 import { t, te, isEn } from './i18n.js';
@@ -110,7 +110,7 @@ export async function shopPage() {
     const needle = norm(state.search);
     const list = products.filter(p =>
       (!state.type || p.typeKey === state.type) && (!state.scent || p.scentKey === state.scent) &&
-      (!needle || norm(`${p.name} ${p.description} ${p.scent} ${p.type}`).includes(needle)));
+      (!needle || norm(`${p.name} ${p.description} ${p.salesDescription||''} ${(p.keywords||[]).join(' ')} ${p.scent} ${p.type}`).includes(needle)));
     if (state.sort === 'price-asc') list.sort((a, b) => a.price - b.price);
     if (state.sort === 'price-desc') list.sort((a, b) => b.price - a.price);
     if (state.sort === 'name') list.sort((a, b) => a.name.localeCompare(b.name, isEn() ? 'en' : 'ar'));
@@ -144,7 +144,7 @@ export async function productPage(slug) {
   if (!alive(id)) return;
   const p = products.find(x => x.slug === slug);
   if (!p) return notFoundPage();
-  setMeta(p.name, p.salesDescription||p.description);
+  setMeta(p.name, p.salesDescription||p.description); let mk=document.head.querySelector('meta[name="keywords"]'); if(!mk){mk=document.createElement('meta');mk.name='keywords';document.head.appendChild(mk);} mk.content=(p.keywords||[]).join(', ');
   const max = Math.min(50, p.available ?? 50);
   let qty = 1;
   const related = [...products.filter(x => x.id !== p.id && x.typeKey === p.typeKey),

@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dai-store-api
+    runtime: docker
+    dockerfilePath: ./deploy/Dockerfile
+    plan: free
+    envVars:
+      - key: ASPNETCORE_URLS
+        value: http://+:8080
+      - key: Store__DataDir
+        value: /data

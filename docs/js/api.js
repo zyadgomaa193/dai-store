@@ -46,7 +46,36 @@ export const quoteCart = items =>
   (location.hostname.endsWith('github.io') ? staticQuote(items) : request(`/api/v1/cart/quote?${q()}`, jsonPost({ market: boot.market, items })).catch(() => staticQuote(items)));
 
 export const createOrder = (payload, idempotencyKey) =>
-  request(`/api/v1/orders?${q()}`, jsonPost({ ...payload, market: boot.market, locale: getLang() }, { 'Idempotency-Key': idempotencyKey })).catch(err => { if (err.status && err.status < 500 && err.status !== 404) throw err; return staticOrder(payload); });
+  location.hostname.endsWith('github.io') ? lovableOrder(payload)
+  : request(`/api/v1/orders?${q()}`, jsonPost({ ...payload, market: boot.market, locale: getLang() }, { 'Idempotency-Key': idempotencyKey })).catch(err => { if (err.status && err.status < 500 && err.status !== 404) throw err; return staticOrder(payload); });
+
+// واجهة GitHub Pages ترسل الطلب لباك إند Lovable المنشور ليظهر في داشبورد الطلبات.
+// لا fallback تجريبي صامت هنا: لو فشل الإرسال يظهر الخطأ للعميل ولا يُدّعى أن الطلب وصل.
+async function lovableOrder(payload) {
+  const body = {
+    customerName: payload.customerName,
+    phone: payload.phone,
+    ...(payload.email ? { email: payload.email } : {}),
+    country: boot.market,
+    city: payload.city,
+    address: payload.address,
+    items: (payload.items || []).map(i => ({ productId: i.productId, quantity: i.quantity })),
+    paymentMethod: 'cod'
+  };
+  const data = await request('https://dai-orders-dashboard.lovable.app/api/public/create-order', jsonPost(body), 20000);
+  const quote = await staticQuote(payload.items || []);
+  const order = { ...quote,
+    orderNumber: data?.orderNumber || data?.order_number || data?.order?.orderNumber || data?.order?.order_number || data?.id,
+    trackingToken: 'dashboard', status: data?.status || data?.order?.status || 'new',
+    paymentMethod: 'cod', paymentStatus: 'pending',
+    total: data?.total ?? data?.order?.total ?? quote.total,
+    shipping: data?.shipping ?? data?.order?.shipping ?? quote.shipping,
+    currency: data?.currency || data?.order?.currency || quote.currency,
+    createdAt: new Date().toISOString() };
+  if (!order.orderNumber) throw new ApiError('order number missing', { code: 'bad_response' });
+  try { localStorage.setItem('dai-demo-order-' + order.orderNumber, JSON.stringify(order)); } catch {}
+  return order;
+}
 
 export const trackOrder = (orderNumber, token) =>
   request(`/api/v1/orders/${encodeURIComponent(orderNumber)}?${q({ token })}`).catch(() => staticTrack(orderNumber));

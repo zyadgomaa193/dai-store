@@ -1,6 +1,6 @@
 // المكونات المشتركة: الهيدر، الفوتر، بطاقة المنتج، ودرج السلة (مع إمكانية الوصول)
 import { cart, toast } from './cart.js';
-import { getProducts, quoteCart } from './api.js';
+import { getProducts, quoteCart } from './api.js?v=7';
 import { t, te, isEn } from './i18n.js';
 import { boot, market, money, switchMarket } from './settings.js';
 import { esc, $, $$ } from './util.js';
