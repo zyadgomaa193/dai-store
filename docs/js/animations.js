@@ -117,13 +117,90 @@ export function initCursorGlow() {
       d="M75 32 C81.5 42.5 84.5 47.5 84.5 53.5 a9.5 9.5 0 1 1 -19 0 C65.5 47.5 68.5 42.5 75 32Z"/>
   </svg>`;
   document.documentElement.classList.add('cursor-logo-on');
+  // إضاءة موضعية: الكلام القريب من شعلة المؤشر ينور كأن النور طالع منها
+  const TEXT_SEL = 'h1,h2,h3,h4,p,a,button,span,small,strong,b,li,label,td,th,.price';
+  const SKIP = '.err,.form-error,.drawer-issue,.stock,.sr-only,.marquee,#cursor-glow,#dai-flame-transition';
+  const GLOW_ONLY = 'button,.btn,.badge,.cart-count,.marquee,.cat-banner-cta';
+  let lit = new Set(), raf = 0, lastX = -999, lastY = -999, cache = null, cacheY = 0, typingNow = false;
+  const isDark = el => !!el.closest('.hero,footer,.cat-banner,.collection,.dark');
+  function clearLit() {
+    for (const el of lit) el.classList.remove('candle-lit','candle-lit-strong','candle-lit-dark','candle-glow-btn');
+    lit.clear();
+  }
+  function candidates() {
+    if (cache) return cache;
+    cache = [...document.querySelectorAll(TEXT_SEL)]
+      .filter(el => el.textContent.trim() && !el.closest(SKIP) && !el.disabled)
+      .map(el => ({ el, r: el.getBoundingClientRect(), fixed: !!el.closest('header') }));
+    cacheY = scrollY;
+    return cache;
+  }
+  new MutationObserver(() => { cache = null; }).observe(document.body, { childList: true, subtree: true });
+  function lightText(x, y) {
+    const dy = scrollY - cacheY, found = [];
+    const drawerOpen = document.querySelector('#cart-drawer.open');
+    for (const { el, r, fixed } of candidates()) {
+      if (!r.width) continue;
+      const top = r.top - (fixed ? 0 : dy), bottom = r.bottom - (fixed ? 0 : dy);
+      if (bottom < -160 || top > innerHeight + 160) continue;
+      const ddx = Math.max(r.left - x, 0, x - r.right), ddy = Math.max(top - y, 0, y - bottom);
+      const d = Math.hypot(ddx, ddy);
+      if (d > 125 || !el.isConnected || el.closest('[inert]')) continue;
+      if (drawerOpen && !drawerOpen.contains(el)) continue;
+      if (!drawerOpen && el.closest('#cart-drawer')) continue;
+      try { if (el.checkVisibility && !el.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true })) continue; } catch {}
+      found.push({ el, d, area: r.width * r.height });
+    }
+    found.sort((a, b) => a.d - b.d || a.area - b.area);
+    const next = new Set();
+    for (const { el, d } of found) {
+      if (next.size >= 14) break;
+      if ([...next].some(s => s.contains(el) || el.contains(s))) continue; // لا توهج مكرر على نفس الحروف
+      if (el.matches(GLOW_ONLY)) el.classList.add('candle-glow-btn');
+      else {
+        el.classList.add('candle-lit');
+        el.classList.toggle('candle-lit-strong', d < 45 && !isDark(el));
+        el.classList.toggle('candle-lit-dark', isDark(el));
+      }
+      next.add(el);
+    }
+    for (const el of lit) if (!next.has(el))
+      el.classList.remove('candle-lit','candle-lit-strong','candle-lit-dark','candle-glow-btn');
+    lit = next;
+  }
+  function queueLight() {
+    if (!raf) raf = requestAnimationFrame(() => { raf = 0; lightText(lastX, lastY); });
+  }
   addEventListener('pointermove', e => {
-    // فوق حقول الكتابة يرجع المؤشر الطبيعي ويختفي اللوجو
-    const typing = e.target.closest?.('input,textarea,select');
+    if (e.pointerType && e.pointerType !== 'mouse') return;
+    // فوق حقول الكتابة يرجع المؤشر الطبيعي ويختفي اللوجو والإضاءة
+    const typing = e.target.closest?.('input:not([type=radio]):not([type=checkbox]),textarea,select');
+    typingNow = !!typing;
     glow.classList.toggle('on', !typing);
     glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px';
+    lastX = e.clientX; lastY = e.clientY;
+    if (typing) clearLit(); else queueLight();
   }, { passive: true });
-  document.addEventListener('mouseleave', () => glow.classList.remove('on'));
+  let scrollEnd = 0;
+  addEventListener('scroll', e => {
+    if (e.target !== document) cache = null; // سكرول داخلي كدرج السلة
+    if (lastX > -900) {
+      const under = document.elementFromPoint(lastX, lastY);
+      typingNow = !!under?.closest?.('input:not([type=radio]):not([type=checkbox]),textarea,select');
+      glow.classList.toggle('on', !typingNow);
+      if (typingNow) clearLit(); else queueLight();
+    }
+    clearTimeout(scrollEnd);
+    scrollEnd = setTimeout(() => { cache = null; if (!typingNow && lastX > -900) queueLight(); }, 160);
+  }, { passive: true, capture: true });
+  document.addEventListener('transitionend', e => {
+    if (e.propertyName !== 'transform') return;
+    cache = null;
+    if (!typingNow && lastX > -900) queueLight();
+  });
+  addEventListener('resize', () => { cache = null; });
+  addEventListener('blur', () => { clearLit(); lastX = lastY = -999; glow.classList.remove('on'); });
+  document.addEventListener('mouseleave', () => { glow.classList.remove('on'); clearLit(); lastX = lastY = -999; });
 }
 
 

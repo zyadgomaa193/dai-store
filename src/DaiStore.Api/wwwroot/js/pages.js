@@ -3,7 +3,7 @@ import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api
 import { cart, toast } from './cart.js';
 import { productCard, bindAddButtons, imgSrc } from './components.js?v=10';
 import { logoMark } from './logo.js';
-import { startEmbers, initReveal, heroParallax } from './animations.js?v=14';
+import { startEmbers, initReveal, heroParallax } from './animations.js?v=15';
 import { t, te, isEn } from './i18n.js';
 import { boot, market, money } from './settings.js';
 import { esc, $, $$, norm, debounce, uuid, store } from './util.js';
