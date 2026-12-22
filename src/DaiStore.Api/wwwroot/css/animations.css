@@ -56,13 +56,13 @@ html.cursor-logo-on input,html.cursor-logo-on textarea,html.cursor-logo-on selec
 @media(prefers-reduced-motion:reduce){#dai-flame-transition{display:none}#app{transition:none}#app.page-enter{animation:none}}
 /* إضاءة الكلام بنور شمعة المؤشر: النص القريب من الشعلة ينور عنبرياً بوضوح */
 html.cursor-logo-on :where(h1,h2,h3,h4,p,a,button,span,small,strong,b,li,label,td,th,.price){
-  transition:color .22s ease,text-shadow .22s ease,filter .22s ease,box-shadow .22s ease,transform .2s ease,background-color .2s ease,opacity .3s ease}
-.candle-lit{color:#9A4A00!important;
-  text-shadow:0 0 6px rgba(255,205,110,.95),0 0 20px rgba(232,169,78,.85)}
-.candle-lit-strong{color:#7C3800!important;
-  text-shadow:0 0 7px rgba(255,220,150,1),0 0 24px rgba(255,176,66,.95)}
-.candle-lit-dark{color:#FFC46B!important;
-  text-shadow:0 0 7px rgba(255,214,140,1),0 0 24px rgba(232,169,78,.9)}
+  transition:color .08s ease,text-shadow .08s ease,filter .22s ease,box-shadow .22s ease,transform .2s ease,background-color .2s ease,opacity .3s ease}
+.candle-lit{color:#E85D00!important;
+  text-shadow:0 0 2px #FFF3C4,0 0 10px rgba(255,170,0,1),0 0 26px rgba(255,122,0,.95),0 0 48px rgba(232,93,0,.75)}
+.candle-lit-strong{color:#FF6A00!important;
+  text-shadow:0 0 3px #FFF8DC,0 0 14px rgba(255,190,0,1),0 0 34px rgba(255,122,0,1),0 0 64px rgba(232,93,0,.9)}
+.candle-lit-dark{color:#FFD166!important;
+  text-shadow:0 0 3px #FFF8DC,0 0 14px rgba(255,190,0,1),0 0 36px rgba(255,140,0,1),0 0 64px rgba(232,93,0,.85)}
 .candle-glow-btn{filter:brightness(1.22) saturate(1.25);
   box-shadow:0 0 18px rgba(232,169,78,.85),0 0 42px rgba(201,106,27,.55);
   text-shadow:0 0 10px rgba(255,230,180,.95)}
