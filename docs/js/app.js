@@ -16,14 +16,14 @@ renderFooter();
 initCart();
 initCursorGlow();
 
-let first = true;
+let first = true, routeSeq = 0;
 async function route() {
+  const seq = ++routeSeq;
   const { route, param } = parse();
   beginNav();
   killScrollTriggers();
   refreshHeader();
-  if (!first) window.scrollTo({ top: 0 });
-  const render = async () => { try {
+  const render = async () => { if (seq !== routeSeq) return; if (!first) window.scrollTo({ top: 0 }); try {
     switch (route) {
       case '': await homePage(); break;
       case 'shop': await shopPage(); break;

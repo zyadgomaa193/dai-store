@@ -24,7 +24,7 @@ html.cursor-logo-on input,html.cursor-logo-on textarea,html.cursor-logo-on selec
 }
 
 /* انتقال الصفحات: ستارة عنبرية ووهج شمعة ودخان خفيف، بصري فقط لا يحجب الضغط */
-#page-transition{position:fixed;inset:0;z-index:9000;pointer-events:none;overflow:hidden;visibility:hidden}
+#page-transition{position:fixed;inset:0;z-index:150;pointer-events:none;overflow:hidden;visibility:hidden}
 #page-transition.run{visibility:visible}
 #page-transition .curtain{position:absolute;inset:-12% -6%;background:
  radial-gradient(55% 45% at 50% 52%,rgba(232,169,78,.55),rgba(201,138,45,.28) 45%,transparent 72%),
