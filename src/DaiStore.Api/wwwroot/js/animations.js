@@ -128,7 +128,7 @@ export function initCursorGlow() {
 
 // ---------- انتقال بين الصفحات بهوية ضي: وهج شمعة يفتح ستارة عنبرية ----------
 // بصري فقط (pointer-events:none) فلا يعطل السلة أو الدفع، ويتخطى عند تقليل الحركة
-let transitionEl = null, transitionBusy = false;
+let transitionEl = null, transitionBusy = false, transitionStart = 0, transitionGen = 0;
 export async function playPageTransition(swap) {
   if (reduced) { await swap(); return; }
   if (!transitionEl) {
@@ -138,15 +138,14 @@ export async function playPageTransition(swap) {
     transitionEl.innerHTML = '<div class="curtain"></div><div class="smoke"></div><div class="flame-core"></div>';
     document.body.appendChild(transitionEl);
   }
-  if (transitionBusy) { await new Promise(r => setTimeout(r, 320)); await swap(); return; }   // تنقل سريع: استنى ذروة الستارة ثم بدّل أحدث صفحة فقط
-  transitionBusy = true;
+  if (transitionBusy) { const el = performance.now() - transitionStart; if (el <= 394) { await new Promise(r => setTimeout(r, Math.max(0, 320 - el))); await swap(); return; } }   // بعد الذروة: ستارة جديدة
+  transitionBusy = true; transitionStart = performance.now(); const gen = ++transitionGen;
   transitionEl.classList.remove('run'); void transitionEl.offsetWidth;
   transitionEl.classList.add('run');
   const done = new Promise(r => setTimeout(r, 680));
   await new Promise(r => setTimeout(r, 300));       // ذروة الستارة: بدّل الصفحة تحتها
   try { await swap(); } finally {
     await done;
-    transitionEl.classList.remove('run');
-    transitionBusy = false;
+    if (gen === transitionGen) { transitionEl.classList.remove('run'); transitionBusy = false; }
   }
 }
