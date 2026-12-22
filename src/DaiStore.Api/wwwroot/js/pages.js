@@ -3,7 +3,7 @@ import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api
 import { cart, toast } from './cart.js';
 import { productCard, bindAddButtons, imgSrc } from './components.js?v=10';
 import { logoMark } from './logo.js';
-import { startEmbers, initReveal, heroParallax } from './animations.js?v=16';
+import { startEmbers, initReveal, heroParallax } from './animations.js?v=17';
 import { t, te, isEn } from './i18n.js';
 import { boot, market, money } from './settings.js';
 import { esc, $, $$, norm, debounce, uuid, store } from './util.js';
@@ -83,7 +83,7 @@ export async function homePage() {
     <div class="grid">${featured.map(productCard).join('')}</div>`)}
   ${sectionsHtml}
   ${section(`<div class="section-head reveal"><h2>${te('home.why')}</h2></div>
-    <div class="grid">${[1, 2, 3].map(n => `<article class="card reveal"><div class="body"><h3>${te('home.why' + n + 't')}</h3><p class="meta">${te('home.why' + n + 'd')}</p></div></article>`).join('')}</div>`, 'dark')}`;
+    <div class="usp-grid">${[1, 2, 3].map(n => `<article class="usp-card reveal"><span class="usp-icon">${['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 3c1.8 2.2 3 3.9 3 5.6a3 3 0 1 1-6 0C9 6.9 10.2 5.2 12 3Z"/><path d="M5 21h14M7 21v-4.5A1.5 1.5 0 0 1 8.5 15h7A1.5 1.5 0 0 1 17 16.5V21"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M7 20c-2-2.5 2-4 0-6.5S5 9 7 6.5M12 20c-2-2.5 2-4 0-6.5S10 9 12 6.5M17 20c-2-2.5 2-4 0-6.5S15 9 17 6.5"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="1.5"/><path d="M12 10v10M3 10h18M12 10c-4 0-5-1.6-5-3.2C7 5 8.6 4 10 4.6c1.7.7 2 3 2 5.4Zm0 0c4 0 5-1.6 5-3.2C17 5 15.4 4 14 4.6c-1.7.7-2 3-2 5.4Z"/></svg>'][n - 1]}</span><h3>${te('home.why' + n + 't')}</h3><p>${te('home.why' + n + 'd')}</p></article>`).join('')}</div>`, 'dark why-dai')}`;
   startEmbers($('#embers'));
   heroParallax($('.hero .logo-big'));
   bindAddButtons(app(), products);

@@ -122,7 +122,7 @@ export function initCursorGlow() {
   const SKIP = '.err,.form-error,.drawer-issue,.stock,.sr-only,.marquee,#cursor-glow,#dai-flame-transition';
   const GLOW_ONLY = 'button,.btn,.badge,.cart-count,.marquee,.cat-banner-cta';
   let lit = new Set(), raf = 0, lastX = -999, lastY = -999, cache = null, cacheY = 0, typingNow = false;
-  const isDark = el => !!el.closest('.hero,footer,.cat-banner,.collection,.dark');
+  const isDark = el => !el.closest('.usp-card') && !!el.closest('.hero,footer,.cat-banner,.collection,.dark'); // كروت لماذا ضي فاتحة رغم القسم الغامق
   function clearLit() {
     for (const el of lit) el.classList.remove('candle-lit','candle-lit-strong','candle-lit-dark','candle-glow-btn');
     lit.clear();

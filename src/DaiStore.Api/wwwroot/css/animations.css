@@ -63,6 +63,8 @@ html.cursor-logo-on :where(h1,h2,h3,h4,p,a,button,span,small,strong,b,li,label,t
   text-shadow:0 0 3px #FFF8DC,0 0 14px rgba(255,190,0,1),0 0 34px rgba(255,122,0,1),0 0 64px rgba(232,93,0,.9)}
 .candle-lit-dark{color:#FFD166!important;
   text-shadow:0 0 3px #FFF8DC,0 0 14px rgba(255,190,0,1),0 0 36px rgba(255,140,0,1),0 0 64px rgba(232,93,0,.85)}
+/* نص كروت لماذا ضي الفاتحة: عنبري غامق مقروء بدل الأصفر الفاتح */
+.usp-card .candle-lit,.usp-card .candle-lit-strong{color:#A63E00!important}
 .candle-glow-btn{filter:brightness(1.22) saturate(1.25);
   box-shadow:0 0 18px rgba(232,169,78,.85),0 0 42px rgba(201,106,27,.55);
   text-shadow:0 0 10px rgba(255,230,180,.95)}
