@@ -1,0 +1,26 @@
+/* الهيدر: شريط علوي ثابت، لوجو، روابط، زر سلة بعدّاد، قائمة موبايل */
+#site-header{position:sticky;top:0;z-index:60;background:rgba(247,241,230,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(201,138,45,.25)}
+.header-in{display:flex;align-items:center;justify-content:space-between;padding:12px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;color:var(--brown)}
+.brand svg{width:48px;height:48px}
+.brand .name{font-family:var(--font-head);font-size:30px;font-weight:700;line-height:1}
+.brand .sub{font-size:10px;letter-spacing:3px;color:var(--amber-ink)}
+nav.main{display:flex;gap:26px;font-weight:500}
+nav.main a{position:relative;padding:4px 0}
+nav.main a::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:0;height:2px;background:var(--amber);transition:width .3s}
+nav.main a:hover::after,nav.main a.active::after{width:100%}
+.cart-btn{position:relative}
+.cart-count{position:absolute;top:-2px;inset-inline-end:-2px;background:var(--amber);color:#fff;font-size:11px;
+  min-width:20px;height:20px;border-radius:999px;display:grid;place-items:center;font-weight:700}
+.burger{display:none}
+.mobile-menu{display:none;flex-direction:column;gap:6px;padding:12px 0 18px}
+.mobile-menu.open{display:flex}
+@media(max-width:760px){nav.main{display:none}.burger{display:block}}
+
+.banner{background:var(--brown);color:var(--sand);text-align:center;font-size:13px;padding:6px 12px}
+.tools{display:flex;align-items:center;gap:6px}
+.market-select{font-family:inherit;font-size:14px;padding:6px 10px;border:1.5px solid var(--sand);border-radius:999px;background:#fff;color:var(--brown);max-width:120px}
+.lang-link{font-weight:500;font-size:14px;padding:6px 12px;border-radius:999px;border:1.5px solid var(--amber);color:var(--brown)}
+.lang-link:hover{background:rgba(201,138,45,.12)}
+.mobile-menu a{padding:6px 0}

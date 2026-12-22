@@ -1,0 +1,23 @@
+# /etc/systemd/system/dai-store.service
+# sudo systemctl daemon-reload && sudo systemctl enable --now dai-store
+[Unit]
+Description=DAI Store (ASP.NET Core)
+After=network.target
+
+[Service]
+WorkingDirectory=/var/www/dai-store
+ExecStart=/usr/bin/dotnet /var/www/dai-store/DaiStore.Api.dll
+Restart=always
+RestartSec=5
+User=www-data
+Environment=ASPNETCORE_ENVIRONMENT=Production
+Environment=ASPNETCORE_URLS=http://127.0.0.1:5000
+# مسار ثابت للطلبات خارج مجلد النشر حتى لا تُمسح مع التحديث
+Environment=Store__DataDir=/var/lib/dai-store
+Environment=Store__SiteUrl=https://your-domain.com
+# مفتاح لوحة الإدارة: 16 حرفاً على الأقل، ولّده بـ: openssl rand -hex 24
+Environment=DAI_ADMIN_KEY=ضع-مفتاحاً-طويلاً-هنا
+StateDirectory=dai-store
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+/* أنماط الصفحات: تنقّل فتات الخبز، المنتج، النصوص الطويلة، السياسات */
+.breadcrumb{font-size:14px;color:var(--muted);margin-bottom:22px}
+.breadcrumb a:hover{color:var(--amber-ink);text-decoration:underline}
+.ptitle{font-size:clamp(30px,5vw,42px)}
+.price.big{font-size:28px;margin-top:6px}
+.stock{font-size:14px;margin:4px 0 6px}
+.stock.ok{color:var(--ok)}.stock.out{color:var(--danger)}
+.buy{display:flex;gap:14px;align-items:center;margin-top:18px;flex-wrap:wrap}
+.perks{color:var(--muted);font-size:14px;margin-top:16px}
+.prose{max-width:760px;margin-inline:auto}
+.prose p{margin-top:10px}
+.prose ul{margin:12px 0;padding-inline-start:22px}
+.prose li{margin:6px 0}
+.prose h2{font-size:26px;margin:20px 0 8px}
+.story-mark{width:96px;height:96px;margin:0 auto 14px;color:var(--brown)}
+.draft{background:#FFF3D6;border:1px solid var(--glow);color:var(--brown);padding:10px 16px;border-radius:12px;margin:14px 0;font-size:14px}
+.policy-card{background:var(--ivory-2);border:1px solid var(--sand);border-radius:var(--radius);padding:16px 20px;margin:12px 0}
+.policy-card h3{margin-bottom:4px}
+.contact-rows{margin-top:22px;display:grid;gap:14px}
+.contact-rows a{color:var(--amber-ink);font-weight:700}
+.meta{color:var(--muted)}
+.filters{align-items:center}
+.product-page .gallery img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.prerender,main>article{max-width:760px;margin:40px auto;padding:0 4%}

@@ -1,0 +1,728 @@
+[
+  {
+    "id": 1,
+    "slug": "oud-amber",
+    "type": "عطرية",
+    "scent": "عود",
+    "price": 129,
+    "prices": {},
+    "burnHours": 55,
+    "image": "assets/products/oud-amber.svg",
+    "featured": true,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة عود وعنبر",
+      "description": "عود دافئ يفتتح المشهد وعنبر يستقر في المكان. تليق بالمجلس وأمسيات الشتاء.",
+      "notes": {
+        "top": "عود",
+        "heart": "عنبر",
+        "base": "مسك"
+      }
+    },
+    "en": {
+      "name": "Oud & Amber Candle",
+      "description": "Warm oud opens the scene while amber settles into the room. Made for the majlis and winter evenings.",
+      "type": "Scented",
+      "scent": "Oud",
+      "notes": {
+        "top": "Oud",
+        "heart": "Amber",
+        "base": "Musk"
+      }
+    }
+  },
+  {
+    "id": 2,
+    "slug": "musk",
+    "type": "عطرية",
+    "scent": "مسك",
+    "price": 99,
+    "prices": {},
+    "burnHours": 45,
+    "image": "assets/products/musk.svg",
+    "featured": true,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة المسك الأبيض",
+      "description": "مسك نقي هادئ يملأ الغرفة بنظافة ودفء من غير مبالغة.",
+      "notes": {
+        "top": "مسك أبيض",
+        "heart": "زنبق",
+        "base": "خشب ناعم"
+      }
+    },
+    "en": {
+      "name": "White Musk Candle",
+      "description": "Pure, calm musk that fills the room with clean warmth, never overpowering.",
+      "type": "Scented",
+      "scent": "Musk",
+      "notes": {
+        "top": "White musk",
+        "heart": "Lily",
+        "base": "Soft woods"
+      }
+    }
+  },
+  {
+    "id": 3,
+    "slug": "vanilla",
+    "type": "عطرية",
+    "scent": "فانيليا",
+    "price": 89,
+    "prices": {},
+    "burnHours": 40,
+    "image": "assets/products/vanilla.svg",
+    "featured": true,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة الفانيليا والكراميل",
+      "description": "فانيليا حلوة بلمسة كراميل، رائحة بيت دافئ في آخر الليل.",
+      "notes": {
+        "top": "فانيليا",
+        "heart": "كراميل",
+        "base": "تونكا"
+      }
+    },
+    "en": {
+      "name": "Vanilla & Caramel Candle",
+      "description": "Sweet vanilla with a touch of caramel, the scent of a warm home late at night.",
+      "type": "Scented",
+      "scent": "Vanilla",
+      "notes": {
+        "top": "Vanilla",
+        "heart": "Caramel",
+        "base": "Tonka bean"
+      }
+    }
+  },
+  {
+    "id": 4,
+    "slug": "lavender",
+    "type": "عطرية",
+    "scent": "لافندر",
+    "price": 85,
+    "prices": {},
+    "burnHours": 40,
+    "image": "assets/products/lavender.svg",
+    "featured": true,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة اللافندر",
+      "description": "لافندر مهدئ لغرفة النوم ووقت القراءة قبل النوم.",
+      "notes": {
+        "top": "لافندر",
+        "heart": "مريمية",
+        "base": "مسك خفيف"
+      }
+    },
+    "en": {
+      "name": "Lavender Candle",
+      "description": "Soothing lavender for the bedroom and for reading before sleep.",
+      "type": "Scented",
+      "scent": "Lavender",
+      "notes": {
+        "top": "Lavender",
+        "heart": "Sage",
+        "base": "Light musk"
+      }
+    }
+  },
+  {
+    "id": 5,
+    "slug": "jasmine",
+    "type": "عطرية",
+    "scent": "ياسمين",
+    "price": 95,
+    "prices": {},
+    "burnHours": 42,
+    "image": "assets/products/jasmine.svg",
+    "featured": true,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة الياسمين",
+      "description": "ياسمين صباحي نقي يفتح المكان على خفيف.",
+      "notes": {
+        "top": "ياسمين",
+        "heart": "زهر البرتقال",
+        "base": "مسك"
+      }
+    },
+    "en": {
+      "name": "Jasmine Candle",
+      "description": "Fresh morning jasmine that opens the space gently.",
+      "type": "Scented",
+      "scent": "Jasmine",
+      "notes": {
+        "top": "Jasmine",
+        "heart": "Orange blossom",
+        "base": "Musk"
+      }
+    }
+  },
+  {
+    "id": 6,
+    "slug": "sandalwood",
+    "type": "عطرية",
+    "scent": "خشب",
+    "price": 119,
+    "prices": {},
+    "burnHours": 50,
+    "image": "assets/products/sandalwood.svg",
+    "featured": true,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة خشب الصندل",
+      "description": "صندل كريمي عميق لمكتبك وجلستك الهادئة.",
+      "notes": {
+        "top": "صندل",
+        "heart": "أرز",
+        "base": "عنبر"
+      }
+    },
+    "en": {
+      "name": "Sandalwood Candle",
+      "description": "Deep, creamy sandalwood for your desk and quiet corners.",
+      "type": "Scented",
+      "scent": "Woody",
+      "notes": {
+        "top": "Sandalwood",
+        "heart": "Cedar",
+        "base": "Amber"
+      }
+    }
+  },
+  {
+    "id": 7,
+    "slug": "coffee-cardamom",
+    "type": "عطرية",
+    "scent": "قهوة",
+    "price": 89,
+    "prices": {},
+    "burnHours": 38,
+    "image": "assets/products/coffee-cardamom.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة قهوة وهيل",
+      "description": "قهوة عربية بهيلها، رائحة ضيافة من أول لحظة.",
+      "notes": {
+        "top": "قهوة",
+        "heart": "هيل",
+        "base": "فانيليا خفيفة"
+      }
+    },
+    "en": {
+      "name": "Coffee & Cardamom Candle",
+      "description": "Arabic coffee with cardamom, the scent of hospitality from the first moment.",
+      "type": "Scented",
+      "scent": "Coffee",
+      "notes": {
+        "top": "Coffee",
+        "heart": "Cardamom",
+        "base": "Light vanilla"
+      }
+    }
+  },
+  {
+    "id": 8,
+    "slug": "amber-musk",
+    "type": "عطرية",
+    "scent": "عنبر",
+    "price": 115,
+    "prices": {},
+    "burnHours": 48,
+    "image": "assets/products/amber-musk.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة عنبر ومسك",
+      "description": "عنبر ذهبي ومسك دافئ يثبت في المكان ساعات.",
+      "notes": {
+        "top": "عنبر",
+        "heart": "مسك",
+        "base": "باتشولي"
+      }
+    },
+    "en": {
+      "name": "Amber & Musk Candle",
+      "description": "Golden amber and warm musk that linger in the room for hours.",
+      "type": "Scented",
+      "scent": "Amber",
+      "notes": {
+        "top": "Amber",
+        "heart": "Musk",
+        "base": "Patchouli"
+      }
+    }
+  },
+  {
+    "id": 9,
+    "slug": "massage-oil",
+    "type": "زيوت",
+    "scent": "مسك",
+    "price": 139,
+    "prices": {},
+    "burnHours": 30,
+    "image": "assets/products/massage-oil.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة زيت التدليك",
+      "description": "شمع يذوب لزيت دافئ للتدليك والاسترخاء بعد يوم طويل.",
+      "notes": {
+        "top": "مسك",
+        "heart": "لوز حلو",
+        "base": "فانيليا"
+      }
+    },
+    "en": {
+      "name": "Massage Oil Candle",
+      "description": "A candle that melts into a warm oil for massage and unwinding after a long day.",
+      "type": "Oils",
+      "scent": "Musk",
+      "notes": {
+        "top": "Musk",
+        "heart": "Sweet almond",
+        "base": "Vanilla"
+      }
+    }
+  },
+  {
+    "id": 10,
+    "slug": "scent-oil",
+    "type": "زيوت",
+    "scent": "عود",
+    "price": 69,
+    "prices": {},
+    "burnHours": 0,
+    "image": "assets/products/scent-oil.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "زيت عطري للفواحة",
+      "description": "زيت مركز للفواحة الكهربائية، قطرات قليلة تكفي.",
+      "notes": {
+        "top": "عود",
+        "heart": "عنبر",
+        "base": "ورد"
+      }
+    },
+    "en": {
+      "name": "Fragrance Oil for Diffusers",
+      "description": "Concentrated oil for electric diffusers. A few drops are enough.",
+      "type": "Oils",
+      "scent": "Oud",
+      "notes": {
+        "top": "Oud",
+        "heart": "Amber",
+        "base": "Rose"
+      }
+    }
+  },
+  {
+    "id": 11,
+    "slug": "rose-mold",
+    "type": "قوالب",
+    "scent": "ورد",
+    "price": 59,
+    "prices": {},
+    "burnHours": 18,
+    "image": "assets/products/rose-mold.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة قالب الورد",
+      "description": "وردة منحوتة من الشمع، قطعة ديكور قبل ما تكون شمعة.",
+      "notes": {
+        "top": "ورد",
+        "heart": "ليتشي",
+        "base": "مسك"
+      }
+    },
+    "en": {
+      "name": "Rose Mold Candle",
+      "description": "A rose sculpted in wax, a decor piece before it is a candle.",
+      "type": "Molded",
+      "scent": "Rose",
+      "notes": {
+        "top": "Rose",
+        "heart": "Lychee",
+        "base": "Musk"
+      }
+    }
+  },
+  {
+    "id": 12,
+    "slug": "geo-mold",
+    "type": "قوالب",
+    "scent": "فانيليا",
+    "price": 65,
+    "prices": {},
+    "burnHours": 20,
+    "image": "assets/products/geo-mold.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "قوالب هندسية باستيل",
+      "description": "أشكال هندسية بألوان باستيل لرفك وطاولة قهوتك.",
+      "notes": {
+        "top": "فانيليا",
+        "heart": "قطن",
+        "base": "مسك"
+      }
+    },
+    "en": {
+      "name": "Geometric Pastel Molds",
+      "description": "Geometric shapes in pastel tones for your shelf and coffee table.",
+      "type": "Molded",
+      "scent": "Vanilla",
+      "notes": {
+        "top": "Vanilla",
+        "heart": "Cotton",
+        "base": "Musk"
+      }
+    }
+  },
+  {
+    "id": 13,
+    "slug": "bubble-mold",
+    "type": "قوالب",
+    "scent": "لافندر",
+    "price": 55,
+    "prices": {},
+    "burnHours": 16,
+    "image": "assets/products/bubble-mold.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة الفقاعات",
+      "description": "مكعب فقاعات مرح يليق بغرف البنات والهدايا الخفيفة.",
+      "notes": {
+        "top": "لافندر",
+        "heart": "فانيليا",
+        "base": "مسك"
+      }
+    },
+    "en": {
+      "name": "Bubble Candle",
+      "description": "A playful bubble cube for girls' rooms and light gifts.",
+      "type": "Molded",
+      "scent": "Lavender",
+      "notes": {
+        "top": "Lavender",
+        "heart": "Vanilla",
+        "base": "Musk"
+      }
+    }
+  },
+  {
+    "id": 14,
+    "slug": "travel-tin",
+    "type": "سفر",
+    "scent": "ياسمين",
+    "price": 49,
+    "prices": {},
+    "burnHours": 22,
+    "image": "assets/products/travel-tin.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة السفر",
+      "description": "علبة معدنية صغيرة ترافقك في السفر والفندق.",
+      "notes": {
+        "top": "ياسمين",
+        "heart": "حمضيات",
+        "base": "مسك"
+      }
+    },
+    "en": {
+      "name": "Travel Candle",
+      "description": "A small metal tin to keep you company on trips and in hotels.",
+      "type": "Travel",
+      "scent": "Jasmine",
+      "notes": {
+        "top": "Jasmine",
+        "heart": "Citrus",
+        "base": "Musk"
+      }
+    }
+  },
+  {
+    "id": 15,
+    "slug": "ramadan-lantern",
+    "type": "موسمية",
+    "scent": "عود",
+    "price": 149,
+    "prices": {},
+    "burnHours": 60,
+    "image": "assets/products/ramadan-lantern.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "فانوس ليالي رمضان",
+      "description": "فانوس شمعي لأجواء رمضان والسهرات العائلية.",
+      "notes": {
+        "top": "عود",
+        "heart": "تمر",
+        "base": "عنبر"
+      }
+    },
+    "en": {
+      "name": "Ramadan Nights Lantern",
+      "description": "A wax lantern for Ramadan atmosphere and family evenings.",
+      "type": "Seasonal",
+      "scent": "Oud",
+      "notes": {
+        "top": "Oud",
+        "heart": "Dates",
+        "base": "Amber"
+      }
+    }
+  },
+  {
+    "id": 16,
+    "slug": "citronella",
+    "type": "خارجية",
+    "scent": "حمضيات",
+    "price": 79,
+    "prices": {},
+    "burnHours": 35,
+    "image": "assets/products/citronella.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "سترونيلا خارجية طاردة",
+      "description": "للجلسات الخارجية، رائحة حمضية تبعد الحشرات.",
+      "notes": {
+        "top": "سترونيلا",
+        "heart": "ليمون",
+        "base": "نعناع"
+      }
+    },
+    "en": {
+      "name": "Outdoor Citronella",
+      "description": "For outdoor seating, with a fresh citrus scent.",
+      "type": "Outdoor",
+      "scent": "Citrus",
+      "notes": {
+        "top": "Citronella",
+        "heart": "Lemon",
+        "base": "Mint"
+      }
+    }
+  },
+  {
+    "id": 17,
+    "slug": "mini-favors",
+    "type": "توزيعات",
+    "scent": "مسك",
+    "price": 25,
+    "prices": {},
+    "burnHours": 8,
+    "image": "assets/products/mini-favors.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "ميني توزيعات",
+      "description": "شموع صغيرة للتوزيعات والمناسبات، تباع بالحبة.",
+      "notes": {
+        "top": "مسك",
+        "heart": "ورد",
+        "base": "فانيليا"
+      }
+    },
+    "en": {
+      "name": "Mini Favors",
+      "description": "Small candles for favors and events, sold individually.",
+      "type": "Favors",
+      "scent": "Musk",
+      "notes": {
+        "top": "Musk",
+        "heart": "Rose",
+        "base": "Vanilla"
+      }
+    }
+  },
+  {
+    "id": 18,
+    "slug": "kids-safe",
+    "type": "أطفال",
+    "scent": "فانيليا",
+    "price": 45,
+    "prices": {},
+    "burnHours": 15,
+    "image": "assets/products/kids-safe.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شموع أطفال آمنة",
+      "description": "أشكال لطيفة وشمع آمن لغرف الأطفال بإشراف الكبار.",
+      "notes": {
+        "top": "فانيليا",
+        "heart": "حليب",
+        "base": "مسك خفيف"
+      }
+    },
+    "en": {
+      "name": "Kids Safe Candles",
+      "description": "Cute shapes and gentle wax for children's rooms, with adult supervision.",
+      "type": "Kids",
+      "scent": "Vanilla",
+      "notes": {
+        "top": "Vanilla",
+        "heart": "Milk",
+        "base": "Light musk"
+      }
+    }
+  },
+  {
+    "id": 19,
+    "slug": "black-box",
+    "type": "هدايا",
+    "scent": "عود",
+    "price": 199,
+    "prices": {},
+    "burnHours": 55,
+    "image": "assets/products/black-box.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "بوكس ضي الأسود، هدية فاخرة",
+      "description": "شمعة عود وعنبر في بوكس أسود فاخر جاهز للإهداء.",
+      "notes": {
+        "top": "عود",
+        "heart": "عنبر",
+        "base": "مسك"
+      }
+    },
+    "en": {
+      "name": "DAI Black Box, Luxury Gift",
+      "description": "An oud and amber candle in a premium black box, ready to gift.",
+      "type": "Gifts",
+      "scent": "Oud",
+      "notes": {
+        "top": "Oud",
+        "heart": "Amber",
+        "base": "Musk"
+      }
+    }
+  },
+  {
+    "id": 20,
+    "slug": "gift-set",
+    "type": "هدايا",
+    "scent": "متنوع",
+    "price": 249,
+    "prices": {},
+    "burnHours": 120,
+    "image": "assets/products/gift-set.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "طقم هدايا الروائح الثلاث",
+      "description": "ثلاث شموع صغيرة: عود ومسك وياسمين في علبة واحدة.",
+      "notes": {
+        "top": "عود",
+        "heart": "مسك",
+        "base": "ياسمين"
+      }
+    },
+    "en": {
+      "name": "Three Scents Gift Set",
+      "description": "Three small candles in one box: oud, musk and jasmine.",
+      "type": "Gifts",
+      "scent": "Assorted",
+      "notes": {
+        "top": "Oud",
+        "heart": "Musk",
+        "base": "Jasmine"
+      }
+    }
+  },
+  {
+    "id": 21,
+    "slug": "pillar",
+    "type": "كلاسيك",
+    "scent": "بدون رائحة",
+    "price": 75,
+    "prices": {},
+    "burnHours": 70,
+    "image": "assets/products/pillar.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "شمعة عمودية كلاسيك",
+      "description": "عمود شمعي أنيق لطاولة الطعام والمناسبات.",
+      "notes": {
+        "top": "شمع نقي",
+        "heart": "",
+        "base": ""
+      }
+    },
+    "en": {
+      "name": "Classic Pillar Candle",
+      "description": "An elegant pillar for dining tables and occasions.",
+      "type": "Classic",
+      "scent": "Unscented",
+      "notes": {
+        "top": "Pure wax",
+        "heart": "",
+        "base": ""
+      }
+    }
+  },
+  {
+    "id": 22,
+    "slug": "subscription",
+    "type": "اشتراك",
+    "scent": "متنوع",
+    "price": 99,
+    "prices": {},
+    "burnHours": 45,
+    "image": "assets/products/subscription.svg",
+    "featured": false,
+    "published": true,
+    "stock": null,
+    "ar": {
+      "name": "اشتراك رائحة الشهر",
+      "description": "شمعة جديدة كل شهر برائحة موسمية تصل لبابك.",
+      "notes": {
+        "top": "موسمي",
+        "heart": "متجدد",
+        "base": "مسك"
+      }
+    },
+    "en": {
+      "name": "Scent of the Month Subscription",
+      "description": "A new seasonally scented candle delivered to your door every month.",
+      "type": "Subscription",
+      "scent": "Assorted",
+      "notes": {
+        "top": "Seasonal",
+        "heart": "Rotating",
+        "base": "Musk"
+      }
+    }
+  }
+]

@@ -1,0 +1,19 @@
+/* هوية ضي: الألوان والخطوط والمسافات في مكان واحد، عدّل من هنا فقط */
+:root{
+  --brown:#2A1A12;        /* بني الضي */
+  --brown-2:#3D2818;
+  --amber:#C98A2D;        /* عنبري اللهب: للخلفيات والزخرفة */
+  --amber-ink:#8A5A12;    /* عنبري أغمق للنصوص الصغيرة، يحقق تبايناً كافياً على العاجي */
+  --glow:#E8A94E;         /* وهج الشمعة */
+  --ivory:#F7F1E6;        /* عاجي الشمع */
+  --ivory-2:#FBF7EE;
+  --sand:#E8DCC4;
+  --ink:#2A1A12;
+  --muted:#6B5B49;
+  --danger:#B3261E;
+  --ok:#2E6B3A;
+  --radius:18px;
+  --shadow:0 18px 45px rgba(42,26,18,.16);
+  --font-head:"Amiri","Noto Naskh Arabic","Times New Roman",serif;
+  --font-body:"IBM Plex Sans Arabic","Noto Sans Arabic",system-ui,-apple-system,"Segoe UI",sans-serif;
+}

@@ -1,0 +1,1 @@
+{ "name": "dai-store-tests", "private": true, "type": "module", "devDependencies": { "jsdom": "^26.0.0" } }

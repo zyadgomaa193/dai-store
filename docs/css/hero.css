@@ -1,0 +1,16 @@
+/* الهيرو السينمائي: خلفية بنية، شرر متطاير، ضوء يتنفس، عنوان كبير */
+.hero{position:relative;background:radial-gradient(1000px 520px at 70% 20%,#5C3A22,var(--brown) 65%);
+  color:var(--ivory);overflow:hidden;padding:96px 0 110px;text-align:center}
+.hero .breath{position:absolute;inset:0;background:radial-gradient(520px 320px at 50% 42%,rgba(232,169,78,.35),transparent 70%);
+  animation:breath 5s ease-in-out infinite;pointer-events:none}
+@keyframes breath{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.08)}}
+#embers{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .logo-big{width:150px;height:150px;margin:0 auto 18px;color:var(--ivory)}
+.hero h1{font-size:clamp(44px,8vw,84px);font-weight:700}
+.hero .latin{letter-spacing:10px;color:var(--glow);font-size:clamp(14px,2.4vw,20px)}
+.hero p{max-width:560px;margin:18px auto 30px;opacity:.88;font-size:18px}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:2}
+.marquee{background:var(--amber);color:var(--brown);direction:ltr;overflow:hidden;padding:10px 0;font-weight:700;white-space:nowrap}
+.marquee .track{display:inline-block;animation:marquee 60s linear infinite;will-change:transform}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+html[dir="rtl"] .marquee .track{animation-direction:reverse}

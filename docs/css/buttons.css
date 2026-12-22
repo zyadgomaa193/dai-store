@@ -1,0 +1,16 @@
+/* كود الأزرار: أساسي، شبحي، صغير، مع حركة لمعان عند المرور */
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font-family:inherit;
+  font-weight:700;font-size:16px;padding:13px 28px;border-radius:999px;position:relative;overflow:hidden;
+  background:var(--amber);color:var(--brown);transition:transform .2s,box-shadow .2s}
+.btn:not([disabled]):hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(201,138,45,.4)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);
+  transform:translateX(120%);transition:transform .6s}
+.btn:hover::after{transform:translateX(-120%)}
+.btn.ghost{background:transparent;color:var(--brown);border:2px solid var(--amber)}
+.btn.ghost:hover{background:rgba(201,138,45,.1)}
+.btn.light{background:var(--ivory);color:var(--brown)}
+.btn.small{padding:9px 18px;font-size:14px}
+.btn[disabled]{opacity:.55;cursor:not-allowed;transform:none;box-shadow:none}
+.icon-btn{background:none;border:0;cursor:pointer;font-size:20px;color:inherit;padding:8px;border-radius:50%;transition:background .2s}
+.icon-btn:hover{background:rgba(201,138,45,.15)}

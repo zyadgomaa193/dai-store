@@ -1,0 +1,44 @@
+// نقطة دخول الواجهة: توجيه بروابط نظيفة وربط المكونات
+import { renderHeader, renderFooter, refreshHeader, initCart } from './components.js';
+import { initCursorGlow, killScrollTriggers } from './animations.js';
+import {
+  homePage, shopPage, productPage, collectionsPage, storyPage, contactPage, policyPage,
+  checkoutPage, orderPage, notFoundPage, beginNav
+} from './pages.js';
+import { startRouter, parse } from './router.js';
+
+document.documentElement.classList.add('js');
+renderHeader();
+renderFooter();
+initCart();
+initCursorGlow();
+
+let first = true;
+async function route() {
+  const { route, param } = parse();
+  beginNav();
+  killScrollTriggers();
+  refreshHeader();
+  if (!first) window.scrollTo({ top: 0 });
+  try {
+    switch (route) {
+      case '': await homePage(); break;
+      case 'shop': await shopPage(); break;
+      case 'product': await productPage(param); break;
+      case 'collections': await collectionsPage(); break;
+      case 'story': storyPage(); break;
+      case 'contact': contactPage(); break;
+      case 'policy': policyPage(param); break;
+      case 'checkout': await checkoutPage(); break;
+      case 'order': await orderPage(param); break;
+      default: notFoundPage();
+    }
+  } catch (err) {
+    console.error(err);
+    document.getElementById('app').innerHTML = '<section class="section"><div class="wrap center"><p role="alert">Something went wrong / حدث خطأ غير متوقع</p></div></section>';
+  }
+  // بعد التنقل نقل التركيز لمحتوى الصفحة ليقرأه قارئ الشاشة، ولا نفعل ذلك عند أول تحميل
+  if (!first) document.getElementById('app').focus({ preventScroll: true });
+  first = false;
+}
+startRouter(route);

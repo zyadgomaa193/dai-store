@@ -1,0 +1,7 @@
+bin/
+obj/
+publish/
+App_Data/
+tests/node_modules/
+*.bak
+*.tmp

@@ -1,0 +1,15 @@
+/* الأنيميشن: ظهور متدرج، مؤشر متوهج، احترام تقليل الحركة */
+/* يخفى العنصر فقط إذا اشتغل JavaScript فعلاً، فلا يبقى المحتوى مخفياً أبداً عند تعطله */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.js .reveal.in{opacity:1;transform:none}
+.gsap-on .reveal{transition:none}
+#cursor-glow{position:fixed;width:340px;height:340px;border-radius:50%;pointer-events:none;z-index:1;
+  background:radial-gradient(circle,rgba(232,169,78,.20),transparent 65%);
+  transform:translate(-50%,-50%);left:-400px;top:-400px;mix-blend-mode:multiply;will-change:left,top}
+@media(pointer:coarse){#cursor-glow{display:none}}
+.float-slow{animation:floaty 6s ease-in-out infinite}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}

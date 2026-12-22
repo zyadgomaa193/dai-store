@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="سترونيلا خارجية طاردة">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2B3A22"/><stop offset="1" stop-color="#6E8F3C"/></linearGradient>
+<radialGradient id="halo" cx=".5" cy=".42" r=".55"><stop offset="0" stop-color="#F7D26E" stop-opacity=".55"/><stop offset="1" stop-color="#F7D26E" stop-opacity="0"/></radialGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity=".30"/><stop offset=".25" stop-color="#fff" stop-opacity=".06"/><stop offset=".75" stop-color="#fff" stop-opacity=".04"/><stop offset="1" stop-color="#fff" stop-opacity=".22"/></linearGradient>
+<linearGradient id="wax" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#F3E7A4"/><stop offset=".45" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#F3E7A4"/></linearGradient>
+<linearGradient id="flame" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#FFF3D6"/><stop offset=".35" stop-color="#F7D26E"/><stop offset="1" stop-color="#B7C65A"/></linearGradient>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8d8579"/><stop offset=".3" stop-color="#e9e2d4"/><stop offset=".7" stop-color="#b3aa9a"/><stop offset="1" stop-color="#6f685c"/></linearGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="6"/></filter>
+<filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+</defs>
+<rect width="400" height="500" fill="url(#bg)"/><rect width="400" height="500" fill="url(#halo)"/><circle cx="60" cy="90" r="9" fill="#F7D26E" opacity="0.18" filter="url(#soft)"/><circle cx="340" cy="130" r="14" fill="#F7D26E" opacity="0.12" filter="url(#soft)"/><circle cx="310" cy="60" r="6" fill="#F7D26E" opacity="0.2" filter="url(#soft)"/><circle cx="90" cy="200" r="5" fill="#F7D26E" opacity="0.16" filter="url(#soft)"/><circle cx="365" cy="260" r="8" fill="#F7D26E" opacity="0.12" filter="url(#soft)"/><circle cx="40" cy="300" r="12" fill="#F7D26E" opacity="0.1" filter="url(#soft)"/>
+<rect y="395" width="400" height="105" fill="#000" opacity=".22"/>
+<ellipse cx="200" cy="394" rx="120" ry="19.2" fill="#000" opacity=".35" filter="url(#blur)"/><g>
+<ellipse cx="200" cy="244.0" rx="48.0" ry="50.0" fill="#F7D26E" opacity=".30" filter="url(#blur)"/>
+<path d="M200 218.0 C213.5 236.0 215.0 246.0 212.75 253.2 a12.75 12.75 0 1 1 -25.5 0 C185.0 246.0 186.5 236.0 200 218.0Z" fill="url(#flame)"/>
+<ellipse cx="200" cy="254.0" rx="4.8" ry="8.8" fill="#fff" opacity=".85"/>
+<rect x="198.7" y="256" width="2.6" height="14.0" rx="1.2" fill="#2A1A12"/></g>
+<path d="M120 272 H280 L262 392 H138Z" fill="#B5683A"/><path d="M120 272 H280 L276 300 H124Z" fill="#CF8454"/>
+<ellipse cx="200" cy="272" rx="80" ry="12" fill="#F3E7A4"/><ellipse cx="200" cy="272" rx="66" ry="8" fill="#000" opacity=".12"/>
+<path d="M150 345 q50 20 100 0" stroke="#8d4a24" stroke-width="3" fill="none" opacity=".6"/>
+<g fill="#B7C65A" opacity=".85"><path d="M78 380 q-6 -50 14 -78 q14 40 -14 78Z"/><path d="M322 380 q8 -56 -12 -90 q-16 44 12 90Z"/></g>
+</svg>

@@ -1,0 +1,26 @@
+/* صفحة إتمام الطلب: نموذج، ملخص، رسائل خطأ، نجاح */
+.checkout{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
+.field{display:grid;gap:6px;margin-bottom:16px}
+.field label{font-weight:500}
+.field input,.field textarea{font-family:inherit;font-size:16px;padding:13px 16px;border:1.5px solid var(--sand);
+  border-radius:14px;background:#fff;transition:border-color .2s,box-shadow .2s}
+.field input:focus,.field textarea:focus{outline:0;border-color:var(--amber);box-shadow:0 0 0 4px rgba(201,138,45,.15)}
+.field .err{color:var(--danger);font-size:13px;display:none}
+.field.invalid input{border-color:var(--danger)}
+.field.invalid .err{display:block}
+.summary{background:var(--ivory-2);border:1px solid var(--sand);border-radius:var(--radius);padding:24px;position:sticky;top:96px}
+.summary .line{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed var(--sand)}
+.summary .total{font-size:20px;font-weight:700;border-bottom:0}
+.success{text-align:center;padding:70px 0}
+.success .mark{width:110px;height:110px;margin:0 auto 20px;color:var(--brown)}
+.success p{margin-top:6px}
+.center-sum{max-width:420px;margin:22px auto 0;text-align:start;position:static}
+@media(max-width:860px){.checkout{grid-template-columns:1fr}.summary{position:static}}
+
+.pay{border:0;margin:6px 0 16px}
+.pay legend{font-weight:500;margin-bottom:8px}
+.pay-opt{display:flex;gap:12px;align-items:flex-start;border:1.5px solid var(--amber);background:var(--ivory-2);border-radius:14px;padding:14px 16px;cursor:pointer}
+.pay-opt input{margin-top:6px;accent-color:var(--amber)}
+.pay-opt small{color:var(--muted)}
+.form-error{color:var(--danger);min-height:1.6em;margin-bottom:8px}
+.vat-note{font-size:13px;color:var(--muted);margin-top:10px}

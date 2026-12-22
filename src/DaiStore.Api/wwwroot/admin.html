@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>إدارة ضي DAI</title>
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<style>
+body{font-family:var(--font-body);background:var(--ivory);color:var(--ink);margin:0;padding:24px;line-height:1.7}
+h1{font-family:var(--font-head);margin:0 0 16px}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+input,select,button{font-family:inherit;font-size:15px;padding:9px 14px;border-radius:10px;border:1.5px solid var(--sand);background:#fff}
+button{background:var(--amber);color:var(--brown);border:0;font-weight:700;cursor:pointer}
+button.sec{background:#fff;border:1.5px solid var(--amber)}
+table{width:100%;border-collapse:collapse;background:var(--ivory-2);border-radius:14px;overflow:hidden}
+th,td{padding:10px 12px;text-align:start;border-bottom:1px solid var(--sand);vertical-align:top;font-size:14px}
+th{background:var(--brown);color:var(--ivory)}
+.tag{padding:2px 10px;border-radius:999px;background:var(--sand);font-size:12px}
+.err{color:var(--danger)}
+.scroll{overflow-x:auto}
+</style>
+</head>
+<body>
+<h1>إدارة طلبات ضي DAI</h1>
+<div class="bar" id="login">
+  <input id="key" type="password" placeholder="مفتاح الإدارة DAI_ADMIN_KEY" autocomplete="off" style="min-width:260px">
+  <button id="enter" type="button">دخول</button><span class="err" id="msg"></span>
+</div>
+<div id="panel" hidden>
+  <div class="bar">
+    <select id="filter"><option value="">كل الحالات</option><option value="new">جديد</option><option value="confirmed">مؤكد</option><option value="shipped">خرج للتوصيل</option><option value="delivered">تم التسليم</option><option value="cancelled">ملغي</option></select>
+    <input id="q" type="search" placeholder="رقم الطلب أو الاسم أو الجوال">
+    <button id="refresh" type="button" class="sec">تحديث</button>
+    <span id="total"></span>
+  </div>
+  <div class="scroll"><table><thead><tr><th>الطلب</th><th>العميل</th><th>المنتجات</th><th>الإجمالي</th><th>الحالة</th><th>إجراء</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+<script type="module" src="/js/admin.js"></script>
+</body>
+</html>
