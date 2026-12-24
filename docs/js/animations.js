@@ -78,7 +78,8 @@ export function initReveal(root = document) {
       if (!e.isIntersecting) continue;
       const el = e.target;
       io.unobserve(el);
-      if (document.documentElement.classList.contains('gsap-on') && window.gsap) {
+      if (el.querySelector('.v2-line,.chip-img')) setTimeout(() => el.classList.add('in'), (i++ % 4) * 90);
+      else if (document.documentElement.classList.contains('gsap-on') && window.gsap) {
         window.gsap.to(el, { opacity: 1, y: 0, duration: .8, delay: (i++ % 4) * .08, ease: 'power3.out',
           onComplete: () => { el.classList.add('in'); el.style.removeProperty('opacity'); el.style.removeProperty('transform'); } });
       } else setTimeout(() => el.classList.add('in'), (i++ % 4) * 90);
@@ -120,9 +121,9 @@ export function initCursorGlow() {
   // إضاءة موضعية: الكلام القريب من شعلة المؤشر ينور كأن النور طالع منها
   const TEXT_SEL = 'h1,h2,h3,h4,p,a,button,span,small,strong,b,li,label,td,th,.price';
   const SKIP = '.err,.form-error,.drawer-issue,.stock,.sr-only,.marquee,#cursor-glow,#dai-flame-transition';
-  const GLOW_ONLY = 'button,.btn,.badge,.cart-count,.marquee,.cat-banner-cta';
+  const GLOW_ONLY = 'button,.btn,.badge,.cart-count,.marquee,.cat-banner-cta,.cta-round';
   let lit = new Set(), raf = 0, lastX = -999, lastY = -999, cache = null, cacheY = 0, typingNow = false;
-  const isDark = el => !el.closest('.usp-card') && !!el.closest('.hero,footer,.cat-banner,.collection,.dark'); // كروت لماذا ضي فاتحة رغم القسم الغامق
+  const isDark = el => !el.closest('.usp-card,.hero-pill') && !!el.closest('.hero,footer,.cat-banner,.collection,.dark,.mood-v2'); // كروت لماذا ضي وبطاقة الهيرو فاتحة رغم الخلفية الغامقة
   function clearLit() {
     for (const el of lit) el.classList.remove('candle-lit','candle-lit-strong','candle-lit-dark','candle-glow-btn');
     lit.clear();
@@ -246,4 +247,49 @@ export async function playPageTransition(swap) {
       setTimeout(() => { if (gen === transitionGen) { app.classList.remove('page-enter'); overlay.classList.remove('play'); } }, 520);
     }
   }
+}
+
+// ---------- حركة v2: بارالاكس بسرعات مختلفة وعدادات أرقام ----------
+let parallaxEls = [], parallaxBound = false;
+export function initParallax(root = document) {
+  parallaxEls = [...root.querySelectorAll('[data-speed]')];
+  if (!parallaxEls.length || reduced) return;
+  const update = () => {
+    for (const el of parallaxEls) {
+      if (!el.isConnected) continue;
+      const cur = parseFloat((el.style.translate || '').split(' ')[1]) || 0;
+      const r = el.getBoundingClientRect();
+      const top = r.top - cur;
+      if (top + r.height < -120 || top > innerHeight + 120) continue;
+      const off = (top + r.height / 2 - innerHeight / 2) * parseFloat(el.dataset.speed || 0);
+      el.style.translate = `0 ${off.toFixed(1)}px`;
+    }
+  };
+  if (!parallaxBound) {
+    parallaxBound = true;
+    let raf = 0;
+    const queue = () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; update(); }); };
+    addEventListener('scroll', queue, { passive: true });
+    addEventListener('resize', queue);
+  }
+  update();
+}
+export function initCounters(root = document) {
+  const run = el => {
+    const to = parseInt(el.dataset.to, 10) || 0;
+    if (reduced) { el.textContent = to; return; }
+    const t0 = performance.now(), dur = 1400;
+    const step = now => {
+      const p = Math.min(1, (now - t0) / dur);
+      el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3)));
+      if (p < 1 && el.isConnected) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  const els = [...root.querySelectorAll('.num[data-to]')];
+  if (reduced || !('IntersectionObserver' in window)) { els.forEach(run); return; }
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { io.unobserve(e.target); run(e.target); }
+  }), { threshold: .4 });
+  els.forEach(el => io.observe(el));
 }

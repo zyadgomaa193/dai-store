@@ -3,7 +3,7 @@ import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api
 import { cart, toast } from './cart.js?v=31';
 import { productCard, bindAddButtons, imgSrc } from './components.js?v=31';
 import { logoMark } from './logo.js?v=31';
-import { startEmbers, initReveal, heroParallax } from './animations.js?v=31';
+import { startEmbers, initReveal, heroParallax, initParallax, initCounters } from './animations.js?v=32';
 import { t, te, isEn } from './i18n.js?v=31';
 import { boot, market, money } from './settings.js?v=31';
 import { esc, $, $$, norm, debounce, uuid, store } from './util.js?v=31';
@@ -67,25 +67,57 @@ export async function homePage() {
     return bannerSection(t(tk), t(dk), BANNERS[slug], list, `${href('shop')}?type=${encodeURIComponent(k)}`);
   }).join('') + (rest.length ? bannerSection(t('home.more'), t('home.moreD'),
     BANNERS.more, rest, href('shop'), 'home.shopAll') : '');
+  const pick = (slug, i) => products.find(p => p.slug === slug) || products[i % products.length];
+  const oud = pick('oud-amber', 0), musk = pick('musk', 1), vanilla = pick('vanilla', 2);
+  const gift = pick('gift-set', 3), amberMusk = pick('amber-musk', 4);
+  const en = isEn();
   app().innerHTML = `
-  <section class="hero">
+  <section class="hero hero-v2">
     <div class="breath"></div><canvas id="embers" aria-hidden="true"></canvas>
-    <div class="wrap">
-      ${logoMark('logo-big float-slow')}
-      <h1>${isEn() ? 'DAI' : 'ضي'}</h1><p class="latin">DAI · HOME CANDLES • LUXURY</p>
-      <p>${te('hero.text')}</p>
-      <div class="cta"><a class="btn" href="${href('shop')}">${te('hero.shop')}</a>
-      <a class="btn light" href="${href('collections')}">${te('hero.collections')}</a></div>
+    <div class="wrap hero-v2-grid">
+      <a class="hero-arch" href="${href('product/' + oud.slug)}" data-speed="-0.06">
+        <img src="${esc(imgSrc(oud.image))}" alt="${esc(oud.name)}" fetchpriority="high">
+        <span class="hero-badge"><b><span class="num" data-to="${products.length}">0</span></b><small>${en ? 'chosen products' : 'منتجاً مختاراً'}</small></span>
+      </a>
+      <div class="hero-center">
+        ${logoMark('logo-big float-slow')}
+        <p class="kicker">${en ? 'Where light resides' : 'حيث يسكن الضي'}</p>
+        <h1><span class="v2-line"><span>${en ? 'Celebrate with' : 'احتفل مع كل'}</span></span><span class="v2-line d1"><span>${en ? 'every glow' : 'وهج'}</span></span></h1>
+        <p class="latin">DAI · HOME CANDLES • LUXURY</p>
+        <p>${te('hero.text')}</p>
+        <div class="cta"><a class="cta-round" href="${href('shop')}">${en ? 'Discover<br>the scent' : 'اكتشف<br>العطر'}</a></div>
+        <p class="hero-alt"><a href="${href('collections')}">${te('hero.collections')}</a></p>
+      </div>
+      <div class="hero-side">
+        <div class="count-wrap"><div class="count"><span dir="ltr"><span class="num" data-to="${products.length}">0</span></span></div><small>${en ? 'scents and products' : 'رائحة ومنتج'}</small></div>
+        <a class="hero-pill float-slow" href="${href('product/' + musk.slug)}">
+          <span class="ph"><img src="${esc(imgSrc(musk.image))}" alt="${esc(musk.name)}"></span>
+          <h3>${en ? 'Candles made for your home' : 'شموع صديقة لبيتك'}</h3><small>${en ? 'Our chosen collection' : 'مجموعتنا المختارة'}</small>
+        </a>
+      </div>
     </div>
   </section>
   <div class="marquee" aria-hidden="true"><span class="track">${esc(t('marquee')).repeat(8)}</span></div>
+  <section class="section mood-v2"><div class="wrap mood-grid">
+    <div><h2 class="reveal"><span class="v2-line"><span>${en ? 'Set your mood' : 'اصنع مزاجك'}</span></span><span class="v2-line d1"><span>${en ? 'with one glow' : 'بوهجٍ واحد'}</span></span></h2>
+    <p class="mini reveal">${en ? 'Light your favourite corner with a scent that suits your moment.' : 'نوّر ركنك المفضل برائحة تليق بلحظتك، واجعل البيت يحكي عنك قبل ما تتكلم.'}</p></div>
+    <a class="candle-wrap reveal" href="${href('product/' + vanilla.slug)}" data-speed="0.05"><span class="flame-glow" aria-hidden="true"></span><img src="${esc(imgSrc(vanilla.image))}" alt="${esc(vanilla.name)}" loading="lazy"></a>
+    <div><a class="circle-img reveal" href="${href('product/' + gift.slug)}" data-speed="-0.04"><img src="${esc(imgSrc(gift.image))}" alt="${esc(gift.name)}" loading="lazy"></a>
+    <p class="mini reveal">${en ? 'Ready to gift, wrapped for the occasion and the one you love.' : 'هدايا جاهزة للإهداء، بتغليف يليق بالمناسبة وبمن تحب.'}</p></div>
+  </div></section>
+  <section class="section elegance-v2"><div class="wrap center">
+    <p class="kicker reveal">${en ? 'From the DAI collection' : 'من مجموعة ضي'}</p>
+    <h2 class="reveal"><span class="v2-line"><span>${en ? 'Elegance in' : 'أناقة في'}</span></span><span class="v2-line d1"><span>${en ? 'every' : 'كل'} <span class="chip-img"><img src="${esc(imgSrc(amberMusk.image))}" alt="" loading="lazy"></span> ${en ? 'glow' : 'وهج'}</span></span></h2>
+  </div></section>
   ${section(`<div class="section-head reveal"><h2>${te('home.featured')}</h2><p>${te('home.featuredSub')}</p></div>
     <div class="grid">${featured.map(productCard).join('')}</div>`)}
   ${sectionsHtml}
   ${section(`<div class="section-head reveal"><h2>${te('home.why')}</h2></div>
     <div class="usp-grid">${[1, 2, 3].map(n => `<article class="usp-card reveal"><span class="usp-icon">${['<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M12 3c1.8 2.2 3 3.9 3 5.6a3 3 0 1 1-6 0C9 6.9 10.2 5.2 12 3Z"/><path d="M5 21h14M7 21v-4.5A1.5 1.5 0 0 1 8.5 15h7A1.5 1.5 0 0 1 17 16.5V21"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M7 20c-2-2.5 2-4 0-6.5S5 9 7 6.5M12 20c-2-2.5 2-4 0-6.5S10 9 12 6.5M17 20c-2-2.5 2-4 0-6.5S15 9 17 6.5"/></svg>','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="1.5"/><path d="M12 10v10M3 10h18M12 10c-4 0-5-1.6-5-3.2C7 5 8.6 4 10 4.6c1.7.7 2 3 2 5.4Zm0 0c4 0 5-1.6 5-3.2C17 5 15.4 4 14 4.6c-1.7.7-2 3-2 5.4Z"/></svg>'][n - 1]}</span><h3>${te('home.why' + n + 't')}</h3><p>${te('home.why' + n + 'd')}</p></article>`).join('')}</div>`, 'dark why-dai')}`;
   startEmbers($('#embers'));
-  heroParallax($('.hero .logo-big'));
+  requestAnimationFrame(() => $('.hero-v2')?.classList.add('in'));
+  initParallax(app());
+  initCounters(app());
   bindAddButtons(app(), products);
   initReveal(app());
 }
