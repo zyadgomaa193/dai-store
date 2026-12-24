@@ -153,7 +153,7 @@ html.cursor-logo-on :where(h1,h2,h3,h4,p,a,button,span,small,strong,b,li,label,t
 .hero-arch{height:52vh;box-shadow:none;background:#3D2818}
 .hero-arch:focus-visible{clip-path:none}
 .hero-pill .ph,.circle-img,.candle-wrap img{background:#3D2818}
-.flame-glow{top:40%;left:36%;width:56px;height:56px;transform:translate(-50%,-50%)}
+.flame-glow{top:9%;left:50%;width:52px;height:52px;transform:translate(-50%,-50%)}
 @keyframes flame-flick-v2{0%,100%{transform:translate(-50%,-50%) scale(1)}30%{transform:translate(-52%,-50%) scale(1.12,.92)}60%{transform:translate(-48%,-50%) scale(.94,1.1)}}
 .elegance-v2{padding:56px 0 0}
 .elegance-v2 .kicker{color:var(--amber-ink)}
@@ -161,3 +161,17 @@ html.cursor-logo-on :where(h1,h2,h3,h4,p,a,button,span,small,strong,b,li,label,t
   .hero-arch{order:1;height:40vh;min-height:300px}
   .hero-center{order:2}.hero-side{order:3}
 }
+
+/* صور ضي الحقيقية المفرغة: المنتج نفسه بلا خلفية، على توهج عنبري */
+.cutout-arch{background:radial-gradient(70% 55% at 50% 62%,rgba(232,169,78,.38),transparent 70%),linear-gradient(180deg,#3D2818,#241610)}
+.hero-arch.cutout-arch img{object-fit:contain;padding:7% 9% 4%;box-sizing:border-box;filter:drop-shadow(0 34px 34px rgba(0,0,0,.5))}
+.hero-pill .ph.cutout-ph{background:radial-gradient(75% 70% at 50% 65%,rgba(201,138,45,.22),transparent 72%),#FBF6EC}
+.hero-pill .ph.cutout-ph img{object-fit:contain;padding:8px;box-sizing:border-box}
+.candle-wrap.cutout-wrap img{object-fit:contain;background:transparent;border-radius:0;box-shadow:none;filter:drop-shadow(0 30px 30px rgba(0,0,0,.55))}
+.circle-img.cutout-circle{background:radial-gradient(75% 70% at 50% 62%,rgba(232,169,78,.30),transparent 72%),#3D2818}
+.circle-img.cutout-circle img{object-fit:contain;padding:6%;box-sizing:border-box}
+.chip-img.cutout-chip{background:#3D2818}
+.chip-img.cutout-chip img{object-fit:contain;padding:2px;box-sizing:border-box}
+.reveal.in .chip-img.cutout-chip{width:.85em}
+.hero-arch.cutout-arch .hero-badge{top:auto;bottom:16px}
+.hero-arch.cutout-arch .hero-badge b{font-size:40px}

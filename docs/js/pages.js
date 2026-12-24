@@ -1,13 +1,14 @@
 // صفحات الموقع: الرئيسية، المتجر، المنتج، المجموعات، الحكاية، التواصل، السياسات، الدفع، الطلب، 404
-import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api.js?v=31';
+import { getProducts, quoteCart, createOrder, trackOrder, ApiError } from './api.js?v=32';
 import { cart, toast } from './cart.js?v=31';
-import { productCard, bindAddButtons, imgSrc } from './components.js?v=31';
+import { productCard, bindAddButtons, imgSrc } from './components.js?v=32';
 import { logoMark } from './logo.js?v=31';
 import { startEmbers, initReveal, heroParallax, initParallax, initCounters } from './animations.js?v=32';
 import { t, te, isEn } from './i18n.js?v=31';
 import { boot, market, money } from './settings.js?v=31';
 import { esc, $, $$, norm, debounce, uuid, store } from './util.js?v=31';
 import { href, navigate, parse } from './router.js?v=31';
+import { REAL } from './real-images.js?v=1';
 
 const app = () => document.getElementById('app');
 let navId = 0;
@@ -68,15 +69,15 @@ export async function homePage() {
   }).join('') + (rest.length ? bannerSection(t('home.more'), t('home.moreD'),
     BANNERS.more, rest, href('shop'), 'home.shopAll') : '');
   const pick = (slug, i) => products.find(p => p.slug === slug) || products[i % products.length];
-  const oud = pick('oud-amber', 0), musk = pick('musk', 1), vanilla = pick('vanilla', 2);
+  const sandal = pick('sandalwood', 5), musk = pick('musk', 1);
   const gift = pick('gift-set', 3), amberMusk = pick('amber-musk', 4);
   const en = isEn();
   app().innerHTML = `
   <section class="hero hero-v2">
     <div class="breath"></div><canvas id="embers" aria-hidden="true"></canvas>
     <div class="wrap hero-v2-grid">
-      <a class="hero-arch" href="${href('product/' + oud.slug)}" data-speed="-0.06">
-        <img src="${esc(imgSrc(oud.image))}" alt="${esc(oud.name)}" fetchpriority="high">
+      <a class="hero-arch cutout-arch" href="${href('product/' + sandal.slug)}" data-speed="-0.06">
+        <img src="${REAL.candle}" alt="${esc(sandal.name)}" fetchpriority="high">
         <span class="hero-badge"><b><span class="num" data-to="${products.length}">0</span></b><small>${en ? 'chosen products' : 'منتجاً مختاراً'}</small></span>
       </a>
       <div class="hero-center">
@@ -90,8 +91,8 @@ export async function homePage() {
       </div>
       <div class="hero-side">
         <div class="count-wrap"><div class="count"><span dir="ltr"><span class="num" data-to="${products.length}">0</span></span></div><small>${en ? 'scents and products' : 'رائحة ومنتج'}</small></div>
-        <a class="hero-pill float-slow" href="${href('product/' + musk.slug)}">
-          <span class="ph"><img src="${esc(imgSrc(musk.image))}" alt="${esc(musk.name)}"></span>
+        <a class="hero-pill float-slow" href="${href('product/' + sandal.slug)}">
+          <span class="ph cutout-ph"><img src="${REAL.box}" alt="${en ? 'DAI candle box' : 'علبة شمعة ضي'}"></span>
           <h3>${en ? 'Candles made for your home' : 'شموع صديقة لبيتك'}</h3><small>${en ? 'Our chosen collection' : 'مجموعتنا المختارة'}</small>
         </a>
       </div>
@@ -101,13 +102,13 @@ export async function homePage() {
   <section class="section mood-v2"><div class="wrap mood-grid">
     <div><h2 class="reveal"><span class="v2-line"><span>${en ? 'Set your mood' : 'اصنع مزاجك'}</span></span><span class="v2-line d1"><span>${en ? 'with one glow' : 'بوهجٍ واحد'}</span></span></h2>
     <p class="mini reveal">${en ? 'Light your favourite corner with a scent that suits your moment.' : 'نوّر ركنك المفضل برائحة تليق بلحظتك، واجعل البيت يحكي عنك قبل ما تتكلم.'}</p></div>
-    <a class="candle-wrap reveal" href="${href('product/' + vanilla.slug)}" data-speed="0.05"><span class="flame-glow" aria-hidden="true"></span><img src="${esc(imgSrc(vanilla.image))}" alt="${esc(vanilla.name)}" loading="lazy"></a>
-    <div><a class="circle-img reveal" href="${href('product/' + gift.slug)}" data-speed="-0.04"><img src="${esc(imgSrc(gift.image))}" alt="${esc(gift.name)}" loading="lazy"></a>
+    <a class="candle-wrap cutout-wrap reveal" href="${href('product/' + sandal.slug)}" data-speed="0.05"><span class="flame-glow" aria-hidden="true"></span><img src="${REAL.candle}" alt="${esc(sandal.name)}" loading="lazy"></a>
+    <div><a class="circle-img cutout-circle reveal" href="${href('product/' + gift.slug)}" data-speed="-0.04"><img src="${REAL.bag}" alt="${en ? 'DAI gift bag' : 'شنطة هدايا ضي'}" loading="lazy"></a>
     <p class="mini reveal">${en ? 'Ready to gift, wrapped for the occasion and the one you love.' : 'هدايا جاهزة للإهداء، بتغليف يليق بالمناسبة وبمن تحب.'}</p></div>
   </div></section>
   <section class="section elegance-v2"><div class="wrap center">
     <p class="kicker reveal">${en ? 'From the DAI collection' : 'من مجموعة ضي'}</p>
-    <h2 class="reveal"><span class="v2-line"><span>${en ? 'Elegance in' : 'أناقة في'}</span></span><span class="v2-line d1"><span>${en ? 'every' : 'كل'} <span class="chip-img"><img src="${esc(imgSrc(amberMusk.image))}" alt="" loading="lazy"></span> ${en ? 'glow' : 'وهج'}</span></span></h2>
+    <h2 class="reveal"><span class="v2-line"><span>${en ? 'Elegance in' : 'أناقة في'}</span></span><span class="v2-line d1"><span>${en ? 'every' : 'كل'} <span class="chip-img cutout-chip"><img src="${REAL.box}" alt="" loading="lazy"></span> ${en ? 'glow' : 'وهج'}</span></span></h2>
   </div></section>
   ${section(`<div class="section-head reveal"><h2>${te('home.featured')}</h2><p>${te('home.featuredSub')}</p></div>
     <div class="grid">${featured.map(productCard).join('')}</div>`)}
@@ -204,7 +205,7 @@ export async function productPage(slug) {
   app().innerHTML = section(`
     <nav class="breadcrumb" aria-label="breadcrumb"><a href="${href()}">${te('common.home')}</a> / <a href="${href('shop')}">${te('nav.shop')}</a> / <span>${esc(p.name)}</span></nav>
     <div class="product-page">
-      <div class="gallery reveal"><img src="${esc(imgSrc(p.image))}" alt="${esc(p.name)}" width="400" height="500"></div>
+      <div class="gallery reveal${p.image?.startsWith('data:image/webp') ? ' cutout-gallery' : '' }"><img src="${esc(imgSrc(p.image))}" alt="${esc(p.name)}" width="400" height="500"></div>
       <div class="reveal">
         <p class="meta">${esc(p.type)} · ${esc(p.scent)}</p>
         <h1 class="ptitle">${esc(p.name)}</h1>

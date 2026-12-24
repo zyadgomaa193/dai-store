@@ -41,3 +41,9 @@
 .card:hover{transform:translateY(-6px);box-shadow:0 24px 50px rgba(42,26,18,.22)}
 
 @media(max-width:760px){.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px;max-width:100%}.chip{flex:none;padding:7px 14px}.filters{gap:8px;margin-bottom:18px}.filters select,.filters input{padding:9px 12px;font-size:14px}}
+
+/* بطاقة بصورة حقيقية مفرغة */
+.card .thumb.cutout{background:radial-gradient(80% 65% at 50% 66%,rgba(201,138,45,.24),transparent 72%),linear-gradient(180deg,#FBF6EC,#F3E7D3)}
+.card .thumb.cutout img{object-fit:contain;padding:9% 11%;box-sizing:border-box;filter:drop-shadow(0 22px 20px rgba(42,26,18,.28))}
+.gallery.cutout-gallery{background:radial-gradient(80% 65% at 50% 66%,rgba(201,138,45,.24),transparent 72%),linear-gradient(180deg,#FBF6EC,#F3E7D3)}
+.gallery.cutout-gallery img{width:100%;height:auto;object-fit:contain;padding:7%;box-sizing:border-box;filter:drop-shadow(0 26px 24px rgba(42,26,18,.30))}

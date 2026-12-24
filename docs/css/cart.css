@@ -10,6 +10,7 @@ html[dir] #cart-drawer.open{transform:none;visibility:visible;transition:transfo
 .drawer-items{flex:1;overflow:auto;padding:16px 20px;display:flex;flex-direction:column;gap:16px}
 .drawer-item{display:flex;gap:14px;align-items:center}
 .drawer-item img{width:64px;height:80px;object-fit:cover;border-radius:12px;flex:none}
+.drawer-item img[src^="data:image/webp"]{object-fit:contain;background:linear-gradient(180deg,#FBF6EC,#F3E7D3);padding:5px;box-sizing:border-box}
 .drawer-item .qty{padding:2px 8px;gap:8px}
 .drawer-item .qty button:disabled{opacity:.35;cursor:not-allowed}
 .drawer-issue{color:var(--danger);font-size:14px}

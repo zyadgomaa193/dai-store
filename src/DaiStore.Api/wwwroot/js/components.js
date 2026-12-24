@@ -1,6 +1,6 @@
 // المكونات المشتركة: الهيدر، الفوتر، بطاقة المنتج، ودرج السلة (مع إمكانية الوصول)
 import { cart, toast } from './cart.js?v=31';
-import { getProducts, quoteCart } from './api.js?v=31';
+import { getProducts, quoteCart } from './api.js?v=32';
 import { t, te, isEn } from './i18n.js?v=31';
 import { boot, market, money, switchMarket } from './settings.js?v=31';
 import { esc, $, $$ } from './util.js?v=31';
@@ -115,7 +115,7 @@ export function renderFooter() {
 // بطاقة منتج واحدة، تستخدم في الرئيسية والمتجر والمجموعات والمنتجات المقترحة
 export const productCard = p => `
 <article class="card reveal">
-  <a class="thumb" href="${href('product/' + p.slug)}"><img src="${esc(imgSrc(p.image))}" alt="${esc(p.name)}" width="400" height="500" loading="lazy" decoding="async">
+  <a class="thumb${p.image?.startsWith('data:image/webp') ? ' cutout' : ''}" href="${href('product/' + p.slug)}"><img src="${esc(imgSrc(p.image))}" alt="${esc(p.name)}" width="400" height="500" loading="lazy" decoding="async">
     ${p.inStock ? '' : `<span class="badge">${te('common.soldOut')}</span>`}</a>
   <div class="body">
     <p class="meta">${esc(p.type)} · ${esc(p.scent)}${p.burnHours ? ` · ${te('common.burn', { h: p.burnHours })}` : ''}</p>

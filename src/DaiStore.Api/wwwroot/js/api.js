@@ -2,6 +2,7 @@
 import { boot, market } from './settings.js?v=31';
 import { getLang } from './i18n.js?v=31';
 import { basePath } from './router.js?v=31';
+import { REAL_BY_SLUG } from './real-images.js?v=1';
 
 export class ApiError extends Error {
   constructor(message, { status = 0, code = 'network', issues = [] } = {}) {
@@ -36,7 +37,7 @@ export async function getProducts() {
   if (productsCache) return productsCache;
   productsPending ??= (location.hostname.endsWith('github.io') ? staticProducts() : request(`/api/v1/products?${q()}`)
     .catch(() => staticProducts()))
-    .then(list => (productsCache = list))
+    .then(list => (productsCache = list.map(p => REAL_BY_SLUG[p.slug] ? { ...p, image: REAL_BY_SLUG[p.slug] } : p)))
     .finally(() => { productsPending = null; });
   return productsPending;
 }
@@ -96,7 +97,7 @@ async function staticProducts() {
     const t = en ? p.en : p.ar;
     const price = p.prices?.[boot.market] ?? (boot.market === 'SA' ? p.price : Math.round(p.price * 12.5 / 5) * 5);
     return { id:p.id, slug:p.slug, name:t.name, type:t.type || p.type, typeKey:p.type, scent:t.scent || p.scent, scentKey:p.scent,
-      price, currency:m.currency, burnHours:p.burnHours, image:p.image, description:t.description, salesDescription:t.salesDescription||t.description, detailedDescription:t.detailedDescription||'', keywords:t.keywords||[], notes:t.notes,
+      price, currency:m.currency, burnHours:p.burnHours, image:REAL_BY_SLUG[p.slug] || p.image, description:t.description, salesDescription:t.salesDescription||t.description, detailedDescription:t.detailedDescription||'', keywords:t.keywords||[], notes:t.notes,
       featured:p.featured, inStock:true, available:null };
   });
 }
